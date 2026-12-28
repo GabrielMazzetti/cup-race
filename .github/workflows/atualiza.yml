@@ -26,6 +26,8 @@ jobs:
           python-version: "3.13"
       - run: pip install numpy
       - run: python atualiza.py # se falhar, o site publicado continua como estava
+      # Versão no endereço do arquivo: o navegador não mistura a página nova com textos antigos guardados
+      - run: sed -i "s/textos\.js\"/textos.js?v=${GITHUB_SHA::8}\"/" site/index.html && grep -q "textos.js?v=" site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
