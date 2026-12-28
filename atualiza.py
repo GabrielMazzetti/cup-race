@@ -114,6 +114,9 @@ def main():
             "derrotas": int(t["n"][i] - t["vitorias"][i] - (t["pontos"][i] - 2 * t["vitorias"][i])),
             "derrotas_ot": int(t["pontos"][i] - 2 * t["vitorias"][i]), "pontos": int(t["pontos"][i]),
             "aproveitamento": round(float(t["v"][i] / max(t["n"][i], 1)), 4),
+            # Posição e forma vêm da tabela oficial, que já aplica os critérios de desempate
+            "pos_divisao": oficial[n]["divisionSequence"], "wildcard": oficial[n]["wildcardSequence"],
+            "ult10": [oficial[n][k] for k in ["l10Wins", "l10Losses", "l10OtLosses"]],
             **T[n], "serie": [round(float(s["titulo"][i]), 4) for s in serie]} for i, n in enumerate(nomes)},
         "ultimos": [{k: g[k] for k in ["casa", "fora", "gc", "gf", "tipo"]} for g in jogos if g["fim"] and g["data"] == dias[-1]],
         "proximos": [{"inicio": jogos[k]["inicio"], "data": jogos[k]["data"], "casa": jogos[k]["casa"],

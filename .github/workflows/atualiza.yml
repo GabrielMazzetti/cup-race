@@ -1,7 +1,8 @@
 name: Atualiza e publica
 on:
   schedule:
-    - cron: "20 1-9,17,20,23 * * *" # UTC: a cada hora durante os jogos e algumas vezes ao dia
+    - cron: "10,30,50 0-7,18-23 * * *" # UTC: a cada 20 minutos no horário dos jogos
+    - cron: "10 9,12,15 * * *"
   workflow_dispatch:
   push:
     branches: [main]

@@ -27,7 +27,7 @@ nav a:hover{background:#16242f}nav a[aria-current]{background:#1b2a36;border-col
 
 .tudo{margin-left:176px;position:relative}
 .fundo{position:absolute;right:0;top:0;width:520px;height:230px;opacity:.55;pointer-events:none}
-.conteudo{position:relative;max-width:1420px;padding:20px 24px 32px}
+.conteudo{position:relative;max-width:3200px;margin:auto;padding:20px 24px 32px}
 .barra{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--fio)}
 .ficha,.barra select,.barra input{height:44px;border:1.5px solid var(--fio);border-radius:8px;background:#f8fafc;padding:0 14px;font-size:15px;display:inline-flex;align-items:center;gap:10px}
 .barra input{width:270px;font-size:16px}.barra .dir{margin-left:auto;display:flex;gap:12px;flex-wrap:wrap}
@@ -76,13 +76,24 @@ td button{border:0;background:none;padding:2px 0;text-align:left;min-height:40px
 
 .passos{list-style:none;margin:0;padding:0;display:grid;gap:16px;max-width:1040px}
 .passo{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 16px;padding:22px}.passo>b{width:44px;height:36px;border-radius:50%;background:#14191f;box-shadow:0 4px 0 #000,inset 0 0 0 2px var(--ouro);color:var(--ouro);text-align:center;line-height:36px;font-size:16px}
-.passo p{margin-top:6px;max-width:72ch;font-size:16px;line-height:1.6}.quadro{margin-top:18px;padding-top:16px;border-top:1px solid var(--fio);max-width:760px}.quadro h3{font-size:14px;margin-bottom:10px}
+.passo a{color:inherit}.passo p{margin-top:6px;max-width:72ch;font-size:16px;line-height:1.6}.quadro{margin-top:18px;padding-top:16px;border-top:1px solid var(--fio);max-width:760px}.quadro h3{font-size:14px;margin-bottom:10px}
 .lin{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 46px;gap:12px;align-items:center;padding:5px 0;font-size:14px}.lin i{display:block;height:14px;background:var(--azul);border-radius:0 4px 4px 0}.lin.on i{background:var(--ouro2)}.lin b{text-align:right}.quadro p{font-size:13px;color:var(--suave);line-height:1.5}
 .quadro table{max-width:360px}.quadro th,.quadro td{text-align:right!important;padding:6px;width:50%;font-weight:400}
 footer{border-top:1px solid var(--fio);padding-top:16px;margin-top:24px}footer a{color:inherit}
 
+.divisoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:18px 28px}.divisoes h3{font-size:15px;margin-bottom:6px}
+.divisoes th{padding:6px 5px}.divisoes td{padding:0 5px;font-size:14px}.divisoes td button{min-height:33px;padding:0}.divisoes td:first-child,.divisoes th:first-child{width:24px}
+.divisoes tr.corte td{border-bottom:2px solid var(--ouro2)}.wc{font-size:11px;font-weight:700;background:var(--preto);color:var(--ouro);border-radius:4px;padding:1px 5px;margin-left:6px}
+/* Telas largas: a classificação vira uma coluna ao lado e as outras abas se dividem */
+@media(min-width:1800px){
+.geral{display:grid;grid-template-columns:minmax(0,1fr) clamp(440px,21vw,600px);gap:16px;align-items:start}.divisoes{grid-template-columns:minmax(0,1fr)}
+.geral .grade:last-child{margin-bottom:0}.duas{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;align-items:start}
+.passos{display:block;max-width:none;columns:3 640px;column-gap:16px}.passo{break-inside:avoid;margin-bottom:16px}
+[data-v=games]:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(700px,1fr));gap:16px;align-items:start}#secJogos{margin:0!important}
+#grafico{height:496px!important}.raia{height:52px}#dispersao{height:640px!important}}
+@media(min-width:1800px) and (max-width:2399px){.divisoes .l10{display:none}.divisoes td:nth-child(2){white-space:nowrap}}
 @media(max-width:1180px){.kpis{grid-template-columns:1fr 1fr}.g1,.g2,.g3{grid-template-columns:minmax(0,1fr)}.lado{position:static;order:-1}}
-@media(max-width:760px){
+@media(max-width:760px){.divisoes .l10{display:none}
 aside{inset:auto 0 0 0;width:auto;padding-bottom:env(safe-area-inset-bottom,0px)}.marca,.pe{display:none}nav{display:flex;padding:0;border:0;margin:0}
 nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;padding:0 2px;font-size:12px;border-left:0;border-top:4px solid transparent}nav a svg{width:21px;height:21px}
 .tudo{margin-left:0}.conteudo{padding:14px 14px 90px}.barra .dir,.barra input{width:100%}.barra .dir{margin:0}.barra .dir label{flex:1}.barra select{width:100%}.cabeca{padding:18px 0 14px}.cabeca p{font-size:16px}
@@ -112,7 +123,7 @@ nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;pa
   <header class="cabeca"><h1 id="titulo"></h1><p id="resumo"></p></header>
   <div id="aviso" class="aviso" hidden></div>
   <main id="principal" hidden>
-  <section data-v="overview">
+  <section data-v="overview" class="geral"><div>
     <div class="grade kpis" id="kpis"></div>
     <div class="grade g1">
       <div class="cartao"><div class="topo"><h2 data-t="mudou"></h2><select id="escolha"></select></div><div class="area" id="area"><svg id="grafico" class="g" role="img" style="height:400px"></svg><div class="dica" id="dica" hidden></div></div></div>
@@ -125,9 +136,11 @@ nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;pa
       <div class="cartao"><div class="topo"><h2 data-t="candidatos"></h2><button class="liga" id="verTodos" data-t="ver"></button></div><table><thead><tr class="colunas"></tr></thead><tbody id="top"></tbody></table></div>
       <div class="cartao"><div class="topo"><h2 data-t="disp"></h2></div><div class="area"><svg id="dispersao" class="g" role="img" style="height:380px"></svg><div class="dica" id="dica2" hidden></div></div></div>
     </div>
+    </div>
+    <div class="cartao" style="margin-bottom:16px"><div class="topo"><h2 data-t="classif"></h2><small id="hora"></small></div><div class="divisoes" id="divisoes"></div><p class="peq" data-t="notaDiv" style="margin-top:14px"></p></div>
   </section>
   <section data-v="teams" hidden><div class="grade g3">
-    <div class="cartao"><div class="topo"><h2 data-t="todosTimes"></h2><div class="filtro" id="filtro" role="group"><button value="Todos" data-t="Todos" aria-pressed="true"></button><button value="Leste" data-t="Leste" aria-pressed="false"></button><button value="Oeste" data-t="Oeste" aria-pressed="false"></button></div></div><table><thead><tr class="colunas"></tr></thead><tbody id="linhas"></tbody></table></div>
+    <div class="cartao"><div class="topo"><h2 data-t="todosTimes"></h2><div class="filtro" id="filtro" role="group"><button value="Todos" data-t="Todos" aria-pressed="true"></button><button value="Leste" data-t="Leste" aria-pressed="false"></button><button value="Oeste" data-t="Oeste" aria-pressed="false"></button></div></div><div class="duas"><table><thead><tr class="colunas"></tr></thead><tbody id="linhas"></tbody></table><table id="tab2" hidden><thead><tr class="colunas"></tr></thead><tbody id="linhas2"></tbody></table></div></div>
     <div class="cartao lado" id="lado"><div class="topo"><h2 id="nomeTime"></h2></div><p id="fraseTime"></p><p class="peq" style="margin:16px 0 8px;font-weight:600" data-t="porque"></p><div id="fatores"></div></div>
   </div></section>
   <section data-v="games" hidden>
@@ -204,6 +217,12 @@ function dispersao(){
 }
 function linhas(alvo,lista){alvo.replaceChildren(...lista.map(s=>{const t=D.times[s],b=cria('button',{onclick:()=>escolhe(s)},nome(s),cria('small',{},`${t.vitorias}-${t.derrotas}-${t.derrotas_ot}, ${t.pontos} ${X.pontos}`))
   return cria('tr',{className:s==sel?'on':''},cria('td',{},ordem.indexOf(s)+1+''),cria('td',{},b),cria('td',{},cria('b',{},pct(t.titulo))),cria('td',{},muda(t.variacao)),cria('td',{},pct0(t.playoffs)))}))}
+function divisoes(){
+  $('hora').textContent=X.atual+' '+new Date(D.atualizado).toLocaleTimeString(X.loc,{hour:'2-digit',minute:'2-digit'})
+  $('divisoes').replaceChildren(...['Atlântico','Metropolitana','Central','Pacífico'].map((d,i)=>cria('div',{},cria('h3',{},X.divs[i]),cria('table',{},cria('thead',{},cria('tr',{},...X.colDiv.map((c,k)=>cria('th',{scope:'col',className:k==4?'l10':''},c)))),
+    cria('tbody',{},...Object.keys(D.times).filter(s=>D.times[s].divisao==d).sort((a,b)=>D.times[a].pos_divisao-D.times[b].pos_divisao).map(s=>{const t=D.times[s],wc=t.wildcard==1||t.wildcard==2
+      return cria('tr',{className:(s==sel?'on':'')+(t.pos_divisao==3?' corte':'')},cria('td',{},t.pos_divisao+''),cria('td',{},cria('button',{onclick:()=>escolhe(s)},nome(s),wc?cria('span',{className:'wc'},'WC'):'')),cria('td',{},t.jogos+''),cria('td',{},`${t.vitorias}-${t.derrotas}-${t.derrotas_ot}`),cria('td',{className:'l10'},t.ult10.join('-')),cria('td',{},cria('b',{},t.pontos+'')),cria('td',{},pct0(t.playoffs)))}))))))
+}
 function ficha(){
   const t=D.times[sel],S=Object.keys(D.times);$('nomeTime').textContent=nome(sel);$('fraseTime').textContent=X.frase(pct(t.titulo),pct0(t.playoffs),t.pontos_previstos)
   $('fatores').replaceChildren(...[['aproveitamento',v=>dec(v)+'%'],['aprov_3_anos',v=>dec(v)+'%'],['rodadas_3_anos',v=>v+'']].map(([k,f],i)=>{
@@ -228,8 +247,8 @@ function metodo(){
 }
 function desenha(){
   if(!D)return
-  if(vista=='overview'){kpis();pista();grafico();dispersao();linhas($('top'),ordem.slice(0,8))}
-  if(vista=='teams'){linhas($('linhas'),ordem.filter(s=>conf=='Todos'||D.times[s].conferencia==conf));ficha()}
+  if(vista=='overview'){kpis();pista();grafico();dispersao();linhas($('top'),ordem.slice(0,innerWidth>=1800?13:8));divisoes()}
+  if(vista=='teams'){const l=ordem.filter(s=>conf=='Todos'||D.times[s].conferencia==conf),m=innerWidth>=1800?l.length/2:l.length;linhas($('linhas'),l.slice(0,m));linhas($('linhas2'),l.slice(m));$('tab2').hidden=m==l.length;ficha()}
   if(vista=='games')jogos()
   if(vista=='method')metodo()
 }
@@ -253,7 +272,8 @@ function textos(){
 }
 function rota(){const h=location.hash.slice(1);vista=VISTAS.includes(h)?h:'overview';some();textos();scrollTo(0,0)}
 function inicia(d){
-  D=d;ordem=Object.keys(D.times).sort((a,b)=>D.times[b].titulo-D.times[a].titulo);sel=ordem[0]
+  if(D&&D.atualizado==d.atualizado)return
+  D=d;ordem=Object.keys(D.times).sort((a,b)=>D.times[b].titulo-D.times[a].titulo);sel=sel||ordem[0]
   const alfa=Object.keys(D.times).sort((x,y)=>nome(x).localeCompare(nome(y)));$('escolha').replaceChildren(...alfa.map(s=>cria('option',{value:s},nome(s))));$('escolha').value=sel;$('listaTimes').replaceChildren(...alfa.map(s=>cria('option',{value:nome(s)})));textos()
 }
 $('lang').replaceChildren(...Object.keys(TXT).map(k=>cria('option',{value:k},TXT[k].lingua)));$('lang').value=lang
@@ -264,10 +284,11 @@ const acha=(exato)=>{const v=$('busca').value.trim().toLowerCase();if(!v||!D)ret
 $('busca').oninput=()=>acha(true);$('busca').onkeydown=e=>{if(e.key=='Enter')acha(false)}
 $('filtro').onclick=e=>{const b=e.target.closest('button');if(!b)return;conf=b.value;for(const x of $('filtro').children)x.setAttribute('aria-pressed',x==b);desenha()}
 for(const e of ['pointermove','pointerdown'])$('grafico').addEventListener(e,mostra);$('grafico').addEventListener('pointerleave',some)
-addEventListener('hashchange',rota);let larg=0;const obs=new ResizeObserver(()=>{const w=$('principal').clientWidth;if(D&&w!=larg){larg=w;some();if(vista=='overview'){pista();grafico();dispersao()}}});obs.observe($('principal'))
+addEventListener('hashchange',rota);let larg=0;const obs=new ResizeObserver(()=>{const w=$('principal').clientWidth;if(D&&w!=larg){larg=w;some();if(vista=='overview'||vista=='teams')desenha()}});obs.observe($('principal'))
 rota()
 // Script em vez de fetch: funciona também com a página aberta direto do disco
-document.head.append(cria('script',{src:'dados.js?t='+Math.floor(Date.now()/6e5),onload:()=>inicia(window.DADOS),onerror:()=>{falhou=true;textos()}}))
+const carrega=()=>{const s=cria('script',{src:'dados.js?t='+Math.floor(Date.now()/3e5),onload:()=>{s.remove();inicia(window.DADOS)},onerror:()=>{s.remove();if(!D){falhou=true;textos()}}});document.head.append(s)}
+carrega();setInterval(()=>{if(!document.hidden)carrega()},3e5) // página aberta se atualiza sozinha
 }
 </script>
 </body>
