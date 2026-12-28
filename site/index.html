@@ -74,6 +74,8 @@ td button{border:0;background:none;padding:2px 0;text-align:left;min-height:40px
 .jogo .l{display:flex;justify-content:space-between;margin-top:4px;font-weight:500}.jogo .l b{font-size:17px}.jogo .per{color:var(--suave)}
 .par{display:flex;gap:2px;height:9px;margin-top:9px}.par i{background:var(--marinho);border-radius:4px 0 0 4px}.par i+i{background:var(--azul);border-radius:0 4px 4px 0;flex:1}
 
+.esc{width:39px;height:26px;object-fit:contain;flex:none;vertical-align:middle}.com{display:flex;align-items:center;gap:8px}.kpi{position:relative}.kpi .d .esc{position:absolute;top:11px;right:10px}.kpi .m{gap:6px}.kpi .d{font-size:12.5px}#nomeTime .esc{width:54px;height:36px;margin-right:10px}.divisoes .esc{width:33px;height:22px}.jogo .com{gap:9px}
+
 .passos{list-style:none;margin:0;padding:0;display:grid;gap:16px;max-width:1040px}
 .passo{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 16px;padding:22px}.passo>b{width:44px;height:36px;border-radius:50%;background:#14191f;box-shadow:0 4px 0 #000,inset 0 0 0 2px var(--ouro);color:var(--ouro);text-align:center;line-height:36px;font-size:16px}
 .passo a{color:inherit}.passo p{margin-top:6px;max-width:72ch;font-size:16px;line-height:1.6}.quadro{margin-top:18px;padding-top:16px;border-top:1px solid var(--fio);max-width:760px}.quadro h3{font-size:14px;margin-bottom:10px}
@@ -91,13 +93,13 @@ footer{border-top:1px solid var(--fio);padding-top:16px;margin-top:24px}footer a
 .passos{display:block;max-width:none;columns:3 640px;column-gap:16px}.passo{break-inside:avoid;margin-bottom:16px}
 [data-v=games]:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(700px,1fr));gap:16px;align-items:start}#secJogos{margin:0!important}
 #grafico{height:496px!important}.raia{height:52px}#dispersao{height:640px!important}}
-@media(min-width:1800px) and (max-width:2399px){.divisoes .l10{display:none}.divisoes td:nth-child(2){white-space:nowrap}}
+@media(min-width:1800px) and (max-width:2399px){.divisoes .l10{display:none}.divisoes td:nth-child(2){white-space:nowrap}.divisoes th,.divisoes td{padding-inline:3px}.divisoes .esc{width:27px;height:20px}.divisoes .com{gap:5px}}
 @media(max-width:1180px){.kpis{grid-template-columns:1fr 1fr}.g1,.g2,.g3{grid-template-columns:minmax(0,1fr)}.lado{position:static;order:-1}}
-@media(max-width:760px){.divisoes .l10{display:none}
+@media(max-width:760px){.divisoes .l10{display:none}th,td,.divisoes th,.divisoes td{padding-inline:3px}td:first-child,th:first-child{width:22px}td .esc,.divisoes .esc{width:27px;height:20px}td .com{gap:5px}td button small{font-size:12px}td{font-size:14px}th{font-size:12px}.divisoes td{font-size:13px}.divisoes th,.divisoes td{padding-inline:2px}.divisoes td:first-child,.divisoes th:first-child{width:16px}.wc{padding:1px 3px;margin-left:4px}
 aside{inset:auto 0 0 0;width:auto;padding-bottom:env(safe-area-inset-bottom,0px)}.marca,.pe{display:none}nav{display:flex;padding:0;border:0;margin:0}
 nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;padding:0 2px;font-size:12px;border-left:0;border-top:4px solid transparent}nav a svg{width:21px;height:21px}
 .tudo{margin-left:0}.conteudo{padding:14px 14px 90px}.barra .dir,.barra input{width:100%}.barra .dir{margin:0}.barra .dir label{flex:1}.barra select{width:100%}.cabeca{padding:18px 0 14px}.cabeca p{font-size:16px}
-.kpis{gap:10px}.kpi{padding:13px}.kpi .n{font-size:26px}.kpi .d{text-align:left;display:block}.kpi .n{display:block}.kpi .m{display:block}.cartao{padding:14px}.pista{padding-inline:20px}.fundo{display:none}
+.kpis{gap:10px}.kpi{padding:13px}.kpi .n{font-size:26px}.kpi .d{text-align:left;display:block}.kpi .n{display:block}.kpi .m{display:block}.kpi .d .esc{position:static;display:block;margin:4px 0 2px -5px}.cartao{padding:14px}.pista{padding-inline:20px}.fundo{display:none}
 .passo{grid-template-columns:minmax(0,1fr);gap:12px}.lin{grid-template-columns:minmax(0,1fr) 46px;gap:2px 10px}.lin span:first-child{grid-column:1/-1}.some{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -158,19 +160,29 @@ let lang='en';try{const l=localStorage.getItem('lang');if(TXT[l])lang=l}catch{}
 let X=TXT[lang],D,ordem,sel,conf='Todos',vista='overview',falhou=false,G
 const VISTAS=['overview','teams','games','method']
 const NOMES={ANA:'Anaheim Ducks',BOS:'Boston Bruins',BUF:'Buffalo Sabres',CAR:'Carolina Hurricanes',CBJ:'Columbus Blue Jackets',CGY:'Calgary Flames',CHI:'Chicago Blackhawks',COL:'Colorado Avalanche',DAL:'Dallas Stars',DET:'Detroit Red Wings',EDM:'Edmonton Oilers',FLA:'Florida Panthers',LAK:'Los Angeles Kings',MIN:'Minnesota Wild',MTL:'Montréal Canadiens',NJD:'New Jersey Devils',NSH:'Nashville Predators',NYI:'New York Islanders',NYR:'New York Rangers',OTT:'Ottawa Senators',PHI:'Philadelphia Flyers',PIT:'Pittsburgh Penguins',SEA:'Seattle Kraken',SJS:'San Jose Sharks',STL:'St. Louis Blues',TBL:'Tampa Bay Lightning',TOR:'Toronto Maple Leafs',UTA:'Utah Mammoth',VAN:'Vancouver Canucks',VGK:'Vegas Golden Knights',WPG:'Winnipeg Jets',WSH:'Washington Capitals'}
+// Cor principal e alternativa de cada time, para as barras dos jogos
+const CORES={ANA:['#f47a38','#111111'],BOS:['#111111','#fcb514'],BUF:['#003087','#ffb81c'],CAR:['#ce1126','#111111'],CBJ:['#002654','#ce1126'],CGY:['#c8102e','#f1be48'],CHI:['#cf0a2c','#111111'],COL:['#6f263d','#236192'],DAL:['#006847','#111111'],DET:['#ce1126'],EDM:['#00205b','#ff4c00'],FLA:['#c8102e','#041e42'],LAK:['#111111','#a2aaad'],MIN:['#154734','#a6192e'],MTL:['#af1e2d','#192168'],NJD:['#ce1126','#111111'],NSH:['#ffb81c','#041e42'],NYI:['#00539b','#f47d30'],NYR:['#0038a8','#ce1126'],OTT:['#c52032','#b79257'],PHI:['#f74902','#111111'],PIT:['#111111','#fcb514'],SEA:['#001628','#68a2b9'],SJS:['#006d75','#ea7200'],STL:['#0072ce','#fcb514'],TBL:['#002868','#a2aaad'],TOR:['#00205b'],UTA:['#6cace4','#111111'],VAN:['#00205b','#00843d'],VGK:['#b4975a','#333f42'],WPG:['#041e42','#ac162c'],WSH:['#c8102e','#041e42']}
+// Diferença percebida entre duas cores (distância no espaço OKLab, vezes 100; a claridade pesa metade, para dois azuis contarem como parecidos)
+const oklab=h=>{const [r,g,b]=[1,3,5].map(i=>{const v=parseInt(h.slice(i,i+2),16)/255;return v>.04045?((v+.055)/1.055)**2.4:v/12.92}),l=Math.cbrt(.4122*r+.5363*g+.0515*b),m=Math.cbrt(.2119*r+.6807*g+.1074*b),s=Math.cbrt(.0883*r+.2817*g+.6300*b);return [.2105*l+.7936*m-.0041*s,1.9780*l-2.4286*m+.4506*s,.0259*l+.7828*m-.8087*s]}
+const difere=(a,b)=>{const p=oklab(a),q=oklab(b);return 100*Math.hypot((p[0]-q[0])/2,p[1]-q[1],p[2]-q[2])}
+// O mandante fica com a cor principal; se as duas forem parecidas, o visitante usa a alternativa (ou, se não resolver, o mandante)
+const cores=(fora,casa)=>{const [f,F]=CORES[fora]||['#16335c'],[c,C]=CORES[casa]||['#6f9fd0'],op=[[f,c],[F,c],[f,C],[F,C]].filter(([a,b])=>a&&b);return op.find(([a,b])=>difere(a,b)>=16.8)||op.sort((a,b)=>difere(...b)-difere(...a))[0]}
+// Escudos direto do site da NHL; se não carregar, a página segue só com o nome
+const URLESC=s=>`https://assets.nhle.com/logos/nhl/svg/${s}_light.svg`
 const $=id=>document.getElementById(id), nome=s=>NOMES[s]||s
 const cria=(tag,o={},...f)=>{const e=document.createElement(tag);const{style,...r}=o;Object.assign(e,r);if(style)Object.assign(e.style,style);e.append(...f);return e}
 const num=(x,c=0)=>x.toLocaleString(X.loc,{minimumFractionDigits:c,maximumFractionDigits:c}), dec=(x,c=1)=>num(100*x,c)
 const pct=x=>x<.0005?'<'+dec(.001)+'%':x>.995?'>99%':dec(x)+'%', pct0=x=>x<.005?'<1%':x>.995?'>99%':dec(x,0)+'%'
 const dia=(s,o={day:'numeric',month:'short'})=>new Date(s+'T12:00').toLocaleDateString(X.loc,o)
 const NS='http://www.w3.org/2000/svg',el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e}
+const escudo=s=>{const e=cria('img',{className:'esc',alt:'',src:URLESC(s)});e.onerror=()=>e.remove();return e}
 const muda=v=>Math.abs(v)<.002?cria('span',{},'–'):cria('span',{className:v>0?'up':'down'},(v>0?'▲ ':'▼ ')+dec(Math.abs(v)))
 
 function kpis(){
   const T=D.times,S=Object.keys(T),sobe=S.reduce((a,b)=>T[b].variacao>T[a].variacao?b:a),cai=S.reduce((a,b)=>T[b].variacao<T[a].variacao?b:a)
   const mini=s=>{const v=T[s].serie,a=Math.min(...v),b=Math.max(...v),n=v.length-1,p=v.map((y,i)=>`${(200*i/n).toFixed(1)} ${(29-25*(y-a)/(b-a||1)).toFixed(1)}`).join('L'),g=el('svg',{viewBox:'0 0 200 32',preserveAspectRatio:'none','aria-hidden':'true'})
     g.append(el('path',{d:`M0 32L${p}L200 32Z`,fill:'#6f9fd0','fill-opacity':.18}),el('path',{d:'M'+p,fill:'none',stroke:'#6f9fd0','stroke-width':2,'vector-effect':'non-scaling-stroke'}));return g}
-  const c=(i,s,n,cor)=>cria('div',{className:'cartao kpi'},cria('h2',{},X.kpi[i]),cria('div',{className:'m'},cria('span',{className:'n'+(cor||'')},n),cria('span',{className:'d'},cria('b',{},nome(s)),i?X.semana:X.chance)),mini(s))
+  const c=(i,s,n,cor)=>cria('div',{className:'cartao kpi'},cria('h2',{},X.kpi[i]),cria('div',{className:'m'},cria('span',{className:'n'+(cor||'')},n),cria('span',{className:'d'},cria('b',{},escudo(s),nome(s)),i?X.semana:X.chance)),mini(s))
   const sinal=s=>(T[s].variacao>0?'+':T[s].variacao<0?'−':'')+dec(Math.abs(T[s].variacao))+' '+X.pp, f=D.jogos_feitos/D.jogos_total
   $('kpis').replaceChildren(c(0,ordem[0],pct(T[ordem[0]].titulo)),c(1,sobe,sinal(sobe)),c(2,cai,sinal(cai)),cria('div',{className:'cartao kpi'},cria('h2',{},X.kpi[3]),cria('div',{className:'m'},cria('span',{className:'n'},dec(f,0)+'%'),cria('span',{className:'d'},X.jogado(num(D.jogos_feitos),num(D.jogos_total)))),cria('div',{className:'prog'},cria('i',{style:{width:100*f+'%'}}))))
 }
@@ -203,7 +215,7 @@ function mostra(ev){
 }
 function some(){$('dica').hidden=$('dica2').hidden=true;G?.cur.setAttribute('visibility','hidden')}
 function dispersao(){
-  const s=$('dispersao'),W=s.clientWidth,H=s.clientHeight,m={l:46,r:14,t:26,b:44};if(!W)return
+  const s=$('dispersao'),W=s.clientWidth,H=s.clientHeight,m={l:46,r:14,t:26,b:44},tam=Math.max(27,Math.min(42,W/17));if(!W)return
   const S=Object.keys(D.times),vx=S.map(k=>D.times[k].aprov_3_anos),vy=S.map(k=>D.times[k].aproveitamento),lim=v=>[Math.floor(Math.min(...v)*20-.3)/20,Math.ceil(Math.max(...v)*20+.3)/20],[x0,x1]=lim(vx),[y0,y1]=lim(vy),md=v=>v.reduce((a,b)=>a+b)/v.length
   const x=v=>m.l+(W-m.l-m.r)*(v-x0)/(x1-x0),y=v=>H-m.b-(H-m.t-m.b)*(v-y0)/(y1-y0);s.replaceChildren();s.setAttribute('viewBox',`0 0 ${W} ${H}`)
   for(let v=Math.ceil(x0*10-1e-9)/10;v<=x1+1e-9;v+=.1)s.append(el('line',{x1:x(v),x2:x(v),y1:m.t,y2:H-m.b,stroke:'#dfe5ec'}),el('text',{x:x(v),y:H-m.b+18,'text-anchor':'middle'},dec(v,0)+'%'))
@@ -211,20 +223,21 @@ function dispersao(){
   const a=md(vx),b=md(vy),tr={stroke:'#506074','stroke-width':1.5,'stroke-dasharray':'6 4'};s.append(el('line',{x1:x(a),x2:x(a),y1:m.t,y2:H-m.b,...tr}),el('line',{x1:m.l,x2:W-m.r,y1:y(b),y2:y(b),...tr}),el('text',{x:W-m.r,y:y(b)-6,'text-anchor':'end'},`${X.media}: ${dec(b,0)}%`),el('text',{x:x(a)+6,y:H-m.b-7},`${X.media}: ${dec(a,0)}%`))
   s.append(el('text',{x:0,y:12},X.dispY),el('text',{x:W-m.r,y:H-4,'text-anchor':'end'},X.dispX))
   for(const k of [...S.filter(k=>k!=sel),sel]){const t=D.times[k],on=k==sel,cx=x(t.aprov_3_anos),cy=y(t.aproveitamento),g=el('g',{style:'cursor:pointer'})
-    g.append(el('circle',{cx,cy,r:13,fill:'transparent'}),el('circle',{cx,cy,r:on?8:5.5,fill:on?'#dd9a17':'#6f9fd0',stroke:'#fafbfd','stroke-width':2}));if(on){const dir=W-cx<175;g.append(el('text',{x:cx+(dir?-14:14),y:cy+5,'text-anchor':dir?'end':'start',class:'sel'},nome(k)))}
-    g.onpointerenter=()=>{const d=$('dica2');d.replaceChildren(cria('b',{},nome(k)),cria('div',{},cria('b',{},dec(t.aproveitamento)+'%'),' '+X.dispY),cria('div',{},cria('b',{},dec(t.aprov_3_anos)+'%'),' '+X.dispX));d.hidden=false;d.style.left=Math.max(0,Math.min(cx-d.offsetWidth/2,W-d.offsetWidth))+'px';d.style.top=(cy>110?cy-d.offsetHeight-14:cy+16)+'px'}
+    const e=on?tam*1.3:tam,img=el('image',{href:URLESC(k),x:cx-e*.75,y:cy-e/2,width:e*1.5,height:e});img.onerror=()=>img.replaceWith(el('circle',{cx,cy,r:on?8:5.5,fill:on?'#dd9a17':'#6f9fd0',stroke:'#fafbfd','stroke-width':2}))
+    g.append(el('circle',{cx,cy,r:e*.62,fill:on?'#fff':'transparent',stroke:on?'#dd9a17':'none','stroke-width':2.5}),img);if(on){const dir=W-cx<205,v=e*.62+7;g.append(el('text',{x:cx+(dir?-v:v),y:cy+5,'text-anchor':dir?'end':'start',class:'sel'},nome(k)))}
+    g.onpointerenter=()=>{if(s.lastChild!=g)s.append(g);const d=$('dica2');d.replaceChildren(cria('b',{},nome(k)),cria('div',{},cria('b',{},dec(t.aproveitamento)+'%'),' '+X.dispY),cria('div',{},cria('b',{},dec(t.aprov_3_anos)+'%'),' '+X.dispX));d.hidden=false;d.style.left=Math.max(0,Math.min(cx-d.offsetWidth/2,W-d.offsetWidth))+'px';d.style.top=(cy>125?cy-d.offsetHeight-tam*.6-6:cy+tam*.6+6)+'px'}
     g.onpointerleave=()=>$('dica2').hidden=true;g.onclick=()=>escolhe(k);s.append(g)}
 }
-function linhas(alvo,lista){alvo.replaceChildren(...lista.map(s=>{const t=D.times[s],b=cria('button',{onclick:()=>escolhe(s)},nome(s),cria('small',{},`${t.vitorias}-${t.derrotas}-${t.derrotas_ot}, ${t.pontos} ${X.pontos}`))
+function linhas(alvo,lista){alvo.replaceChildren(...lista.map(s=>{const t=D.times[s],b=cria('button',{className:'com',onclick:()=>escolhe(s)},escudo(s),cria('span',{},nome(s),cria('small',{},`${t.vitorias}-${t.derrotas}-${t.derrotas_ot}, ${t.pontos} ${X.pontos}`)))
   return cria('tr',{className:s==sel?'on':''},cria('td',{},ordem.indexOf(s)+1+''),cria('td',{},b),cria('td',{},cria('b',{},pct(t.titulo))),cria('td',{},muda(t.variacao)),cria('td',{},pct0(t.playoffs)))}))}
 function divisoes(){
   $('hora').textContent=X.atual+' '+new Date(D.atualizado).toLocaleTimeString(X.loc,{hour:'2-digit',minute:'2-digit'})
   $('divisoes').replaceChildren(...['Atlântico','Metropolitana','Central','Pacífico'].map((d,i)=>cria('div',{},cria('h3',{},X.divs[i]),cria('table',{},cria('thead',{},cria('tr',{},...X.colDiv.map((c,k)=>cria('th',{scope:'col',className:k==4?'l10':''},c)))),
     cria('tbody',{},...Object.keys(D.times).filter(s=>D.times[s].divisao==d).sort((a,b)=>D.times[a].pos_divisao-D.times[b].pos_divisao).map(s=>{const t=D.times[s],wc=t.wildcard==1||t.wildcard==2
-      return cria('tr',{className:(s==sel?'on':'')+(t.pos_divisao==3?' corte':'')},cria('td',{},t.pos_divisao+''),cria('td',{},cria('button',{onclick:()=>escolhe(s)},nome(s),wc?cria('span',{className:'wc'},'WC'):'')),cria('td',{},t.jogos+''),cria('td',{},`${t.vitorias}-${t.derrotas}-${t.derrotas_ot}`),cria('td',{className:'l10'},t.ult10.join('-')),cria('td',{},cria('b',{},t.pontos+'')),cria('td',{},pct0(t.playoffs)))}))))))
+      return cria('tr',{className:(s==sel?'on':'')+(t.pos_divisao==3?' corte':'')},cria('td',{},t.pos_divisao+''),cria('td',{},cria('button',{className:'com',onclick:()=>escolhe(s)},escudo(s),cria('span',{},nome(s),wc?cria('span',{className:'wc'},'WC'):''))),cria('td',{},t.jogos+''),cria('td',{},`${t.vitorias}-${t.derrotas}-${t.derrotas_ot}`),cria('td',{className:'l10'},t.ult10.join('-')),cria('td',{},cria('b',{},t.pontos+'')),cria('td',{},pct0(t.playoffs)))}))))))
 }
 function ficha(){
-  const t=D.times[sel],S=Object.keys(D.times);$('nomeTime').textContent=nome(sel);$('fraseTime').textContent=X.frase(pct(t.titulo),pct0(t.playoffs),t.pontos_previstos)
+  const t=D.times[sel],S=Object.keys(D.times);$('nomeTime').replaceChildren(escudo(sel),nome(sel));$('fraseTime').textContent=X.frase(pct(t.titulo),pct0(t.playoffs),t.pontos_previstos)
   $('fatores').replaceChildren(...[['aproveitamento',v=>dec(v)+'%'],['aprov_3_anos',v=>dec(v)+'%'],['rodadas_3_anos',v=>v+'']].map(([k,f],i)=>{
     const vs=S.map(s=>D.times[s][k]),a=Math.min(...vs),b=Math.max(...vs),p=v=>(b>a?100*(v-a)/(b-a):50)+'%',pos=vs.filter(v=>v>t[k]).length+1,emp=vs.filter(v=>v==t[k]).length>1
     return cria('div',{className:'fator'},cria('div',{},cria('span',{},X.fator[i]),cria('b',{className:'v'},f(t[k]))),cria('span',{className:'regua'},...vs.map(v=>cria('i',{style:{left:p(v)}})),cria('b',{style:{left:p(t[k])}})),cria('small',{},X.pos(pos)+(emp?X.emp:'')))}))
@@ -232,9 +245,9 @@ function ficha(){
 function jogos(){
   const longo={weekday:'long',day:'numeric',month:'long'};$('secJogos').hidden=!D.proximos.length
   if(D.proximos.length)$('tituloJogos').textContent=X.jogos(dia(D.proximos[0].data,longo))
-  $('jogos').replaceChildren(...D.proximos.map(g=>{const l=(s,p)=>cria('div',{className:'l'},cria('span',{},nome(s)),cria('b',{},dec(p,0)+'%'));return cria('div',{className:'jogo'},cria('small',{},new Date(g.inicio).toLocaleTimeString(X.loc,{hour:'2-digit',minute:'2-digit'})),l(g.fora,1-g.p_casa),l(g.casa,g.p_casa),cria('div',{className:'par'},cria('i',{style:{width:100*(1-g.p_casa)+'%'}}),cria('i')))}))
+  $('jogos').replaceChildren(...D.proximos.map(g=>{const [cf,cc]=cores(g.fora,g.casa),l=(s,p)=>cria('div',{className:'l'},cria('span',{className:'com'},escudo(s),nome(s)),cria('b',{},dec(p,0)+'%'));return cria('div',{className:'jogo'},cria('small',{},new Date(g.inicio).toLocaleTimeString(X.loc,{hour:'2-digit',minute:'2-digit'})),l(g.fora,1-g.p_casa),l(g.casa,g.p_casa),cria('div',{className:'par'},cria('i',{style:{width:100*(1-g.p_casa)+'%',background:cf}}),cria('i',{style:{background:cc}})))}))
   $('tituloUltimos').textContent=X.ultimos(dia(D.ultimo_dia,longo))
-  $('ultimos').replaceChildren(...D.ultimos.map(g=>{const l=(s,n,o)=>cria('div',{className:'l'+(n<o?' per':'')},cria('span',{},nome(s)),cria('b',{},n+''));return cria('div',{className:'jogo'},cria('small',{},X.final[g.tipo]||''),l(g.fora,g.gf,g.gc),l(g.casa,g.gc,g.gf))}))
+  $('ultimos').replaceChildren(...D.ultimos.map(g=>{const l=(s,n,o)=>cria('div',{className:'l'+(n<o?' per':'')},cria('span',{className:'com'},escudo(s),nome(s)),cria('b',{},n+''));return cria('div',{className:'jogo'},cria('small',{},X.final[g.tipo]||''),l(g.fora,g.gf,g.gc),l(g.casa,g.gc,g.gf))}))
 }
 function metodo(){
   const lin=(r,v,max,on,c=2)=>cria('div',{className:'lin'+(on?' on':'')},cria('span',{},r),cria('span',{},cria('i',{style:{width:100*v/max+'%'}})),cria('b',{},num(v,c)))
