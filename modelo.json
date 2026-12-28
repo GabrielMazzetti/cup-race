@@ -1,0 +1,213 @@
+{
+ "temporada": 2026,
+ "treino": "2008 a 2024",
+ "m10": {
+  "intercepto": -3.3581266579108866,
+  "aproveitamento": 0.2753474358228906,
+  "rodadas_3_anos": 0.4200280235981335,
+  "aprov_3_anos": 0.9523385422032424
+ },
+ "jogo": {
+  "k": 80,
+  "mando": 0.18049774923109704,
+  "b_campanha": 5.191056503922784,
+  "b_historico": 2.192323524462592,
+  "prorrogacao": 0.22240853658536586,
+  "shootout": 0.07240853658536585,
+  "incerteza": 0.2
+ },
+ "times": {
+  "ANA": {
+   "aprov_3_anos": 0.40854,
+   "rodadas_3_anos": 1,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "BOS": {
+   "aprov_3_anos": 0.5061,
+   "rodadas_3_anos": 1,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "BUF": {
+   "aprov_3_anos": 0.4939,
+   "rodadas_3_anos": 1,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "CAR": {
+   "aprov_3_anos": 0.62805,
+   "rodadas_3_anos": 7,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  },
+  "CBJ": {
+   "aprov_3_anos": 0.4126,
+   "rodadas_3_anos": 0,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  },
+  "CGY": {
+   "aprov_3_anos": 0.45935,
+   "rodadas_3_anos": 0,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "CHI": {
+   "aprov_3_anos": 0.32114,
+   "rodadas_3_anos": 0,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "COL": {
+   "aprov_3_anos": 0.62805,
+   "rodadas_3_anos": 3,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "DAL": {
+   "aprov_3_anos": 0.60976,
+   "rodadas_3_anos": 4,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "DET": {
+   "aprov_3_anos": 0.48577,
+   "rodadas_3_anos": 0,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "EDM": {
+   "aprov_3_anos": 0.5691,
+   "rodadas_3_anos": 6,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "FLA": {
+   "aprov_3_anos": 0.54472,
+   "rodadas_3_anos": 8,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "LAK": {
+   "aprov_3_anos": 0.53455,
+   "rodadas_3_anos": 0,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "MIN": {
+   "aprov_3_anos": 0.53049,
+   "rodadas_3_anos": 1,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "MTL": {
+   "aprov_3_anos": 0.4939,
+   "rodadas_3_anos": 2,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "NJD": {
+   "aprov_3_anos": 0.4939,
+   "rodadas_3_anos": 0,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  },
+  "NSH": {
+   "aprov_3_anos": 0.45122,
+   "rodadas_3_anos": 0,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "NYI": {
+   "aprov_3_anos": 0.48781,
+   "rodadas_3_anos": 0,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  },
+  "NYR": {
+   "aprov_3_anos": 0.51219,
+   "rodadas_3_anos": 2,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  },
+  "OTT": {
+   "aprov_3_anos": 0.5,
+   "rodadas_3_anos": 0,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "PHI": {
+   "aprov_3_anos": 0.44309,
+   "rodadas_3_anos": 1,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  },
+  "PIT": {
+   "aprov_3_anos": 0.48577,
+   "rodadas_3_anos": 0,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  },
+  "SEA": {
+   "aprov_3_anos": 0.43089,
+   "rodadas_3_anos": 0,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "SJS": {
+   "aprov_3_anos": 0.3313,
+   "rodadas_3_anos": 0,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "STL": {
+   "aprov_3_anos": 0.5,
+   "rodadas_3_anos": 0,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "TBL": {
+   "aprov_3_anos": 0.57114,
+   "rodadas_3_anos": 0,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "TOR": {
+   "aprov_3_anos": 0.53049,
+   "rodadas_3_anos": 1,
+   "divisao": "Atlântico",
+   "conferencia": "Leste"
+  },
+  "UTA": {
+   "aprov_3_anos": 0.47764,
+   "rodadas_3_anos": 0,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "VAN": {
+   "aprov_3_anos": 0.45325,
+   "rodadas_3_anos": 1,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "VGK": {
+   "aprov_3_anos": 0.56301,
+   "rodadas_3_anos": 4,
+   "divisao": "Pacífico",
+   "conferencia": "Oeste"
+  },
+  "WPG": {
+   "aprov_3_anos": 0.58536,
+   "rodadas_3_anos": 1,
+   "divisao": "Central",
+   "conferencia": "Oeste"
+  },
+  "WSH": {
+   "aprov_3_anos": 0.55691,
+   "rodadas_3_anos": 1,
+   "divisao": "Metropolitana",
+   "conferencia": "Leste"
+  }
+ }
+}
