@@ -76,6 +76,11 @@ td button{border:0;background:none;padding:2px 0;text-align:left;min-height:40px
 
 .esc{width:39px;height:26px;object-fit:contain;flex:none;vertical-align:middle}.com{display:flex;align-items:center;gap:8px}.kpi{position:relative}.kpi .d .esc{position:absolute;top:11px;right:10px}.kpi .m{gap:6px}.kpi .d{font-size:12.5px}#nomeTime .esc{width:54px;height:36px;margin-right:10px}.divisoes .esc{width:33px;height:22px}.jogo .com{gap:9px}
 
+.kpi.lider{text-align:left;color:inherit;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}.lider:hover{border-color:#9fb0c3}.lider.on{border-color:var(--ouro2)}.lider ol{list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px solid var(--claro);font-size:13px;color:var(--suave)}.lider li{display:flex;justify-content:space-between;gap:8px}.lider .d{align-self:center}
+.controles{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}.controles select,.controles input{height:43px;border:1.5px solid var(--fio);border-radius:8px;background:#fff;padding:0 12px;font-size:15px;max-width:100%}.controles input{width:230px;font-size:16px}
+.rola{overflow-x:auto}.stats th button{border:0;background:none;padding:4px 0;font-weight:600;color:inherit}.stats th button:hover{color:var(--tinta);text-decoration:underline}.stats th[aria-sort] button{color:var(--tinta);font-weight:800}.stats td{height:47px}.stats td.on{font-weight:700}.stats td small{display:block;line-height:1.3}.stats .com{line-height:1.3}.stats td:first-child{width:38px}
+#mais{margin:14px auto 0;display:block}
+
 .passos{list-style:none;margin:0;padding:0;display:grid;gap:16px;max-width:1040px}
 .passo{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 16px;padding:22px}.passo>b{width:44px;height:36px;border-radius:50%;background:#14191f;box-shadow:0 4px 0 #000,inset 0 0 0 2px var(--ouro);color:var(--ouro);text-align:center;line-height:36px;font-size:16px}
 .passo a{color:inherit}.passo p{margin-top:6px;max-width:72ch;font-size:16px;line-height:1.6}.quadro{margin-top:18px;padding-top:16px;border-top:1px solid var(--fio);max-width:760px}.quadro h3{font-size:14px;margin-bottom:10px}
@@ -95,7 +100,7 @@ footer{border-top:1px solid var(--fio);padding-top:16px;margin-top:24px}footer a
 #grafico{height:496px!important}.raia{height:52px}#dispersao{height:640px!important}}
 @media(min-width:1800px) and (max-width:2399px){.divisoes .l10{display:none}.divisoes td:nth-child(2){white-space:nowrap}.divisoes th,.divisoes td{padding-inline:3px}.divisoes .esc{width:27px;height:20px}.divisoes .com{gap:5px}}
 @media(max-width:1180px){.kpis{grid-template-columns:1fr 1fr}.g1,.g2,.g3{grid-template-columns:minmax(0,1fr)}.lado{position:static;order:-1}}
-@media(max-width:760px){.divisoes .l10{display:none}th,td,.divisoes th,.divisoes td{padding-inline:3px}td:first-child,th:first-child{width:22px}td .esc,.divisoes .esc{width:27px;height:20px}td .com{gap:5px}td button small{font-size:12px}td{font-size:14px}th{font-size:12px}.divisoes td{font-size:13px}.divisoes th,.divisoes td{padding-inline:2px}.divisoes td:first-child,.divisoes th:first-child{width:16px}.wc{padding:1px 3px;margin-left:4px}
+@media(max-width:760px){.divisoes .l10{display:none}th,td,.divisoes th,.divisoes td{padding-inline:3px}td:first-child,th:first-child{width:22px}td .esc,.divisoes .esc{width:27px;height:20px}.stats th,.stats td{padding-inline:4px}.stats td:nth-child(2){min-width:112px}.stats td:first-child{width:22px}.stats td .esc{width:24px}.controles>*{flex:1 1 140px}.controles .filtro{flex-basis:100%}.controles .filtro button{flex:1;padding:0 8px}td .com{gap:5px}td button small{font-size:12px}td{font-size:14px}th{font-size:12px}.divisoes td{font-size:13px}.divisoes th,.divisoes td{padding-inline:2px}.divisoes td:first-child,.divisoes th:first-child{width:16px}.wc{padding:1px 3px;margin-left:4px}
 aside{inset:auto 0 0 0;width:auto;padding-bottom:env(safe-area-inset-bottom,0px)}.marca,.pe{display:none}nav{display:flex;padding:0;border:0;margin:0}
 nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;padding:0 2px;font-size:12px;border-left:0;border-top:4px solid transparent}nav a svg{width:21px;height:21px}
 .tudo{margin-left:0}.conteudo{padding:14px 14px 90px}.barra .dir,.barra input{width:100%}.barra .dir{margin:0}.barra .dir label{flex:1}.barra select{width:100%}.cabeca{padding:18px 0 14px}.cabeca p{font-size:16px}
@@ -110,6 +115,7 @@ nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;pa
   <nav id="nav">
     <a href="#overview"><svg viewBox="0 0 24 24"><path d="M3 21h18M6 21V11M12 21V4M18 21v-7" stroke-width="3"/></svg><span></span></a>
     <a href="#teams"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9.500C7.500 20 4 17 4 12V6z"/></svg><span></span></a>
+    <a href="#players"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg><span></span></a>
     <a href="#games"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17.500h.01M12 17.500h.01"/></svg><span></span></a>
     <a href="#method"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.500h.01"/></svg><span></span></a>
   </nav>
@@ -145,6 +151,12 @@ nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;pa
     <div class="cartao"><div class="topo"><h2 data-t="todosTimes"></h2><div class="filtro" id="filtro" role="group"><button value="Todos" data-t="Todos" aria-pressed="true"></button><button value="Leste" data-t="Leste" aria-pressed="false"></button><button value="Oeste" data-t="Oeste" aria-pressed="false"></button></div></div><div class="duas"><table><thead><tr class="colunas"></tr></thead><tbody id="linhas"></tbody></table><table id="tab2" hidden><thead><tr class="colunas"></tr></thead><tbody id="linhas2"></tbody></table></div></div>
     <div class="cartao lado" id="lado"><div class="topo"><h2 id="nomeTime"></h2></div><p id="fraseTime"></p><p class="peq" style="margin:16px 0 8px;font-weight:600" data-t="porque"></p><div id="fatores"></div></div>
   </div></section>
+  <section data-v="players" hidden>
+    <div class="controles"><div class="filtro" id="jEra" role="group"><button value=""></button><button value="1"></button></div><div class="filtro" id="jTipo" role="group"><button value="p"></button><button value="g"></button></div>
+      <select id="jPeriodo"></select><select id="jTime"></select><select id="jPos"></select><input id="jBusca" type="search" autocomplete="off"></div>
+    <div class="grade kpis" id="jLideres"></div>
+    <div class="cartao"><div class="topo"><h2 id="jTitulo"></h2><small id="jInfo"></small></div><p id="jMsg"></p><div class="duas"><div class="rola"><table class="stats" id="jTab1"></table></div><div class="rola"><table class="stats" id="jTab2"></table></div></div><button class="liga" id="mais"></button><p class="peq" id="jNota" style="margin-top:14px"></p></div>
+  </section>
   <section data-v="games" hidden>
     <div class="cartao" id="secJogos" style="margin-bottom:16px"><div class="topo"><h2 id="tituloJogos"></h2></div><p class="peq" data-t="jogosSub" style="margin-bottom:14px"></p><div class="jogos" id="jogos"></div></div>
     <div class="cartao"><div class="topo"><h2 id="tituloUltimos"></h2></div><div class="jogos" id="ultimos"></div></div>
@@ -158,7 +170,7 @@ nav a{flex:1;flex-direction:column;gap:3px;height:58px;justify-content:center;pa
 {
 let lang='en';try{const l=localStorage.getItem('lang');if(TXT[l])lang=l}catch{}
 let X=TXT[lang],D,ordem,sel,conf='Todos',vista='overview',falhou=false,G
-const VISTAS=['overview','teams','games','method']
+const VISTAS=['overview','teams','players','games','method']
 const NOMES={ANA:'Anaheim Ducks',BOS:'Boston Bruins',BUF:'Buffalo Sabres',CAR:'Carolina Hurricanes',CBJ:'Columbus Blue Jackets',CGY:'Calgary Flames',CHI:'Chicago Blackhawks',COL:'Colorado Avalanche',DAL:'Dallas Stars',DET:'Detroit Red Wings',EDM:'Edmonton Oilers',FLA:'Florida Panthers',LAK:'Los Angeles Kings',MIN:'Minnesota Wild',MTL:'Montréal Canadiens',NJD:'New Jersey Devils',NSH:'Nashville Predators',NYI:'New York Islanders',NYR:'New York Rangers',OTT:'Ottawa Senators',PHI:'Philadelphia Flyers',PIT:'Pittsburgh Penguins',SEA:'Seattle Kraken',SJS:'San Jose Sharks',STL:'St. Louis Blues',TBL:'Tampa Bay Lightning',TOR:'Toronto Maple Leafs',UTA:'Utah Mammoth',VAN:'Vancouver Canucks',VGK:'Vegas Golden Knights',WPG:'Winnipeg Jets',WSH:'Washington Capitals'}
 // Cor principal e alternativa de cada time, para as barras dos jogos
 const CORES={ANA:['#f47a38','#111111'],BOS:['#111111','#fcb514'],BUF:['#003087','#ffb81c'],CAR:['#ce1126','#111111'],CBJ:['#002654','#ce1126'],CGY:['#c8102e','#f1be48'],CHI:['#cf0a2c','#111111'],COL:['#6f263d','#236192'],DAL:['#006847','#111111'],DET:['#ce1126'],EDM:['#00205b','#ff4c00'],FLA:['#c8102e','#041e42'],LAK:['#111111','#a2aaad'],MIN:['#154734','#a6192e'],MTL:['#af1e2d','#192168'],NJD:['#ce1126','#111111'],NSH:['#ffb81c','#041e42'],NYI:['#00539b','#f47d30'],NYR:['#0038a8','#ce1126'],OTT:['#c52032','#b79257'],PHI:['#f74902','#111111'],PIT:['#111111','#fcb514'],SEA:['#001628','#68a2b9'],SJS:['#006d75','#ea7200'],STL:['#0072ce','#fcb514'],TBL:['#002868','#a2aaad'],TOR:['#00205b'],UTA:['#6cace4','#111111'],VAN:['#00205b','#00843d'],VGK:['#b4975a','#333f42'],WPG:['#041e42','#ac162c'],WSH:['#c8102e','#041e42']}
@@ -258,10 +270,70 @@ function metodo(){
   const corpo=[...X.mp,X.autorP],tit=[...X.mt,X.autorT];corpo[3]=X.modeloT;corpo[5]=X.simT;corpo[6]=X.naoT
   $('passos').replaceChildren(...corpo.map((p,i)=>cria('li',{className:'cartao passo'},cria('b',{},i+1+''),cria('div',{},cria('h2',{},tit[i]),cria('p',{},p),extra[i]?extra[i]():i==7?cria('p',{},cria('a',{href:'https://github.com/GabrielMazzetti/cup-race'},'github.com/GabrielMazzetti/cup-race')):''))))
 }
+// ---- Jogadores. Colunas de cada linha: ver jogadores.py
+const jog={era:'',tipo:'p',periodo:'carreiras',time:'',pos:'',busca:'',n:50,ord:{p:[7,-1],g:[4,-1]}}
+let junta={}
+const MIN_CARREIRA=250, LIDER={p:[7,5,6,8],g:[4,7,8,9]}, pedidos={}
+const arquivo=n=>window.NHL?.[n]?Promise.resolve():pedidos[n]??=new Promise((ok,erro)=>{const s=cria('script',{src:`jogadores/${n}.js?t=`+(n==NHL_ATUAL()?Math.floor(Date.now()/3e5):D.temporada),onload:()=>{s.remove();delete pedidos[n];ok()},onerror:()=>{s.remove();delete pedidos[n];erro()}});document.head.append(s)})
+const NHL_ATUAL=()=>window.NHL?.indice?.atual
+const temp=s=>`${String(s).slice(0,4)}-${String(s).slice(6)}`, simples=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+const escudoEm=(t,s)=>{const v=(NHL.indice.escudos[t]||[]).filter(([a,b])=>a<=s&&(!b||b>=s)).pop();if(!v)return cria('span',{className:'esc'});const e=cria('img',{className:'esc',alt:'',src:`https://assets.nhle.com/logos/nhl/svg/${v[2]}_light.svg`});e.onerror=()=>{e.style.visibility='hidden'};return e}
+// Soma a temporada atual às carreiras e às melhores temporadas, que ficam guardadas até a temporada passada
+function historia(tipo,qual){
+  const atual=NHL_ATUAL(),k=tipo+qual;if(junta[k])return junta[k]
+  const novas=NHL[atual][tipo],base=NHL[qual][tipo];if(qual=='melhores')return junta[k]=[...base,...novas.map(r=>[...r,atual])]
+  const it=tipo=='p'?3:2,m=new Map(base.map(r=>[r[0],r])),fim=tipo=='p'?14:14
+  for(const r of novas){const v=m.get(r[0]),ts=r[it].split(',').map(t=>t.trim());if(!v){m.set(r[0],[...r.slice(0,it),ts.join(','),...r.slice(it+1),atual,atual,ts.at(-1),atual]);continue}
+    const n=[...v],mais=(a,b)=>a==null&&b==null?null:(a||0)+(b||0);n[1]=r[1];n[it]=[...new Set([...v[it].split(','),...ts])].join(',')
+    for(let c=it+1;c<fim;c++)n[c]=mais(v[c],r[c])
+    if(tipo=='p')n[13]=v[13]==null?null:(v[13]*v[4]+r[13]*r[4])/(v[4]+r[4]);else{n[7]=n[11]?n[10]/n[11]:null;n[8]=n[13]?3600*n[12]/n[13]:null}
+    n[15]=atual;if(ts.includes(n[16]))n[17]=atual;m.set(r[0],n)}
+  return junta[k]=[...m.values()]
+}
+function jogadores(){
+  const J=X.jog,t=jog.tipo,p=t=='p',per=jog.era?jog.periodo:'atual',soma=per=='carreiras'||per=='melhores'
+  for(const [id,v,r] of [['jEra',jog.era,[J.atual(D.temporada),J.historia]],['jTipo',t,J.tipos]])[...$(id).children].forEach((b,i)=>{b.textContent=r[i];b.setAttribute('aria-pressed',b.value==v)})
+  $('jBusca').placeholder=J.busca;for(const [id,r] of [['jBusca',J.busca],['jPeriodo',J.periodo],['jTime',J.time],['jPos',J.posicao]])$(id).setAttribute('aria-label',r)
+  $('jPeriodo').hidden=!jog.era;$('jTime').hidden=soma;$('jPos').hidden=!p||per=='melhores';$('jBusca').hidden=per=='melhores'
+  const falta=async()=>{await arquivo('indice');const a=String(NHL_ATUAL());await Promise.all([arquivo(a),...(per=='atual'?[]:[arquivo(per)])])}
+  const s=+(per=='atual'?NHL_ATUAL():per)
+  if(!window.NHL?.indice||!NHL[NHL_ATUAL()]||(per!='atual'&&!NHL[per])){$('jMsg').hidden=false;$('jMsg').textContent=X.carregando;falta().then(()=>{if(vista=='players')jogadores()},()=>$('jMsg').textContent=X.erro);return}
+  $('jMsg').hidden=true
+  const opcoes=(id,v,lista)=>{$(id).replaceChildren(...lista.map(([a,b])=>cria('option',{value:a},b)));$(id).value=v}
+  opcoes('jPeriodo',jog.periodo,[['carreiras',J.carreiras],['melhores',J.melhores],...NHL.indice.temporadas.map(([a])=>[a,temp(a)])])
+  const it=p?3:2,linhas=soma?historia(t,per):NHL[s][t],times=r=>(r[it]||'').split(',').map(x=>x.trim())
+  if(!soma){const ts=[...new Set(linhas.flatMap(times))].filter(Boolean).sort();if(!ts.includes(jog.time))jog.time='';opcoes('jTime',jog.time,[['',J.todos],...ts.map(x=>[x,x])])}
+  opcoes('jPos',jog.pos,[['',J.pos[0]],['A',J.pos[1]],['D',J.pos[2]]])
+  // Médias de goleiro só valem com um mínimo de jogos; quem não chega lá vai para o fim, sem posição
+  const mins=Object.fromEntries(NHL.indice.temporadas),taxa=c=>!p&&(c==7||c==8),minimo=per=='carreiras'?MIN_CARREIRA:soma?0:NHL[s].min
+  const vale=(r,c)=>r[c]!=null&&(!taxa(c)||(per=='melhores'?r[14]!=NHL_ATUAL()&&r[3]>=mins[r[14]]:r[3]>=minimo))
+  const base=linhas.filter(r=>(soma||!jog.time||times(r).includes(jog.time))&&(!p||per=='melhores'||!jog.pos||(r[2]=='D')==(jog.pos=='D')))
+  const des=p?[7,5]:[4],ji=p?4:3,ordena=(c,dir)=>[...base].sort((a,b)=>vale(b,c)-vale(a,c)||(vale(a,c)?dir*(a[c]-b[c]):0)||des.reduce((x,k)=>x||b[k]-a[k],0)||a[ji]-b[ji])
+  const tempo=v=>{v=Math.round(v);return Math.floor(v/60)+':'+String(v%60).padStart(2,'0')},f=(c,v)=>v==null?'–':p?c==13?tempo(v):c==8&&v>0?'+'+num(v):num(v):c==7?num(v,3):c==8?num(v,2):num(v)
+  const cols=J[t].map(([sigla,nome],i)=>({c:i+(p?4:3),sigla,nome})),quando=r=>per=='carreiras'?r[17]:per=='melhores'?r[14]:s,onde=r=>per=='carreiras'?r[16]:times(r).at(-1)
+  const [oc,od]=jog.ord[t],padrao=c=>!p&&c==8?1:-1,muda=(c,d)=>{jog.ord[t]=[c,d??padrao(c)];jog.n=50;jogadores()}
+  $('jLideres').replaceChildren(...LIDER[t].map(c=>base.some(r=>vale(r,c))?c:ji).map(c=>{const l=ordena(c,padrao(c)).filter(r=>vale(r,c)).slice(0,4),a=l[0],col=cols.find(x=>x.c==c);if(!a)return ''
+    const q=r=>r[1]+(per=='melhores'?' '+temp(r[14]):'')
+    return cria('button',{className:'cartao kpi lider'+(c==oc?' on':''),onclick:()=>muda(c)},cria('h2',{},col.nome),cria('div',{className:'m'},cria('span',{className:'n'},f(c,a[c])),cria('span',{className:'d'},cria('b',{},escudoEm(onde(a),quando(a)),a[1]),per=='carreiras'?`${String(a[14]).slice(0,4)}–${String(a[15]).slice(4)}`:per=='melhores'?temp(a[14]):times(a).join(', '))),cria('ol',{},...l.slice(1).map(r=>cria('li',{},cria('span',{},q(r)),cria('b',{},f(c,r[c]))))))}))
+  let lista=ordena(oc,od).map((r,i)=>[vale(r,oc)?i+1:'–',r]);if(per=='melhores')lista=lista.filter(([i])=>i!='–'&&i<=100)
+  const ativos=per=='carreiras'?new Set(NHL[NHL_ATUAL()][t].map(r=>r[0])):null,b=per=='melhores'?'':simples(jog.busca.trim());if(b)lista=lista.filter(([,r])=>simples(r[1]).includes(b))
+  const total=lista.length;lista=lista.slice(0,jog.n)
+  const cab=()=>cria('thead',{},cria('tr',{},cria('th',{scope:'col'},'#'),cria('th',{scope:'col'},J.jogador),...cols.map(({c,sigla,nome})=>{const th=cria('th',{scope:'col'},cria('button',{title:nome,onclick:()=>muda(c,c==oc?-od:null)},sigla+(c==oc?od<0?' ▾':' ▴':'')));if(c==oc)th.setAttribute('aria-sort',od<0?'descending':'ascending');return th})))
+  const corpo=v=>cria('tbody',{},...v.map(([i,r])=>cria('tr',{},cria('td',{},i+''),cria('td',{},cria('div',{className:'com'},escudoEm(onde(r),quando(r)),cria('span',{},r[1],ativos?.has(r[0])?cria('span',{className:'wc'},J.ativo):'',cria('small',{},[p?J.siglaPos[r[2]]||r[2]:'',per=='carreiras'?`${String(r[14]).slice(0,4)}–${String(r[15]).slice(4)}`:per=='melhores'?temp(r[14]):'',times(r).join(', ')].filter(Boolean).join(' · '))))),...cols.map(({c})=>cria('td',{className:c==oc?'on':''},f(c,r[c]))))))
+  const largo=innerWidth>=1800&&lista.length>10,m=largo?Math.ceil(lista.length/2):lista.length
+  $('jTab1').replaceChildren(cab(),corpo(lista.slice(0,m)));$('jTab2').replaceChildren(...(largo?[cab(),corpo(lista.slice(m))]:[]));$('jTab2').parentNode.hidden=!largo;$('jTab1').parentNode.parentNode.className=largo?'duas':''
+  $('jTitulo').textContent=per=='atual'?J.titulo(D.temporada):per=='carreiras'?J.carreiras:per=='melhores'?J.melhores:J.titulo(temp(s))
+  $('jInfo').textContent=total?J.mostra(num(lista.length),num(total)):J.nada;$('mais').hidden=lista.length>=total;$('mais').textContent=J.mais
+  $('jNota').textContent=J.nota+(p?'':' '+J.minimo(per=='melhores'?0:minimo))+(jog.era?' '+J.falta:'')+' '+cols.map(x=>`${x.sigla}: ${x.nome.toLowerCase()}`).join('; ')+'.'
+}
+for(const [id,k] of [['jEra','era'],['jTipo','tipo']])$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;jog[k]=b.value;jog.n=50;jogadores()}
+for(const [id,k] of [['jPeriodo','periodo'],['jTime','time'],['jPos','pos'],['jBusca','busca']])$(id).oninput=e=>{jog[k]=e.target.value;jog.n=50;jogadores()}
+$('mais').onclick=()=>{jog.n+=50;jogadores()}
 function desenha(){
   if(!D)return
   if(vista=='overview'){kpis();pista();grafico();dispersao();linhas($('top'),ordem.slice(0,innerWidth>=1800?13:8));divisoes()}
   if(vista=='teams'){const l=ordem.filter(s=>conf=='Todos'||D.times[s].conferencia==conf),m=innerWidth>=1800?l.length/2:l.length;linhas($('linhas'),l.slice(0,m));linhas($('linhas2'),l.slice(m));$('tab2').hidden=m==l.length;ficha()}
+  if(vista=='players')jogadores()
   if(vista=='games')jogos()
   if(vista=='method')metodo()
 }
@@ -286,6 +358,7 @@ function textos(){
 function rota(){const h=location.hash.slice(1);vista=VISTAS.includes(h)?h:'overview';some();textos();scrollTo(0,0)}
 function inicia(d){
   if(D&&D.atualizado==d.atualizado)return
+  if(window.NHL?.indice){delete NHL[NHL.indice.atual];junta={}} // os jogadores também mudaram
   D=d;ordem=Object.keys(D.times).sort((a,b)=>D.times[b].titulo-D.times[a].titulo);sel=sel||ordem[0]
   const alfa=Object.keys(D.times).sort((x,y)=>nome(x).localeCompare(nome(y)));$('escolha').replaceChildren(...alfa.map(s=>cria('option',{value:s},nome(s))));$('escolha').value=sel;$('listaTimes').replaceChildren(...alfa.map(s=>cria('option',{value:nome(s)})));textos()
 }
@@ -297,7 +370,7 @@ const acha=(exato)=>{const v=$('busca').value.trim().toLowerCase();if(!v||!D)ret
 $('busca').oninput=()=>acha(true);$('busca').onkeydown=e=>{if(e.key=='Enter')acha(false)}
 $('filtro').onclick=e=>{const b=e.target.closest('button');if(!b)return;conf=b.value;for(const x of $('filtro').children)x.setAttribute('aria-pressed',x==b);desenha()}
 for(const e of ['pointermove','pointerdown'])$('grafico').addEventListener(e,mostra);$('grafico').addEventListener('pointerleave',some)
-addEventListener('hashchange',rota);let larg=0;const obs=new ResizeObserver(()=>{const w=$('principal').clientWidth;if(D&&w!=larg){larg=w;some();if(vista=='overview'||vista=='teams')desenha()}});obs.observe($('principal'))
+addEventListener('hashchange',rota);let larg=0;const obs=new ResizeObserver(()=>{const w=$('principal').clientWidth;if(D&&w!=larg){larg=w;some();if(vista=='overview'||vista=='teams'||vista=='players')desenha()}});obs.observe($('principal'))
 rota()
 // Script em vez de fetch: funciona também com a página aberta direto do disco
 const carrega=()=>{const s=cria('script',{src:'dados.js?t='+Math.floor(Date.now()/3e5),onload:()=>{s.remove();inicia(window.DADOS)},onerror:()=>{s.remove();if(!D){falhou=true;textos()}}});document.head.append(s)}

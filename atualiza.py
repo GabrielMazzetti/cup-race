@@ -16,16 +16,18 @@ import numpy as np
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
+import jogadores
 import motor
 
 API = "https://api-web.nhle.com/v1/"
 ENCERRADO = {"FINAL", "OFF"}
+PUBLICADO = "https://gabrielmazzetti.github.io/cup-race/jogadores/"
 
 
 def baixa(caminho, tentativas=4):
     for i in range(tentativas):
         try:
-            pedido = urllib.request.Request(API + caminho, headers={"User-Agent": "Mozilla/5.0"})
+            pedido = urllib.request.Request(API + caminho, headers={"User-Agent": "cup-race/1.0"})
             with urllib.request.urlopen(pedido, timeout=30) as r:
                 return json.load(r)
         except OSError:
@@ -125,6 +127,15 @@ def main():
     os.makedirs(os.path.join(AQUI, "site"), exist_ok=True)
     with open(os.path.join(AQUI, "site", "dados.js"), "w", encoding="utf-8") as a:
         a.write("window.DADOS=" + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + "\n")
+    # Um problema nas estatísticas dos jogadores não pode impedir a atualização das chances: mantém a versão que está no ar
+    temporada = ano * 10000 + ano + 1
+    try:
+        jogadores.grava_temporada(temporada)
+    except Exception as e:
+        print("jogadores não atualizados:", repr(e))
+        with urllib.request.urlopen(f"{PUBLICADO}{temporada}.js", timeout=30) as r, \
+                open(os.path.join(jogadores.PASTA, f"{temporada}.js"), "wb") as a:
+            a.write(r.read())
     print(saida["ultimo_dia"], saida["jogos_feitos"], "de", saida["jogos_total"], "jogos")
     for n, v in sorted(saida["times"].items(), key=lambda x: -x[1]["titulo"]):
         print(f"{n} título {v['titulo']:6.1%} (7 dias {v['variacao']:+.1%}) playoffs {v['playoffs']:6.1%} "

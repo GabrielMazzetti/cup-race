@@ -19,8 +19,9 @@ Chances de título de cada time da NHL, recalculadas com os resultados da fase r
 | `modelo.json` | M10 congelado (treino de 2008 a 2024), modelo de jogo e histórico de cada time |
 | `motor.py` | Simula os jogos que faltam e aplica o M10 aos 16 classificados |
 | `atualiza.py` | Baixa os resultados, confere com a tabela oficial e grava `site/dados.js` |
+| `jogadores.py` | Estatísticas dos jogadores desde 1917-18. O `atualiza.py` usa para a temporada atual; rodar inteiro uma vez por ano, depois do `treina.py` |
 | `site/textos.js` | Os textos nos cinco idiomas |
-| `site/index.html` | A página, com quatro abas. Funciona publicada ou aberta direto do disco |
+| `site/index.html` | A página, com cinco abas. Funciona publicada ou aberta direto do disco |
 | `treina.py` | Gera o `modelo.json`. Só roda no projeto completo, uma vez por temporada (mudar `ANO`) |
 | `.github/workflows/atualiza.yml` | Atualiza e publica no GitHub Pages |
 
