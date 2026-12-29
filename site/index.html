@@ -91,7 +91,7 @@ td button{border:0;background:none;padding:2px 0;text-align:left;min-height:40px
 
 #painel{width:min(1120px,calc(100vw - 24px));max-width:none;height:min(860px,calc(100dvh - 24px));max-height:none;padding:0;border:0;border-radius:12px;background:var(--fundo);color:var(--tinta);overflow:hidden;box-shadow:0 24px 70px #0d182280}#painel[open]{display:flex;flex-direction:column}#painel::backdrop{background:#0d1822b8}
 .faixa{display:flex;align-items:center;gap:18px;padding:16px 20px;color:#fff;background:linear-gradient(100deg,#0d1822 35%,var(--c))}.faixa img{width:108px;height:72px;object-fit:contain}.faixa h2{font-size:26px}.faixa p{color:#d5dee8;font-size:14px}.faixa .x{margin-left:auto;align-self:flex-start;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff59;background:#0d1822b3;color:#fff;font-size:20px;flex:none}
-#pAbas{margin:14px 20px 0;align-self:flex-start;flex:none}#pCorpo{overflow-y:auto;padding:14px 20px 24px;flex:1}#pCorpo h3{font-size:16px;margin:22px 0 10px}#pCorpo>h3:first-child{margin-top:4px}
+#pAbas{margin:14px 20px 0;align-self:flex-start;flex:none}#pCorpo{overflow-y:auto;padding:14px 20px 24px;flex:1}#pCorpo h3{font-size:16px;margin:22px 0 10px}#pCorpo>h3:first-child{margin-top:4px}.conto{margin:18px 0 4px;max-width:78ch;font-size:16px;line-height:1.6}
 .fatos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.fatos div{background:#fafbfd;border:1px solid var(--fio);border-radius:8px;padding:10px 14px;font-size:13px;color:var(--suave)}.fatos b{display:block;font-size:22px;color:var(--tinta);line-height:1.25}
 .copas{display:flex;flex-wrap:wrap;gap:7px}.copas span{background:var(--pale);border:1px solid var(--ouro2);border-radius:6px;padding:3px 10px;font-weight:700}
 .epocas{display:flex;flex-wrap:wrap;gap:12px}.epocas div{background:#fff;border:1px solid var(--fio);border-radius:8px;padding:8px 10px;text-align:center;font-size:12.5px;color:var(--suave);width:128px}.epocas img{display:block;width:100%;height:62px;object-fit:contain;margin-bottom:4px}
@@ -375,13 +375,14 @@ function abre(s,aba){
   ;[...$('pAbas').children].forEach((b,i)=>{b.textContent=C.abas[i];b.setAttribute('aria-pressed',b.value==aba)})
   if(!p.open)p.showModal();$('pCorpo').scrollTop=0;$('pCorpo').textContent=X.carregando
   const atual=()=>aberto[0]==s&&aberto[1]==aba
-  Promise.all([dosTimes('elencos'),arquivo('indice').then(()=>arquivo(String(NHL_ATUAL())))]).then(()=>{if(atual())$('pCorpo').replaceChildren(...({historia:pHistoria,elenco:pElenco,idolos:pIdolos})[aba](s,h,C).filter(Boolean))},()=>{if(atual())$('pCorpo').textContent=X.erro})
+  Promise.all([dosTimes('elencos'),aba=='historia'&&dosTimes('textos').catch(()=>{}),arquivo('indice').then(()=>arquivo(String(NHL_ATUAL())))]).then(()=>{if(atual())$('pCorpo').replaceChildren(...({historia:pHistoria,elenco:pElenco,idolos:pIdolos})[aba](s,h,C).filter(Boolean))},()=>{if(atual())$('pCorpo').textContent=X.erro})
 }
 const h3=t=>cria('h3',{},t), tabela=(cab,linhas,some=[])=>cria('table',{className:'mini'},cria('thead',{},cria('tr',{},...cab.map((c,i)=>cria('th',{scope:'col',className:some.includes(i)?'some':''},c)))),cria('tbody',{},...linhas.map(l=>cria('tr',{},...l.map((v,i)=>cria('td',{className:some.includes(i)?'some':''},v??'–'))))))
 function pHistoria(s,h,C){
   const ano=x=>+String(x).slice(0,4),fim=x=>x?+String(x).slice(4):null,vistos=new Set()
   const logos=h.nomes.flatMap(([,t,a,b])=>(NHL.indice.escudos[t]||[]).filter(([x,y])=>x<=(b||1e9)&&(y||1e9)>=a)).filter(([,,u])=>!vistos.has(u)&&vistos.add(u))
   return [cria('div',{className:'fatos'},...[[temp(h.estreia),C.estreia],[h.copas.length,C.titulos],[num(h.playoffs),C.playoffs],[h.capitaes[0]&&!h.capitaes[0][2]?h.capitaes[0][0]:'–',C.capitao]].map(([v,t])=>cria('div',{},cria('b',{},v+''),t))),
+    TIMES.textos?.[s]&&cria('p',{className:'conto'},TIMES.textos[s][$('lang').value]),
     h.copas.length&&h3(C.anos),h.copas.length&&cria('div',{className:'copas'},...h.copas.map(a=>cria('span',{},a+''))),s=='MTL'&&cria('p',{className:'peq',style:{marginTop:'8px'}},C.mtl),
     h.nomes.length>1&&h3(C.nomes),h.nomes.length>1&&cria('ol',{className:'linhaT'},...h.nomes.map(([n,,a,b])=>cria('li',{},cria('b',{},deAte(ano(a),fim(b))),n))),
     h3(C.escudos),cria('div',{className:'epocas'},...logos.map(([a,b,u])=>{const i=cria('img',{alt:'',src:`https://assets.nhle.com/logos/nhl/svg/${u}_light.svg`}),d=cria('div',{},i,deAte(ano(a),b>=NHL_ATUAL()?null:fim(b)));i.onerror=()=>d.remove();return d})),
