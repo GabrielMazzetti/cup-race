@@ -18,10 +18,11 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import jogadores
 import motor
+import times
 
 API = "https://api-web.nhle.com/v1/"
 ENCERRADO = {"FINAL", "OFF"}
-PUBLICADO = "https://gabrielmazzetti.github.io/cup-race/jogadores/"
+PUBLICADO = "https://gabrielmazzetti.github.io/cup-race/"
 
 
 def baixa(caminho, tentativas=4):
@@ -127,15 +128,15 @@ def main():
     os.makedirs(os.path.join(AQUI, "site"), exist_ok=True)
     with open(os.path.join(AQUI, "site", "dados.js"), "w", encoding="utf-8") as a:
         a.write("window.DADOS=" + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + "\n")
-    # Um problema nas estatísticas dos jogadores não pode impedir a atualização das chances: mantém a versão que está no ar
+    # Um problema nos jogadores ou nos elencos não pode impedir a atualização das chances: mantém a versão que está no ar
     temporada = ano * 10000 + ano + 1
-    try:
-        jogadores.grava_temporada(temporada)
-    except Exception as e:
-        print("jogadores não atualizados:", repr(e))
-        with urllib.request.urlopen(f"{PUBLICADO}{temporada}.js", timeout=30) as r, \
-                open(os.path.join(jogadores.PASTA, f"{temporada}.js"), "wb") as a:
-            a.write(r.read())
+    for grava, arquivo in ((jogadores.grava_temporada, f"jogadores/{temporada}.js"), (times.grava_elencos, "times/elencos.js")):
+        try:
+            grava(temporada)
+        except Exception as e:
+            print(arquivo, "não atualizado:", repr(e))
+            with urllib.request.urlopen(PUBLICADO + arquivo, timeout=30) as r, open(os.path.join(AQUI, "site", arquivo), "wb") as a:
+                a.write(r.read())
     print(saida["ultimo_dia"], saida["jogos_feitos"], "de", saida["jogos_total"], "jogos")
     for n, v in sorted(saida["times"].items(), key=lambda x: -x[1]["titulo"]):
         print(f"{n} título {v['titulo']:6.1%} (7 dias {v['variacao']:+.1%}) playoffs {v['playoffs']:6.1%} "

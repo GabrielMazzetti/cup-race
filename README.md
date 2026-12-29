@@ -20,6 +20,7 @@ Chances de título de cada time da NHL, recalculadas com os resultados da fase r
 | `motor.py` | Simula os jogos que faltam e aplica o M10 aos 16 classificados |
 | `atualiza.py` | Baixa os resultados, confere com a tabela oficial e grava `site/dados.js` |
 | `jogadores.py` | Estatísticas dos jogadores desde 1917-18. O `atualiza.py` usa para a temporada atual; rodar inteiro uma vez por ano, depois do `treina.py` |
+| `times.py` | Elenco, história e ídolos dos 32 times. O `atualiza.py` usa para os elencos; rodar inteiro uma vez por ano |
 | `site/textos.js` | Os textos nos cinco idiomas |
 | `site/index.html` | A página, com cinco abas. Funciona publicada ou aberta direto do disco |
 | `treina.py` | Gera o `modelo.json`. Só roda no projeto completo, uma vez por temporada (mudar `ANO`) |
