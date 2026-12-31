@@ -131,7 +131,8 @@ def main():
         a.write("window.DADOS=" + json.dumps(saida, ensure_ascii=False, separators=(",", ":")) + "\n")
     # Um problema nos jogadores ou nos elencos não pode impedir a atualização das chances: mantém a versão que está no ar
     temporada = ano * 10000 + ano + 1
-    for grava, arquivo in ((jogadores.grava_temporada, f"jogadores/{temporada}.js"), (times.grava_elencos, "times/elencos.js")):
+    for grava, arquivo in ((jogadores.grava_temporada, f"jogadores/{temporada}.js"), (times.grava_elencos, "times/elencos.js"),
+                          (lambda s: times.grava_classificacao(s, oficial.values()), "times/classificacao_atual.js")):
         try:
             grava(temporada)
         except Exception as e:

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482194']={"nome":"Ethan Edwards","num":73,"pos":"D","nasc":"2002-06-06","cidade":"Grande Prairie","estado":"Alberta","pais":"CAN","cm":178,"kg":80,"lado":"L","foto":true,"draft":[2020,"NJD",4,120],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

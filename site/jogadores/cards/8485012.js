@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485012']={"nome":"Kirill Zarubin","num":40,"pos":"G","nasc":"2005-09-20","cidade":"Penza","estado":null,"pais":"RUS","cm":191,"kg":81,"lado":"L","foto":false,"draft":[2024,"CGY",3,84],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

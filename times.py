@@ -1,8 +1,8 @@
-"""Elenco, história e ídolos dos 32 times, para "Conheça os times", na aba Times.
+"""Elenco, história e ídolos dos 32 times, para "Conheça os times", e classificação de todas as temporadas, na aba Times.
 
-atualiza.py usa grava_elencos() a cada atualização. A história só muda uma vez por ano:
+atualiza.py usa grava_elencos() e grava_classificacao() a cada atualização. O resto só muda uma vez por ano:
 
-Uso: python times.py   (refaz site/times/historia.js e site/times/elencos.js)
+Uso: python times.py   (refaz historia.js, classificacao.js e elencos.js, em site/times/)
 """
 import html
 import json
@@ -114,6 +114,47 @@ def historia():
     return saida
 
 
+def classificacao(tabelas, resultados={}):
+    """{"nomes": [nome], "temporadas": {temporada: [linha]}}, com os times na ordem oficial de cada divisão. Linha:
+    [sigla, nome, conferência, divisão, posição na divisão, na conferência, na liga, J, V, D, E, DP, PTS, GP, GC, situação]
+    Situação: 0 fora dos playoffs, 1 nos playoffs, 2 campeão da Stanley Cup, None na temporada em andamento."""
+    nomes, saida = {}, {}
+    for s, tabela in tabelas.items():
+        linhas = []
+        for x in tabela:
+            assert x["seasonId"] == s, f"classificação de outra temporada em {s}"
+            j, v, d, e, dp = (x[k] for k in ("gamesPlayed", "wins", "losses", "ties", "otLosses"))
+            assert j == v + d + e + dp and x["points"] == 2 * v + e + dp, f"pontos não fecham: {s} {x['teamAbbrev']}"
+            sigla = {"CBN": "CLE"}.get(x["teamAbbrev"]["default"], x["teamAbbrev"]["default"])  # Barons: igual às estatísticas dos jogadores
+            nome = re.sub(r" \(\d+\)$", "", x["teamName"]["default"])
+            # Em 2020-21 as divisões levavam nome de patrocinador ("Scotia North")
+            div = (x.get("divisionName") or "").split(" ")[-1]
+            linhas.append([sigla, nomes.setdefault(nome, len(nomes)), x.get("conferenceName") or "", div, x["divisionSequence"],
+                           x["conferenceSequence"], x["leagueSequence"], j, v, d, e, dp, x["points"], x["goalFor"], x["goalAgainst"],
+                           resultados.get((s, sigla))])
+        saida[s] = sorted(linhas, key=lambda r: (r[2], r[3], r[4], r[6]))
+    return {"nomes": list(nomes), "temporadas": saida}
+
+
+def grava_classificacao(atual, tabela):
+    grava("classificacao_atual", classificacao({atual: tabela}))
+
+
+def grava_classificacoes(atual):
+    """Temporadas encerradas. Em 1918-19 a final foi cancelada e em 1924-25 a Copa ficou com um time de outra liga: sem campeão da NHL."""
+    fim = {x["id"]: x["standingsEnd"] for x in baixa("https://api-web.nhle.com/v1/standings-season")["seasons"] if x["id"] < atual}
+    with ThreadPoolExecutor(6) as ex:
+        tabelas = dict(zip(fim, ex.map(lambda d: baixa(f"https://api-web.nhle.com/v1/standings/{d}")["standings"], fim.values())))
+    r = {(x["seasonId"], {"CBN": "CLE"}.get(x["triCode"], x["triCode"])): 2 if x["decision"] == "W" and x["seriesTitle"] == "Stanley Cup Final" else int(bool(x["inPlayoffs"]))
+         for x in todas("franchise-season-results?cayenneExp=gameTypeId=2")}
+    v = classificacao(tabelas, r)
+    for s, linhas in v["temporadas"].items():
+        assert all(x[15] is not None for x in linhas), f"playoffs sem informação em {s}"
+        assert sum(x[15] == 2 for x in linhas) == (s not in (19181919, 19241925)), f"campeão de {s}"
+    grava("classificacao", v)
+    print("classificação:", len(v["temporadas"]), "temporadas")
+
+
 def main():
     with open(os.path.join(AQUI, "modelo.json"), encoding="utf-8") as a:
         ano = json.load(a)["temporada"]
@@ -122,6 +163,7 @@ def main():
         if len(v["copas"]) != v["copas_oficial"]:
             print("copas a conferir:", t, v["copas_oficial"], v["copas"])
     grava("historia", h)
+    grava_classificacoes(ano * 10000 + ano + 1)
     grava_elencos(ano * 10000 + ano + 1)
 
 

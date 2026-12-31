@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8477384']={"nome":"Joshua Brown","num":44,"pos":"D","nasc":"1994-01-21","cidade":"London","estado":"Ontario","pais":"CAN","cm":198,"kg":102,"lado":"R","foto":true,"draft":[2013,"FLA",6,152],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[[20192020,2,0,0,0],[20212022,1,0,0,0],[20242025,1,0,0,0]]}
