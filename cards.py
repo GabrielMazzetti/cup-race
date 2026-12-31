@@ -12,6 +12,7 @@ Uso: python cards.py   (refaz site/jogadores/cards/ inteiro; leva alguns minutos
 import html
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -113,12 +114,41 @@ def simples(t):
     return unicodedata.normalize("NFKD", html.unescape(t)).encode("ascii", "ignore").decode().lower()
 
 
+ACERVO = "https://forge-dapi.d3.nhle.com/v2/content/en-us/photos?$limit=100&"
+JOGANDO = re.compile(r"\b(skates|saves?|defends|shoots|controls|handles|tends|warms up|battles|passes|plays the puck|moves the puck|carries)\b")
+FORA_DE_JOGO = re.compile(r"practice|training camp|media|poses|headshot|portrait|interview|locker|draft|bench|anthem|ceremony|statue|former|coach")
+
+
+def acervo_da_nhl(filtro):
+    pedido = urllib.request.Request(ACERVO + filtro, headers={"User-Agent": "cup-race/1.0"})
+    try:
+        with urllib.request.urlopen(pedido, timeout=30) as r:
+            return json.load(r)["items"]
+    except (OSError, ValueError, KeyError):
+        return []
+
+
+def escolhe_foto(nome, fotos):
+    """A foto de jogo mais nova entre estas: o nome do jogador antes de qualquer outro na legenda, com o número e um
+    verbo de jogo logo depois. As legendas de vídeo não têm número e às vezes mostram o adversário, então ficam de fora."""
+    for f in sorted(fotos, key=lambda f: f["contentDate"], reverse=True):
+        legenda = simples(f["fields"].get("caption") or "")
+        onde, imagem = legenda.find(simples(nome)), (f.get("image") or {}).get("templateUrl") or ""
+        depois = legenda[onde + len(nome):onde + len(nome) + 75]
+        if (0 <= onde < 90 and "#" not in legenda[:onde] and JOGANDO.search(depois) and re.match(r" ?[#(]\d", depois) and not FORA_DE_JOGO.search(legenda)
+                and "/prd/" in imagem and sum(t["slug"].startswith("playerid-") for t in f.get("tags", [])) < 2):
+            autor = re.findall(r"\(Photo by ([^)]+)\)", f["fields"]["caption"]) or [f["fields"].get("credit") or "NHL"]
+            return [imagem.split("/prd/")[1], autor[0]]
+
+
 def confere_fotos(publicado):
     """Fotos em jogo do verso do card. A NHL usa uma vista da arena, igual para vários jogadores, quando não tem foto de alguém
     (é comum depois de uma troca de time), então a página só mostra as fotos aprovadas aqui; nos outros cards, repete o retrato.
 
-    fotos.js: {"dia", "ok": {id: versão da foto}, "nao": {id: versão}}. A lista inicial foi conferida olhando foto por foto. Quando
-    a NHL troca uma foto, a nova só é aprovada se a legenda gravada no arquivo tiver o nome do jogador e ninguém mais usar a mesma.
+    verso.js: fotos escolhidas olhando uma por uma, que valem antes de qualquer outra: {id: [foto, autoria]} no acervo da NHL
+    ou {id: [autoria, página, licença, endereço da licença]} nas de licença livre, guardadas em jogadores/fotos/.
+    fotos.js: {"dia", "ok": {id: versão da foto}, "nao": {id: versão}, "acervo": {id: [foto, autoria]}}.
+    A lista inicial foi conferida olhando foto por foto. Quando a NHL troca uma foto, a nova só é aprovada se a legenda gravada no arquivo tiver o nome do jogador e ninguém mais usar a mesma.
     Consulta a NHL uma vez por dia; nas outras rodadas, reaproveita a lista que já está no ar."""
     F, hoje = le("jogadores/cards/fotos.js"), time.strftime("%Y-%m-%d", time.gmtime())
     try:
@@ -161,8 +191,16 @@ def confere_fotos(publicado):
         mudou = [i for i in ids if V[i] and V[i] not in (F["ok"].get(i), F["nao"].get(i))]
         nome = dict(zip(mudou, ex.map(lambda i: vezes[V[i]] == 1 and tem_nome(i), mudou)))
     ok = {i: V[i] for i in ids if V[i] and (nome[i] if i in nome else i in F["ok"])}
-    grava("fotos", {"dia": hoje, "ok": ok, "nao": {i: V[i] for i in ids if V[i] and i not in ok}})
-    print("fotos em jogo:", len(ok), "aprovadas de", len(ids), "|", len(mudou), "mudaram,", sum(nome.values()), "aprovadas pela legenda")
+    # Quem ficou sem foto (estreantes e trocados de time): procura nas marcadas com o jogador e nas 2.000 últimas da NHL, uns três dias
+    acervo, escolhidas = {i: x for i, x in F.get("acervo", {}).items() if i not in ok}, le("jogadores/cards/verso.js")
+    faltam = {i: le(f"jogadores/cards/{i}.js")["nome"] for i in ids if i not in ok and i not in escolhidas and i not in acervo}
+    with ThreadPoolExecutor(4) as ex:
+        novas = [f for v in ex.map(lambda k: acervo_da_nhl(f"$skip={k}"), range(0, 2000, 100)) for f in v] if faltam else []
+        for i, marcadas in zip(faltam, ex.map(lambda i: acervo_da_nhl(f"tags.slug=playerid-{i}"), faltam)):
+            if x := escolhe_foto(faltam[i], novas + marcadas):
+                acervo[i] = x
+    grava("fotos", {"dia": hoje, "ok": ok, "nao": {i: V[i] for i in ids if V[i] and i not in ok}, "acervo": acervo})
+    print("fotos em jogo:", len(ok), "aprovadas de", len(ids), "|", len(mudou), "mudaram,", sum(nome.values()), "aprovadas pela legenda,", len(acervo), "do acervo")
 
 
 def main():
@@ -191,9 +229,10 @@ def main():
             or any(a["trophy"]["default"] not in FORA_DO_GELO | {"Stanley Cup"} for a in d.get("awards", []))]
     with ThreadPoolExecutor(8) as ex:
         C = dict(zip(fica, ex.map(lambda i: card(F[i], linhas.get(i, {})), fica)))
-    fotos = le("jogadores/cards/fotos.js")
+    fotos, verso = le("jogadores/cards/fotos.js"), le("jogadores/cards/verso.js")
     shutil.rmtree(PASTA, ignore_errors=True)
     grava("fotos", fotos)
+    grava("verso", verso)
     for i, c in C.items():
         grava(i, c)
     nomes = {x["triCode"]: x["fullName"].split(" (")[0] for x in baixa(API + "team")["data"]}

@@ -20,7 +20,7 @@ Chances de título de cada time da NHL, recalculadas com os resultados da fase r
 | `motor.py` | Simula os jogos que faltam e aplica o M10 aos 16 classificados |
 | `atualiza.py` | Baixa os resultados, confere com a tabela oficial e grava `site/dados.js` |
 | `jogadores.py` | Estatísticas dos jogadores desde 1917-18. O `atualiza.py` usa para a temporada atual; rodar inteiro uma vez por ano, depois do `treina.py` |
-| `cards.py` | Cards dos jogadores: todos os atuais e as lendas (Hall da Fama, 100 maiores da NHL, premiados e recordistas). O `atualiza.py` usa para quem estreia; rodar inteiro uma vez por ano, depois do `jogadores.py` e do `times.py`. Também confere, uma vez por dia, se a foto em jogo do verso é mesmo do jogador. Fotos de licença livre, para quem está sem foto na NHL, ficam em `site/jogadores/fotos/`, com o crédito em `FOTO_LIVRE` no `index.html` e no card |
+| `cards.py` | Cards dos jogadores: todos os atuais e as lendas (Hall da Fama, 100 maiores da NHL, premiados e recordistas). O `atualiza.py` usa para quem estreia; rodar inteiro uma vez por ano, depois do `jogadores.py` e do `times.py`. Também confere, uma vez por dia, se a foto em jogo do verso é mesmo do jogador e procura uma no acervo da NHL para quem estreou. As fotos escolhidas olhando uma por uma estão em `site/jogadores/cards/verso.js`, com o crédito, que aparece no card; as de licença livre (Wikimedia Commons) ficam em `site/jogadores/fotos/` |
 | `times.py` | Elenco, história e ídolos dos 32 times. O `atualiza.py` usa para os elencos; rodar inteiro uma vez por ano |
 | `site/textos.js` | Os textos nos cinco idiomas |
 | `site/index.html` | A página, com cinco abas. Funciona publicada ou aberta direto do disco |
