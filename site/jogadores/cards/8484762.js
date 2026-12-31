@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484762']={"nome":"Beckett Sennecke","num":45,"pos":"R","nasc":"2006-01-28","cidade":"Toronto","estado":"Ontario","pais":"CAN","cm":191,"kg":94,"lado":"R","foto":true,"draft":[2024,"ANA",1,3],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"ANA",82,23,37,60]],"playoffs":[[20252026,12,5,1,6]]}

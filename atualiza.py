@@ -16,6 +16,7 @@ import numpy as np
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
+import cards
 import jogadores
 import motor
 import times
@@ -137,6 +138,10 @@ def main():
             print(arquivo, "não atualizado:", repr(e))
             with urllib.request.urlopen(PUBLICADO + arquivo, timeout=30) as r, open(os.path.join(AQUI, "site", arquivo), "wb") as a:
                 a.write(r.read())
+    try:
+        cards.grava_novos(temporada, PUBLICADO)
+    except Exception as e:
+        print("cards novos não gerados:", repr(e))
     print(saida["ultimo_dia"], saida["jogos_feitos"], "de", saida["jogos_total"], "jogos")
     for n, v in sorted(saida["times"].items(), key=lambda x: -x[1]["titulo"]):
         print(f"{n} título {v['titulo']:6.1%} (7 dias {v['variacao']:+.1%}) playoffs {v['playoffs']:6.1%} "

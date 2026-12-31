@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480259']={"nome":"Ben Jones","num":18,"pos":"C","nasc":"1999-02-26","cidade":"Waterloo","estado":"Ontario","pais":"CAN","cm":183,"kg":85,"lado":"L","foto":true,"draft":[2017,"VGK",7,189],"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"VGK",2,0,0,0],[20242025,"MIN",26,0,0,0],[20252026,"MIN",28,1,2,3]],"playoffs":[]}

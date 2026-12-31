@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484152']={"nome":"Luca Cagnoni","num":42,"pos":"D","nasc":"2004-12-21","cidade":"Burnaby","estado":"British Columbia","pais":"CAN","cm":175,"kg":82,"lado":"L","foto":true,"draft":[2023,"SJS",4,123],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SJS",6,0,2,2],[20252026,"SJS",3,0,0,0]],"playoffs":[]}

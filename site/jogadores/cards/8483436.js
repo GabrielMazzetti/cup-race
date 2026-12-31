@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483436']={"nome":"Artem Duda","num":84,"pos":"D","nasc":"2004-04-08","cidade":"Moscow","estado":null,"pais":"RUS","cm":185,"kg":85,"lado":"L","foto":true,"draft":[2022,"ARI",2,36],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

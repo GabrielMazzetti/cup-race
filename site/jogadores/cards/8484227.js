@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484227']={"nome":"Will Smith","num":2,"pos":"C","nasc":"2005-03-17","cidade":"Boston","estado":"Massachusetts","pais":"USA","cm":183,"kg":82,"lado":"R","foto":true,"draft":[2023,"SJS",1,4],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SJS",74,18,27,45],[20252026,"SJS",69,24,35,59]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484180']={"nome":"Samuel Honzek","num":29,"pos":"L","nasc":"2004-11-12","cidade":"Trencin","estado":null,"pais":"SVK","cm":193,"kg":84,"lado":"L","foto":true,"draft":[2023,"CGY",1,16],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CGY",5,0,0,0],[20252026,"CGY",18,2,2,4]],"playoffs":[]}

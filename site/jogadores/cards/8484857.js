@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484857']={"nome":"Carter George","num":70,"pos":"G","nasc":"2006-05-20","cidade":"Thunder Bay","estado":"Ontario","pais":"CAN","cm":185,"kg":89,"lado":"L","foto":true,"draft":[2024,"LAK",2,57],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

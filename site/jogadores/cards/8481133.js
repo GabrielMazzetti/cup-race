@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481133']={"nome":"Cole Reinhardt","num":29,"pos":"L","nasc":"2000-02-01","cidade":"Calgary","estado":"Alberta","pais":"CAN","cm":185,"kg":94,"lado":"L","foto":true,"draft":[2020,"OTT",6,181],"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"OTT",1,0,0,0],[20242025,"OTT",17,1,1,2],[20252026,"VGK,FLA",59,9,6,15]],"playoffs":[]}

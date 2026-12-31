@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484242']={"nome":"Brayden Yager","num":29,"pos":"C","nasc":"2005-01-03","cidade":"Saskatoon","estado":"Saskatchewan","pais":"CAN","cm":180,"kg":82,"lado":"R","foto":true,"draft":[2023,"PIT",1,14],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"WPG",3,0,0,0]],"playoffs":[]}

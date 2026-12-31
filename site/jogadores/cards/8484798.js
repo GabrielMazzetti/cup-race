@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484798']={"nome":"Zeev Buium","num":8,"pos":"D","nasc":"2005-12-07","cidade":"San Diego","estado":"California","pais":"USA","cm":183,"kg":83,"lado":"L","foto":true,"draft":[2024,"MIN",1,12],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"MIN,VAN",76,6,20,26]],"playoffs":[[20242025,4,0,1,1]]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483424']={"nome":"Owen Beck","num":62,"pos":"C","nasc":"2004-02-03","cidade":"Port Hope","estado":"Ontario","pais":"CAN","cm":183,"kg":90,"lado":"R","foto":true,"draft":[2022,"MTL",2,33],"hof":false,"top100":false,"premios":[],"temporadas":[[20222023,"MTL",1,0,0,0],[20242025,"MTL",12,0,1,1],[20252026,"MTL",15,1,0,1]],"playoffs":[]}

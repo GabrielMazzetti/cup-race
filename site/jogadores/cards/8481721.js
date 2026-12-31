@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481721']={"nome":"Arseny Gritsyuk","num":81,"pos":"R","nasc":"2001-03-15","cidade":"Krasnoyarsk","estado":null,"pais":"RUS","cm":183,"kg":88,"lado":"L","foto":true,"draft":[2019,"NJD",5,129],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NJD",66,13,18,31]],"playoffs":[]}

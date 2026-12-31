@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482178']={"nome":"Ian Moore","num":3,"pos":"D","nasc":"2002-01-04","cidade":"Salt Lake City","estado":"Utah","pais":"USA","cm":191,"kg":95,"lado":"R","foto":true,"draft":[2020,"ANA",3,67],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"ANA",3,0,1,1],[20252026,"ANA",67,4,8,12]],"playoffs":[[20252026,10,1,0,1]]}

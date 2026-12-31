@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484428']={"nome":"Charles Alexis Legault","num":62,"pos":"D","nasc":"2003-09-05","cidade":"Montréal","estado":"Quebec","pais":"CAN","cm":193,"kg":100,"lado":"R","foto":true,"draft":[2023,"CAR",5,139],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"CAR",12,1,1,2]],"playoffs":[]}

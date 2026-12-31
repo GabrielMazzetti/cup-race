@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483890']={"nome":"Braeden Bowman","num":42,"pos":"R","nasc":"2003-06-26","cidade":"Kitchener","estado":"Ontario","pais":"CAN","cm":185,"kg":91,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"VGK",54,8,18,26]],"playoffs":[[20252026,1,0,0,0]]}

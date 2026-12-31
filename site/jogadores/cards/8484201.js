@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484201']={"nome":"Nico Myatovic","num":48,"pos":"L","nasc":"2004-12-01","cidade":"Prince George","estado":"British Columbia","pais":"CAN","cm":188,"kg":94,"lado":"L","foto":true,"draft":[2023,"ANA",2,33],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

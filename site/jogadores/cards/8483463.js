@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483463']={"nome":"Aleksanteri Kaskimaki","num":41,"pos":"C","nasc":"2004-02-06","cidade":"Espoo","estado":null,"pais":"FIN","cm":185,"kg":89,"lado":"L","foto":true,"draft":[2022,"STL",3,73],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"STL",5,0,0,0]],"playoffs":[]}

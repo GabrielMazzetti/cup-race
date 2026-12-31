@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482858']={"nome":"Ryker Evans","num":41,"pos":"D","nasc":"2001-12-13","cidade":"Calgary","estado":"Alberta","pais":"CAN","cm":183,"kg":90,"lado":"L","foto":true,"draft":[2021,"SEA",2,35],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"SEA",36,1,8,9],[20242025,"SEA",73,5,20,25],[20252026,"SEA",67,8,9,17]],"playoffs":[]}

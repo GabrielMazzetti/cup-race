@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484421']={"nome":"Eric Pohlkamp","num":48,"pos":"D","nasc":"2004-03-23","cidade":"Baxter","estado":"Minnesota","pais":"USA","cm":180,"kg":91,"lado":"R","foto":true,"draft":[2023,"SJS",5,132],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

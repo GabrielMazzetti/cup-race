@@ -1,0 +1,146 @@
+"""Cards colecionáveis dos jogadores: um arquivo pequeno por jogador, que a página só baixa quando alguém clica no nome.
+
+Têm card todos os que jogaram ou estão em um elenco na temporada atual e as lendas: Hall da Fama, os 100 maiores
+escolhidos pela NHL, vencedores de prêmios individuais, os 200 maiores pontuadores, os 75 goleiros com mais vitórias
+e os líderes de cada franquia. A temporada atual não fica no arquivo: a página soma a partir de site/jogadores/.
+
+atualiza.py usa grava_novos() para quem estreou depois da última geração. O resto só muda uma vez por ano, depois de
+jogadores.py e times.py:
+
+Uso: python cards.py   (refaz site/jogadores/cards/ inteiro; leva alguns minutos)
+"""
+import json
+import os
+import shutil
+import sys
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+from jogadores import API, AQUI, baixa
+
+SITE = os.path.join(AQUI, "site")
+PASTA = os.path.join(SITE, "jogadores", "cards")
+FORA_DO_GELO = {"Lester Patrick Trophy", "Jim Gregory General Manager of the Year Award", "E.J. McGuire Award of Excellence", "NHL Lifetime Achievement Award"}
+SEM_FOTO = 11875  # tamanho, em bytes, da silhueta que a NHL usa quando não há foto
+
+
+def le(caminho):
+    """Lê um dos arquivos .js do site."""
+    with open(os.path.join(SITE, caminho), encoding="utf-8") as a:
+        t = a.read()
+    return json.loads(t[t.index("]=") + 2:])
+
+
+def grava(nome, valor):
+    os.makedirs(PASTA, exist_ok=True)
+    with open(os.path.join(PASTA, f"{nome}.js"), "w", encoding="utf-8", newline="\n") as a:
+        a.write(f"(window.CARDS=window.CARDS||{{}})['{nome}']=" + json.dumps(valor, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
+def tem_foto(i):
+    pedido = urllib.request.Request(f"https://assets.nhle.com/mugs/nhl/latest/{i}.png", method="HEAD", headers={"User-Agent": "cup-race/1.0"})
+    try:
+        with urllib.request.urlopen(pedido, timeout=30) as r:
+            return int(r.headers["content-length"] or 0) != SEM_FOTO
+    except OSError:
+        return False
+
+
+def segundos(t):
+    m, s = t.split(":")
+    return 60 * int(m) + int(s)
+
+
+def ficha(i):
+    return baixa(f"https://api-web.nhle.com/v1/player/{i}/landing")
+
+
+def card(d, linhas):
+    """linhas: {"P" ou "G": temporadas regulares já encerradas, na ordem}, tiradas de site/jogadores/."""
+    nome = lambda x: x and x["default"]
+    gol = d["position"] == "G"
+    po = {}
+    for s in d.get("seasonTotals", []):
+        if s["leagueAbbrev"] != "NHL" or s["gameTypeId"] != 3 or not s.get("gamesPlayed"):
+            continue
+        v = [s["gamesPlayed"]] + ([s.get("wins"), s.get("shotsAgainst"), s.get("goalsAgainst"), s.get("shutouts"),
+                                   segundos(s["timeOnIce"]) if s.get("timeOnIce") else None] if gol
+                                  else [s.get("goals"), s.get("assists"), s.get("points")])
+        # Nos anos 1920, houve quem jogasse por dois times nos mesmos playoffs
+        po[s["season"]] = [x if y is None else y if x is None else x + y for x, y in zip(po.get(s["season"], [None] * len(v)), v)]
+    dr = d.get("draftDetails")
+    return {
+        "nome": nome(d["firstName"]) + " " + nome(d["lastName"]), "num": d.get("sweaterNumber"), "pos": d["position"],
+        "nasc": d.get("birthDate"), "cidade": nome(d.get("birthCity")), "estado": nome(d.get("birthStateProvince")), "pais": d.get("birthCountry"),
+        "cm": d.get("heightInCentimeters"), "kg": d.get("weightInKilograms"), "lado": d.get("shootsCatches"), "foto": tem_foto(d["playerId"]),
+        "draft": dr and [dr["year"], dr["teamAbbrev"], dr["round"], dr["overallPick"]],
+        "hof": bool(d.get("inHHOF")), "top100": bool(d.get("inTop100AllTime")),
+        "premios": [[a["trophy"]["default"], a["trophy"].get("fr"), sorted(s["seasonId"] for s in a["seasons"])] for a in d.get("awards", []) if a["trophy"]["default"] not in FORA_DO_GELO],
+        "temporadas": linhas.get("G" if gol else "P", []), "playoffs": [[s] + v for s, v in sorted(po.items())]}
+
+
+def nesta_temporada(atual):
+    n = le(f"jogadores/{atual}.js")
+    return {r[0] for t in "pg" for r in n[t]} | {p[0] for t in le("times/elencos.js").values() for p in t["elenco"]}
+
+
+def grava_novos(atual, publicado):
+    """Quem estreou desde a última geração. Reaproveita o card que já está no ar para não consultar a NHL a cada rodada."""
+    indice = le("jogadores/cards/indice.js")
+    novos = sorted(nesta_temporada(atual) - set(indice["tem"]))
+
+    def um(i):
+        try:
+            with urllib.request.urlopen(f"{publicado}jogadores/cards/{i}.js", timeout=20) as r, open(os.path.join(PASTA, f"{i}.js"), "wb") as a:
+                a.write(r.read())
+        except OSError:
+            try:
+                grava(i, card(ficha(i), {}))
+            except Exception as e:
+                return print("card não gerado:", i, repr(e))
+        return i
+
+    with ThreadPoolExecutor(4) as ex:
+        feitos = [i for i in ex.map(um, novos) if i]
+    grava("indice", {**indice, "tem": sorted(indice["tem"] + feitos)})
+    print("cards novos:", len(feitos), "de", len(novos))
+
+
+def main():
+    indice = le("jogadores/indice.js")
+    atual, temporadas = indice["atual"], sorted(s for s, _ in indice["temporadas"] if s < indice["atual"])
+    linhas = {}
+    for s in temporadas:
+        n = le(f"jogadores/{s}.js")
+        for r in n["p"]:
+            linhas.setdefault(r[0], {}).setdefault("P", []).append([s, r[3].replace(" ", ""), r[4], r[5], r[6], r[7]])
+        for r in n["g"]:  # jogos, vitórias, chutes, gols sofridos, jogos sem sofrer gol e tempo; a página calcula as médias
+            linhas.setdefault(r[0], {}).setdefault("G", []).append([s, r[2].replace(" ", ""), r[3], r[4], r[11], r[12], r[9], r[13]])
+    car, elencos, agora = le("jogadores/carreiras.js"), le("times/elencos.js"), nesta_temporada(atual)
+    p, g = [r[0] for r in car["p"]], [r[0] for r in car["g"]]
+    certos = agora | set(p[:200]) | set(g[:75]) | {r[0] for t in elencos.values() for k in ("pontos", "vitorias") for r in t[k]}
+    # O Hall da Fama só aparece na ficha de cada um: consulta quem jogou bastante para a sua época
+    minimo = lambda ultima: 60 if ultima < 19501951 else 300 if ultima < 19701971 else 550
+    veteranos = {r[0] for r in car["p"] if r[4] >= minimo(r[15])} | {r[0] for r in car["g"] if r[3] >= minimo(r[15]) / 2}
+    premiados = {x["playerId"] for x in baixa("https://records.nhl.com/site/api/award-details?limit=-1")["data"]
+                 if x["playerId"] and x["trophyId"] != 1 and x["status"] == "WINNER"}
+    pedir = sorted(certos | veteranos | {i for i in premiados if i in linhas})
+    print(len(pedir), "fichas a consultar")
+    with ThreadPoolExecutor(8) as ex:
+        F = dict(zip(pedir, ex.map(ficha, pedir)))
+    fica = [i for i, d in F.items() if i in certos or d.get("inHHOF") or d.get("inTop100AllTime")
+            or any(a["trophy"]["default"] not in FORA_DO_GELO | {"Stanley Cup"} for a in d.get("awards", []))]
+    with ThreadPoolExecutor(8) as ex:
+        C = dict(zip(fica, ex.map(lambda i: card(F[i], linhas.get(i, {})), fica)))
+    shutil.rmtree(PASTA, ignore_errors=True)
+    for i, c in C.items():
+        grava(i, c)
+    nomes = {x["triCode"]: x["fullName"].split(" (")[0] for x in baixa(API + "team")["data"]}
+    usados = {t for c in C.values() for x in c["temporadas"] for t in x[1].split(",")} | {c["draft"][1] for c in C.values() if c["draft"]}
+    grava("indice", {"tem": sorted(C), "times": {k: v for k, v in sorted(nomes.items()) if k in usados}})
+    print(len(C), "cards:", len(agora & set(C)), "desta temporada,", sum(c["hof"] for c in C.values()), "do Hall da Fama,",
+          sum(c["top100"] for c in C.values()), "dos 100 maiores,", sum(not c["foto"] for c in C.values()), "sem foto")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

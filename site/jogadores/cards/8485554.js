@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485554']={"nome":"Dillon Boucher","num":36,"pos":"L","nasc":"1997-04-16","cidade":"Head of Chezzetcook","estado":"Nova Scotia","pais":"CAN","cm":183,"kg":100,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

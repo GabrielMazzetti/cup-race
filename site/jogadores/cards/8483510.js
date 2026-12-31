@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483510']={"nome":"Elias Salomonsson","num":57,"pos":"D","nasc":"2004-08-31","cidade":"Skelleftea","estado":null,"pais":"SWE","cm":183,"kg":78,"lado":"R","foto":true,"draft":[2022,"WPG",2,55],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"WPG",32,1,4,5]],"playoffs":[]}

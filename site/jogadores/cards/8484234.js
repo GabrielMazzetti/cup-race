@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484234']={"nome":"Aydar Suniev","num":61,"pos":"L","nasc":"2004-11-16","cidade":"Kazan","estado":null,"pais":"RUS","cm":188,"kg":90,"lado":"L","foto":true,"draft":[2023,"CGY",3,80],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CGY",1,0,0,0],[20252026,"CGY",6,0,1,1]],"playoffs":[]}

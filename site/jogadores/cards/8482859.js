@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482859']={"nome":"Zack Ostapchuk","num":63,"pos":"C","nasc":"2003-05-29","cidade":"St. Albert","estado":"Alberta","pais":"CAN","cm":193,"kg":98,"lado":"L","foto":true,"draft":[2021,"OTT",2,39],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"OTT",7,0,0,0],[20242025,"OTT,SJS",56,1,3,4],[20252026,"SJS",59,4,3,7]],"playoffs":[]}

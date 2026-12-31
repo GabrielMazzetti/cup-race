@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483467']={"nome":"Kirill Kudryavtsev","num":59,"pos":"D","nasc":"2004-02-05","cidade":"Yaroslavl","estado":null,"pais":"RUS","cm":180,"kg":91,"lado":"L","foto":true,"draft":[2022,"VAN",7,208],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"VAN",2,0,0,0],[20252026,"VAN",3,0,2,2]],"playoffs":[]}

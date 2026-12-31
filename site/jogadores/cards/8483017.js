@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483017']={"nome":"Frederic Brunet","num":42,"pos":"D","nasc":"2003-08-21","cidade":"Gatineau","estado":"Quebec","pais":"CAN","cm":191,"kg":92,"lado":"L","foto":true,"draft":[2022,"BOS",5,132],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"BOS",1,0,0,0]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484509']={"nome":"Josh Samanski","num":81,"pos":"C","nasc":"2002-03-22","cidade":"Erding","estado":null,"pais":"DEU","cm":188,"kg":90,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"EDM",24,2,2,4]],"playoffs":[[20252026,5,1,1,2]]}

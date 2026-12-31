@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483546']={"nome":"Marshall Rifai","num":83,"pos":"D","nasc":"1998-03-16","cidade":"Beaconsfield","estado":"Quebec","pais":"CAN","cm":188,"kg":96,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"TOR",2,0,0,0],[20252026,"TOR",1,0,0,0]],"playoffs":[]}

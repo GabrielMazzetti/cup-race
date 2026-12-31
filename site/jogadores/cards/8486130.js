@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486130']={"nome":"Dylan Hryckowian","num":46,"pos":"R","nasc":"2004-05-19","cidade":"Montreal","estado":"Quebec","pais":"CAN","cm":178,"kg":82,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

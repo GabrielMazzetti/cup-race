@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482459']={"nome":"Tyrel Bauer","num":77,"pos":"D","nasc":"2002-03-23","cidade":"Calgary","estado":"Alberta","pais":"CAN","cm":191,"kg":94,"lado":"R","foto":true,"draft":[2020,"WPG",6,164],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

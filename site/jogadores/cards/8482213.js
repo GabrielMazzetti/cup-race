@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482213']={"nome":"Riley Duran","num":62,"pos":"C","nasc":"2002-01-25","cidade":"Boston","estado":"Massachusetts","pais":"USA","cm":188,"kg":95,"lado":"R","foto":true,"draft":[2020,"BOS",6,182],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"BOS",2,0,0,0]],"playoffs":[]}

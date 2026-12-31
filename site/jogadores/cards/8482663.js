@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482663']={"nome":"Dylan Duke","num":53,"pos":"L","nasc":"2003-03-04","cidade":"Strongsville","estado":"Ohio","pais":"USA","cm":178,"kg":83,"lado":"L","foto":true,"draft":[2021,"TBL",4,126],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"TBL",2,1,0,1],[20252026,"TBL",1,0,0,0]],"playoffs":[]}

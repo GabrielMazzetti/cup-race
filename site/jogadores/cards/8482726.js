@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482726']={"nome":"Samuel Helenius","num":79,"pos":"C","nasc":"2002-11-26","cidade":"Dallas","estado":"Texas","pais":"USA","cm":198,"kg":102,"lado":"L","foto":true,"draft":[2021,"LAK",2,59],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"LAK",50,4,3,7],[20252026,"LAK",53,5,4,9]],"playoffs":[[20242025,6,0,1,1],[20252026,4,0,0,0]]}

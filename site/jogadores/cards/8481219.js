@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481219']={"nome":"Jonathan Aspirot","num":45,"pos":"D","nasc":"1999-05-16","cidade":"Mascouche","estado":"Quebec","pais":"CAN","cm":183,"kg":98,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"BOS",61,3,10,13]],"playoffs":[[20252026,6,0,2,2]]}

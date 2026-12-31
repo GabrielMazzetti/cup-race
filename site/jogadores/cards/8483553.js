@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483553']={"nome":"Marc Gatcomb","num":17,"pos":"C","nasc":"1999-07-22","cidade":"Woburn","estado":"Massachusetts","pais":"USA","cm":188,"kg":91,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NYI",39,8,1,9],[20252026,"NYI",49,3,4,7]],"playoffs":[]}

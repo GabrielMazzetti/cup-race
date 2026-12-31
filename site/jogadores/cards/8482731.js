@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482731']={"nome":"Tyson Hinds","num":55,"pos":"D","nasc":"2003-03-12","cidade":"Gatineau","estado":"Quebec","pais":"CAN","cm":191,"kg":93,"lado":"L","foto":true,"draft":[2021,"ANA",3,76],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"ANA",6,0,0,0]],"playoffs":[[20252026,9,0,1,1]]}

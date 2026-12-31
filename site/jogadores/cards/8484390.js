@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484390']={"nome":"Roman Kantserov","num":80,"pos":"R","nasc":"2004-09-20","cidade":"Magnitogorsk","estado":null,"pais":"RUS","cm":175,"kg":80,"lado":"L","foto":true,"draft":[2023,"CHI",2,44],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

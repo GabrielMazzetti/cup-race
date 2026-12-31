@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483756']={"nome":"Jared Wright","num":25,"pos":"R","nasc":"2002-11-22","cidade":"Burnsville","estado":"Minnesota","pais":"USA","cm":185,"kg":81,"lado":"R","foto":true,"draft":[2022,"LAK",6,169],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"LAK",23,0,4,4]],"playoffs":[[20252026,4,0,0,0]]}

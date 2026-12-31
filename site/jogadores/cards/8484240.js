@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484240']={"nome":"Tom Willander","num":5,"pos":"D","nasc":"2005-02-09","cidade":"Stockholm","estado":null,"pais":"SWE","cm":185,"kg":82,"lado":"R","foto":true,"draft":[2023,"VAN",1,11],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"VAN",70,5,16,21]],"playoffs":[]}

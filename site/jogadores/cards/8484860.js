@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484860']={"nome":"Matvei Gridin","num":92,"pos":"R","nasc":"2006-03-01","cidade":"Kurgan","estado":null,"pais":"RUS","cm":185,"kg":83,"lado":"L","foto":true,"draft":[2024,"CGY",1,28],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"CGY",37,6,14,20]],"playoffs":[]}

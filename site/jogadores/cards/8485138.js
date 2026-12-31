@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485138']={"nome":"Viliam Kmec","num":74,"pos":"D","nasc":"2004-01-02","cidade":"Kosice","estado":null,"pais":"SVK","cm":188,"kg":99,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

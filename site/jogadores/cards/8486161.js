@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486161']={"nome":"Owen Michaels","num":43,"pos":"R","nasc":"2002-05-01","cidade":"Detroit","estado":"Michigan","pais":"USA","cm":185,"kg":83,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

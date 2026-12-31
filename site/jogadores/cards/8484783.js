@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484783']={"nome":"Artyom Levshunov","num":55,"pos":"D","nasc":"2005-10-28","cidade":"Zhlobin","estado":null,"pais":"BLR","cm":188,"kg":94,"lado":"R","foto":true,"draft":[2024,"CHI",1,2],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CHI",18,0,6,6],[20252026,"CHI",68,2,22,24]],"playoffs":[]}

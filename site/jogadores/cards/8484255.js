@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484255']={"nome":"Jason Polin","num":41,"pos":"R","nasc":"1999-06-17","cidade":"Holt","estado":"Michigan","pais":"USA","cm":183,"kg":90,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"COL",7,1,0,1],[20242025,"COL",2,0,0,0],[20252026,"COL",4,0,0,0]],"playoffs":[]}

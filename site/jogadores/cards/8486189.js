@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486189']={"nome":"Vitali Pinchuk","num":51,"pos":"C","nasc":"2002-01-11","cidade":"Zhlobin","estado":null,"pais":"BLR","cm":191,"kg":92,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

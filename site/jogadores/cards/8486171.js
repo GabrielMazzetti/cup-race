@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486171']={"nome":"T.J. Hughes","num":13,"pos":"R","nasc":"2001-11-09","cidade":"Hamilton","estado":"Ontario","pais":"CAN","cm":183,"kg":84,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

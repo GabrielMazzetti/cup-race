@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484900']={"nome":"Cooper Black","num":31,"pos":"G","nasc":"2001-06-14","cidade":"Alpena","estado":"Michigan","pais":"USA","cm":206,"kg":111,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

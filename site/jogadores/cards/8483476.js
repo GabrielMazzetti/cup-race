@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483476']={"nome":"Jonathan Lekkerimäki","num":88,"pos":"R","nasc":"2004-07-24","cidade":"Tullinge","estado":null,"pais":"SWE","cm":180,"kg":78,"lado":"R","foto":true,"draft":[2022,"VAN",1,15],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"VAN",24,3,3,6],[20252026,"VAN",13,2,1,3]],"playoffs":[]}

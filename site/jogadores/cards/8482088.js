@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482088']={"nome":"Justin Sourdif","num":34,"pos":"C","nasc":"2002-03-24","cidade":"Richmond","estado":"British Columbia","pais":"CAN","cm":183,"kg":91,"lado":"R","foto":true,"draft":[2020,"FLA",3,87],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"FLA",3,0,0,0],[20242025,"FLA",1,1,0,1],[20252026,"WSH",78,15,20,35]],"playoffs":[]}

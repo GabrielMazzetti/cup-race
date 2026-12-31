@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484770']={"nome":"Sam O'Reilly","num":23,"pos":"R","nasc":"2006-03-30","cidade":"Toronto","estado":"Ontario","pais":"CAN","cm":188,"kg":90,"lado":"R","foto":true,"draft":[2024,"EDM",1,32],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

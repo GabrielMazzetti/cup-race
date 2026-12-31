@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484392']={"nome":"Felix Unger Sörum","num":36,"pos":"R","nasc":"2005-09-14","cidade":"Trondheim","estado":null,"pais":"NOR","cm":183,"kg":86,"lado":"R","foto":true,"draft":[2023,"CAR",2,62],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"CAR",1,0,1,1]],"playoffs":[]}

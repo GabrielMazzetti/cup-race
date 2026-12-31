@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483675']={"nome":"Kenny Connors","num":34,"pos":"C","nasc":"2003-03-10","cidade":"Glen Mills","estado":"Pennsylvania","pais":"USA","cm":185,"kg":90,"lado":"L","foto":true,"draft":[2022,"LAK",4,103],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"LAK",2,0,0,0]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8477035']={"nome":"Matt Tomkins","num":90,"pos":"G","nasc":"1994-06-19","cidade":"Edmonton","estado":"Alberta","pais":"CAN","cm":193,"kg":90,"lado":"L","foto":true,"draft":[2012,"CHI",7,199],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"TBL",6,3,185,20,0,21613]],"playoffs":[]}

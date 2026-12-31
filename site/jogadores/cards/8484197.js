@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484197']={"nome":"Oliver Moore","num":11,"pos":"C","nasc":"2005-01-22","cidade":"Mounds View","estado":"Minnesota","pais":"USA","cm":180,"kg":87,"lado":"L","foto":true,"draft":[2023,"CHI",1,19],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CHI",9,0,4,4],[20252026,"CHI",51,5,14,19]],"playoffs":[]}

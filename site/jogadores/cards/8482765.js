@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482765']={"nome":"Isak Rosen","num":27,"pos":"R","nasc":"2003-03-15","cidade":"Solna","estado":null,"pais":"SWE","cm":183,"kg":84,"lado":"L","foto":true,"draft":[2021,"BUF",1,14],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"BUF",7,0,0,0],[20242025,"BUF",8,0,1,1],[20252026,"BUF,WPG",37,6,4,10]],"playoffs":[]}

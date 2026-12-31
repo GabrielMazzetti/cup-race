@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481720']={"nome":"Nick Abruzzese","num":80,"pos":"C","nasc":"1999-06-04","cidade":"Slate Hill","estado":"New York","pais":"USA","cm":178,"kg":80,"lado":"L","foto":true,"draft":[2019,"TOR",4,124],"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"TOR",9,1,0,1],[20222023,"TOR",2,0,2,2]],"playoffs":[]}

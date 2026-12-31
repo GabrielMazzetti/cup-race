@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483516']={"nome":"Jimmy Snuggerud","num":21,"pos":"R","nasc":"2004-06-01","cidade":"Minneapolis","estado":"Minnesota","pais":"USA","cm":188,"kg":88,"lado":"R","foto":true,"draft":[2022,"STL",1,23],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"STL",7,1,3,4],[20252026,"STL",70,21,30,51]],"playoffs":[[20242025,7,2,2,4]]}

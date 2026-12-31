@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483468']={"nome":"Jiri Kulich","num":20,"pos":"C","nasc":"2004-04-14","cidade":"Kadan","estado":null,"pais":"CZE","cm":185,"kg":88,"lado":"L","foto":true,"draft":[2022,"BUF",1,28],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"BUF",1,0,0,0],[20242025,"BUF",62,15,9,24],[20252026,"BUF",12,3,2,5]],"playoffs":[]}

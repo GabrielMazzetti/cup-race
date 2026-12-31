@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483481']={"nome":"Cam Lund","num":46,"pos":"C","nasc":"2004-06-07","cidade":"Bridgewater","estado":"Massachusetts","pais":"USA","cm":188,"kg":88,"lado":"R","foto":true,"draft":[2022,"SJS",2,34],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SJS",11,2,1,3]],"playoffs":[]}

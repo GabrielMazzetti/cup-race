@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483455']={"nome":"Isaac Howard","num":53,"pos":"L","nasc":"2004-03-30","cidade":"Hudson","estado":"Wisconsin","pais":"USA","cm":178,"kg":84,"lado":"L","foto":true,"draft":[2022,"TBL",1,31],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"EDM",29,2,3,5]],"playoffs":[]}

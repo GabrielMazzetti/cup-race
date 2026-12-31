@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483731']={"nome":"Alex Bump","num":20,"pos":"L","nasc":"2003-11-20","cidade":"Burnsville","estado":"Minnesota","pais":"USA","cm":183,"kg":88,"lado":"L","foto":true,"draft":[2022,"PHI",5,133],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PHI",17,5,4,9]],"playoffs":[[20252026,6,2,0,2]]}

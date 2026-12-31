@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483478']={"nome":"Rieger Lorenz","num":61,"pos":"L","nasc":"2004-03-30","cidade":"Calgary","estado":"Alberta","pais":"CAN","cm":185,"kg":83,"lado":"L","foto":true,"draft":[2022,"MIN",2,56],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

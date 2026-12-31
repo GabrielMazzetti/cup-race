@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484177']={"nome":"Lenni Hameenaho","num":29,"pos":"R","nasc":"2004-11-07","cidade":"Kajaani","estado":null,"pais":"FIN","cm":185,"kg":88,"lado":"R","foto":true,"draft":[2023,"NJD",2,58],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NJD",33,2,6,8]],"playoffs":[]}

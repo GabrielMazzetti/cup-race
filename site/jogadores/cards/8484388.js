@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484388']={"nome":"Daniil But","num":50,"pos":"L","nasc":"2005-02-15","cidade":"Yaroslavl","estado":null,"pais":"RUS","cm":196,"kg":92,"lado":"R","foto":true,"draft":[2023,"ARI",1,12],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"UTA",29,3,4,7]],"playoffs":[]}

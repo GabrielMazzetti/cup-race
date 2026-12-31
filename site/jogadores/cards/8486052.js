@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486052']={"nome":"Nikita Klepov","num":40,"pos":"R","nasc":"2008-06-27","cidade":"Deerfield Beach","estado":"Florida","pais":"USA","cm":183,"kg":87,"lado":"L","foto":true,"draft":[2026,"ANA",1,15],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

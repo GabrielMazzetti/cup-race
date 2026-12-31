@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482877']={"nome":"Jaroslav Chmelar","num":49,"pos":"R","nasc":"2003-07-20","cidade":"Nove Mesto nad Metuji","estado":null,"pais":"CZE","cm":196,"kg":108,"lado":"R","foto":true,"draft":[2021,"NYR",5,144],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NYR",28,4,2,6]],"playoffs":[]}

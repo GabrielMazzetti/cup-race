@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484238']={"nome":"Anton Wahlberg","num":24,"pos":"C","nasc":"2005-07-04","cidade":"Malmo","estado":null,"pais":"SWE","cm":193,"kg":93,"lado":"L","foto":true,"draft":[2023,"BUF",2,39],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

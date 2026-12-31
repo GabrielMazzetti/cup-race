@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484210']={"nome":"Gabe Perreault","num":94,"pos":"R","nasc":"2005-05-07","cidade":"Sherbrooke","estado":"Quebec","pais":"CAN","cm":180,"kg":81,"lado":"L","foto":true,"draft":[2023,"NYR",1,23],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NYR",5,0,0,0],[20252026,"NYR",49,12,15,27]],"playoffs":[]}

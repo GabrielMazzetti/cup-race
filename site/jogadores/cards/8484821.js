@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484821']={"nome":"Sam Morton","num":45,"pos":"C","nasc":"1999-07-28","cidade":"Lafayette","estado":"Colorado","pais":"USA","cm":183,"kg":84,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CGY",1,1,0,1],[20252026,"CGY",3,0,0,0]],"playoffs":[]}

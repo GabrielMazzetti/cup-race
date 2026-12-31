@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484911']={"nome":"Collin Graf","num":51,"pos":"R","nasc":"2002-09-21","cidade":"Lincoln","estado":"Massachusetts","pais":"USA","cm":185,"kg":86,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"SJS",7,0,2,2],[20242025,"SJS",33,5,6,11],[20252026,"SJS",81,21,25,46]],"playoffs":[]}

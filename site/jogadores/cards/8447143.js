@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8447143']={"nome":"Duke Keats","num":5,"pos":"C","nasc":"1895-03-21","cidade":"Montréal","estado":"Quebec","pais":"CAN","cm":180,"kg":88,"lado":"R","foto":true,"draft":null,"hof":true,"top100":false,"premios":[],"temporadas":[[19261927,"BOS,DCG",42,15,8,23],[19271928,"DCG,CHI",37,14,10,24],[19281929,"CHI",3,0,1,1]],"playoffs":[]}

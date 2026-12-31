@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483532']={"nome":"Clay Stevenson","num":33,"pos":"G","nasc":"1999-03-03","cidade":"Drayton Valley","estado":"Alberta","pais":"CAN","cm":196,"kg":91,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"WSH",1,0,38,5,0,3600],[20252026,"WSH",4,3,101,8,0,14384]],"playoffs":[]}

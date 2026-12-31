@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483425']={"nome":"Lian Bichsel","num":6,"pos":"D","nasc":"2004-05-18","cidade":"Olten","estado":null,"pais":"CHE","cm":201,"kg":108,"lado":"L","foto":true,"draft":[2022,"DAL",1,18],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"DAL",38,4,5,9],[20252026,"DAL",50,4,4,8]],"playoffs":[[20242025,18,0,1,1],[20252026,6,0,0,0]]}

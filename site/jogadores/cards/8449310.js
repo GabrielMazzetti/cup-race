@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8449310']={"nome":"Jack Walker","num":6,"pos":"L","nasc":"1888-11-29","cidade":"Silver Mountain","estado":"Ontario","pais":"CAN","cm":173,"kg":69,"lado":"L","foto":true,"draft":null,"hof":true,"top100":false,"premios":[["Stanley Cup","Coupe Stanley",[19241925]]],"temporadas":[[19261927,"DCG",41,3,4,7],[19271928,"DCG",43,2,4,6]],"playoffs":[]}

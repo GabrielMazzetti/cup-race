@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483526']={"nome":"Danil Zhilkin","num":53,"pos":"C","nasc":"2003-12-19","cidade":"Moscow","estado":null,"pais":"RUS","cm":185,"kg":87,"lado":"L","foto":true,"draft":[2022,"WPG",3,77],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"WPG",6,0,1,1]],"playoffs":[]}

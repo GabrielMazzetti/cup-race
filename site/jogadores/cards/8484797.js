@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484797']={"nome":"Konsta Helenius","num":94,"pos":"C","nasc":"2006-05-11","cidade":"Ylojarvi","estado":null,"pais":"FIN","cm":180,"kg":88,"lado":"R","foto":true,"draft":[2024,"BUF",1,14],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"BUF",9,1,3,4]],"playoffs":[[20252026,4,2,0,2]]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481550']={"nome":"Adam Beckman","num":34,"pos":"L","nasc":"2001-05-10","cidade":"Saskatoon","estado":"Saskatchewan","pais":"CAN","cm":188,"kg":87,"lado":"L","foto":true,"draft":[2019,"MIN",3,75],"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"MIN",3,0,1,1],[20222023,"MIN",9,0,0,0],[20232024,"MIN",11,0,2,2]],"playoffs":[]}

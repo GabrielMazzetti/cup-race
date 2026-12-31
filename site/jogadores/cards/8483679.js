@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483679']={"nome":"Anton Johansson","num":42,"pos":"D","nasc":"2004-06-10","cidade":"Stockholm","estado":null,"pais":"SWE","cm":193,"kg":92,"lado":"R","foto":true,"draft":[2022,"DET",4,105],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

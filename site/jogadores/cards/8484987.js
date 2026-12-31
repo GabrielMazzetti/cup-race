@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484987']={"nome":"Anton Silaev","num":52,"pos":"D","nasc":"2006-04-11","cidade":"Sarov","estado":null,"pais":"RUS","cm":201,"kg":96,"lado":"L","foto":true,"draft":[2024,"NJD",1,10],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

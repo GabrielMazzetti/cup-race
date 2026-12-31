@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483497']={"nome":"Jani Nyman","num":38,"pos":"R","nasc":"2004-07-30","cidade":"Valkeakoski","estado":null,"pais":"FIN","cm":193,"kg":96,"lado":"L","foto":true,"draft":[2022,"SEA",2,49],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SEA",12,3,3,6],[20252026,"SEA",28,4,3,7]],"playoffs":[]}

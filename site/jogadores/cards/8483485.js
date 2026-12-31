@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483485']={"nome":"Denton Mateychuk","num":5,"pos":"D","nasc":"2004-07-12","cidade":"Winnipeg","estado":"Manitoba","pais":"CAN","cm":180,"kg":84,"lado":"L","foto":true,"draft":[2022,"CBJ",1,12],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CBJ",45,4,9,13],[20252026,"CBJ",75,13,18,31]],"playoffs":[]}

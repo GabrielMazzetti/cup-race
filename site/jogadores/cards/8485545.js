@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485545']={"nome":"Michal Postava","num":35,"pos":"G","nasc":"2002-02-28","cidade":"Valašské Meziříčí","estado":null,"pais":"CZE","cm":185,"kg":101,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

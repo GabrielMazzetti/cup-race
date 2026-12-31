@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482118']={"nome":"Sam Colangelo","num":12,"pos":"R","nasc":"2001-12-26","cidade":"Stoneham","estado":"Massachusetts","pais":"USA","cm":188,"kg":95,"lado":"R","foto":true,"draft":[2020,"ANA",2,36],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"ANA",3,1,0,1],[20242025,"ANA",32,10,2,12],[20252026,"ANA",9,1,0,1]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484938']={"nome":"Arttu Hyry","num":25,"pos":"R","nasc":"2001-04-06","cidade":"Oulu","estado":null,"pais":"FIN","cm":191,"kg":96,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"DAL",5,0,1,1],[20252026,"DAL",20,3,2,5]],"playoffs":[[20252026,4,0,0,0]]}

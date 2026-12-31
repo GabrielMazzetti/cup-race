@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483406']={"nome":"Taylor Ward","num":17,"pos":"R","nasc":"1998-03-31","cidade":"Kelowna","estado":"British Columbia","pais":"CAN","cm":188,"kg":98,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"LAK",1,1,0,1],[20252026,"LAK",36,3,4,7]],"playoffs":[[20252026,1,0,0,0]]}

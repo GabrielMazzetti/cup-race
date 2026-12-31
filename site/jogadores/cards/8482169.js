@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482169']={"nome":"Helge Grans","num":3,"pos":"D","nasc":"2002-05-10","cidade":"Ljungby","estado":null,"pais":"SWE","cm":193,"kg":93,"lado":"R","foto":true,"draft":[2020,"LAK",2,35],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"PHI",6,0,1,1]],"playoffs":[]}

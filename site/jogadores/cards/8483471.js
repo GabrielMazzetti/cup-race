@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483471']={"nome":"Brad Lambert","num":93,"pos":"C","nasc":"2003-12-19","cidade":"Lahti","estado":null,"pais":"FIN","cm":185,"kg":78,"lado":"R","foto":true,"draft":[2022,"WPG",1,30],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"WPG",1,0,1,1],[20242025,"WPG",5,0,1,1],[20252026,"WPG",25,3,3,6]],"playoffs":[]}

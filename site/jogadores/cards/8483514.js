@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483514']={"nome":"Matthew Seminoff","num":43,"pos":"R","nasc":"2003-12-27","cidade":"Leesburg","estado":"Virginia","pais":"USA","cm":183,"kg":86,"lado":"R","foto":true,"draft":[2022,"DAL",6,179],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484873']={"nome":"Cole Hutson","num":44,"pos":"D","nasc":"2006-06-28","cidade":"St. Louis","estado":"Missouri","pais":"USA","cm":183,"kg":82,"lado":"L","foto":true,"draft":[2024,"WSH",2,43],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"WSH",14,3,7,10]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483530']={"nome":"Jaxson Stauber","num":35,"pos":"G","nasc":"1999-04-27","cidade":"Wayzata","estado":"Minnesota","pais":"USA","cm":191,"kg":79,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20222023,"CHI",6,5,191,17,0,21810],[20242025,"UTA",6,2,158,17,1,18791]],"playoffs":[]}

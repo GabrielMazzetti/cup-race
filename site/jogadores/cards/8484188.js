@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484188']={"nome":"Theo Lindstein","num":4,"pos":"D","nasc":"2005-01-05","cidade":"Gavle","estado":null,"pais":"SWE","cm":183,"kg":85,"lado":"L","foto":true,"draft":[2023,"STL",1,29],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"STL",17,2,2,4]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483609']={"nome":"Adam Klapka","num":43,"pos":"R","nasc":"2000-09-14","cidade":"Praha","estado":null,"pais":"CZE","cm":203,"kg":107,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CGY",6,1,0,1],[20242025,"CGY",31,6,4,10],[20252026,"CGY",79,6,12,18]],"playoffs":[]}

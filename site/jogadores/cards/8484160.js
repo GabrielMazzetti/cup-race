@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484160']={"nome":"Nate Danielson","num":29,"pos":"C","nasc":"2004-09-27","cidade":"Red Deer","estado":"Alberta","pais":"CAN","cm":188,"kg":89,"lado":"R","foto":true,"draft":[2023,"DET",1,9],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"DET",28,2,5,7]],"playoffs":[]}

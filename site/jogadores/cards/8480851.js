@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480851']={"nome":"Akil Thomas","num":44,"pos":"C","nasc":"2000-01-02","cidade":"Toronto","estado":"Ontario","pais":"CAN","cm":183,"kg":88,"lado":"R","foto":true,"draft":[2018,"LAK",2,51],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"LAK",7,3,1,4],[20242025,"LAK",25,1,2,3]],"playoffs":[]}

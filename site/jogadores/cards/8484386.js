@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484386']={"nome":"Dmitri Simashev","num":26,"pos":"D","nasc":"2005-02-04","cidade":"Kostroma","estado":null,"pais":"RUS","cm":193,"kg":90,"lado":"L","foto":true,"draft":[2023,"ARI",1,6],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"UTA",28,0,1,1]],"playoffs":[]}

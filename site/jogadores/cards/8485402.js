@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485402']={"nome":"Michael Misa","num":77,"pos":"C","nasc":"2007-02-16","cidade":"Oakville","estado":"Ontario","pais":"CAN","cm":185,"kg":84,"lado":"L","foto":true,"draft":[2025,"SJS",1,2],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"SJS",45,9,12,21]],"playoffs":[]}

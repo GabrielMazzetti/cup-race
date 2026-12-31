@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484136']={"nome":"Max Sasson","num":63,"pos":"C","nasc":"2000-09-05","cidade":"Birmingham","estado":"Michigan","pais":"USA","cm":185,"kg":82,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"VAN",29,3,4,7],[20252026,"VAN",66,13,6,19]],"playoffs":[]}

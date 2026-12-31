@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483464']={"nome":"Marco Kasper","num":92,"pos":"C","nasc":"2004-04-08","cidade":"Innsbruck","estado":null,"pais":"AUT","cm":185,"kg":92,"lado":"L","foto":true,"draft":[2022,"DET",1,8],"hof":false,"top100":false,"premios":[],"temporadas":[[20222023,"DET",1,0,0,0],[20242025,"DET",77,19,18,37],[20252026,"DET",81,9,10,19]],"playoffs":[]}

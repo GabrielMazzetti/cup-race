@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484221']={"nome":"Calum Ritchie","num":64,"pos":"C","nasc":"2005-01-21","cidade":"Oakville","estado":"Ontario","pais":"CAN","cm":191,"kg":89,"lado":"R","foto":true,"draft":[2023,"COL",1,27],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"COL",7,1,0,1],[20252026,"NYI",65,13,17,30]],"playoffs":[]}

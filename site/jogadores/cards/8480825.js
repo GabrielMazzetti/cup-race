@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480825']={"nome":"Patrick Giles","num":54,"pos":"R","nasc":"2000-01-03","cidade":"Chevy Chase","estado":"Maryland","pais":"USA","cm":196,"kg":100,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"FLA,SJS",17,1,0,1],[20252026,"SJS",3,0,1,1]],"playoffs":[]}

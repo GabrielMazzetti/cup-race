@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483398']={"nome":"Declan Carlile","num":72,"pos":"D","nasc":"2000-05-18","cidade":"Hartland","estado":"Michigan","pais":"USA","cm":191,"kg":87,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"TBL",1,0,0,0],[20242025,"TBL",3,1,0,1],[20252026,"TBL",42,1,2,3]],"playoffs":[[20252026,2,0,0,0]]}

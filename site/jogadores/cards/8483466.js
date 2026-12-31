@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483466']={"nome":"Kevin Korchinski","num":14,"pos":"D","nasc":"2004-06-21","cidade":"Saskatoon","estado":"Saskatchewan","pais":"CAN","cm":191,"kg":90,"lado":"L","foto":true,"draft":[2022,"CHI",1,7],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CHI",76,5,10,15],[20242025,"CHI",16,1,1,2],[20252026,"CHI",13,0,2,2]],"playoffs":[]}

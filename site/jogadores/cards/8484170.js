@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484170']={"nome":"Jacob Fowler","num":32,"pos":"G","nasc":"2004-11-24","cidade":"Melbourne","estado":"Florida","pais":"USA","cm":185,"kg":101,"lado":"L","foto":true,"draft":[2023,"MTL",3,69],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"MTL",17,9,448,41,1,60642]],"playoffs":[[20252026,1,0,2,1,0,503]]}

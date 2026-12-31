@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480876']={"nome":"Curtis Douglas","num":42,"pos":"C","nasc":"2000-03-06","cidade":"Oakville","estado":"Ontario","pais":"CAN","cm":206,"kg":110,"lado":"L","foto":true,"draft":[2018,"DAL",4,106],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"TBL,VAN",43,1,3,4]],"playoffs":[]}

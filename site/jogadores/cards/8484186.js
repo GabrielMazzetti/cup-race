@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484186']={"nome":"Ryan Leonard","num":9,"pos":"R","nasc":"2005-01-21","cidade":"Northampton","estado":"Massachusetts","pais":"USA","cm":185,"kg":93,"lado":"R","foto":true,"draft":[2023,"WSH",1,8],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"WSH",9,1,0,1],[20252026,"WSH",75,20,25,45]],"playoffs":[[20242025,8,0,1,1]]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484223']={"nome":"Axel Sandin-Pellikka","num":44,"pos":"D","nasc":"2005-03-11","cidade":"Gallivare","estado":null,"pais":"SWE","cm":183,"kg":86,"lado":"R","foto":true,"draft":[2023,"DET",1,17],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"DET",68,7,14,21]],"playoffs":[]}

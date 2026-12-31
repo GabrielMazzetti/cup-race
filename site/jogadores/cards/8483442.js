@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483442']={"nome":"Jagger Firkus","num":57,"pos":"R","nasc":"2004-04-29","cidade":"Irma","estado":"Alberta","pais":"CAN","cm":180,"kg":80,"lado":"R","foto":true,"draft":[2022,"SEA",2,35],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

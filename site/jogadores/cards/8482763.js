@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482763']={"nome":"Fabian Lysell","num":22,"pos":"R","nasc":"2003-01-19","cidade":"Gothenburg","estado":null,"pais":"SWE","cm":180,"kg":84,"lado":"R","foto":true,"draft":[2021,"BOS",1,21],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"BOS",12,1,2,3]],"playoffs":[]}

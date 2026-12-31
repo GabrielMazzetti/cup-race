@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482525']={"nome":"Ryan Tverberg","num":77,"pos":"C","nasc":"2002-01-30","cidade":"Richmond Hill","estado":"Ontario","pais":"CAN","cm":180,"kg":85,"lado":"R","foto":true,"draft":[2020,"TOR",7,213],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"TOR",2,0,0,0]],"playoffs":[]}

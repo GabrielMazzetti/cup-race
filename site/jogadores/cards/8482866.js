@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482866']={"nome":"Ville Ottavainen","num":46,"pos":"D","nasc":"2002-08-12","cidade":"Oulu","estado":null,"pais":"FIN","cm":196,"kg":101,"lado":"R","foto":true,"draft":[2021,"SEA",4,99],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SEA",1,0,1,1]],"playoffs":[]}

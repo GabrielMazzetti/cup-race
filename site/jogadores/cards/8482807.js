@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482807']={"nome":"Ethan Del Mastro","num":38,"pos":"D","nasc":"2003-01-15","cidade":"Burlington","estado":"Ontario","pais":"CAN","cm":193,"kg":95,"lado":"L","foto":true,"draft":[2021,"CHI",4,105],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CHI",2,0,0,0],[20242025,"CHI",24,2,4,6],[20252026,"CHI",19,0,1,1]],"playoffs":[]}

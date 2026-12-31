@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8478173']={"nome":"Hayden Hodgson","num":42,"pos":"R","nasc":"1996-03-02","cidade":"Windsor","estado":"Ontario","pais":"CAN","cm":188,"kg":100,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"PHI",6,1,2,3],[20222023,"PHI",1,0,0,0],[20242025,"OTT",2,0,0,0],[20252026,"OTT",10,0,0,0]],"playoffs":[]}

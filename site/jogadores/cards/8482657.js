@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482657']={"nome":"Sebastian Cossa","num":33,"pos":"G","nasc":"2002-11-21","cidade":"Hamilton","estado":"Ontario","pais":"CAN","cm":198,"kg":100,"lado":"L","foto":true,"draft":[2021,"DET",1,15],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"DET",1,1,14,2,0,2700]],"playoffs":[]}

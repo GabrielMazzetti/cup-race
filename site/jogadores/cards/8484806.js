@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484806']={"nome":"Sam Dickinson","num":6,"pos":"D","nasc":"2006-06-07","cidade":"Toronto","estado":"Ontario","pais":"CAN","cm":191,"kg":91,"lado":"L","foto":true,"draft":[2024,"SJS",1,11],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"SJS",72,1,13,14]],"playoffs":[]}

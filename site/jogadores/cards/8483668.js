@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483668']={"nome":"Nikke Kokko","num":39,"pos":"G","nasc":"2004-03-14","cidade":"Oulu","estado":null,"pais":"FIN","cm":191,"kg":83,"lado":"L","foto":true,"draft":[2022,"SEA",2,58],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SEA",1,0,6,2,0,1797],[20252026,"SEA",3,1,82,9,0,10661]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8446463']={"nome":"Frank Foyston","num":10,"pos":"C","nasc":"1891-02-02","cidade":"Minesing","estado":"Ontario","pais":"CAN","cm":175,"kg":72,"lado":"L","foto":true,"draft":null,"hof":true,"top100":false,"premios":[["Stanley Cup","Coupe Stanley",[19241925]]],"temporadas":[[19261927,"DCG",41,10,5,15],[19271928,"DCG",23,7,2,9]],"playoffs":[]}

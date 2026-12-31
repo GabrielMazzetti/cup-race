@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481237']={"nome":"Kyle MacLean","num":32,"pos":"C","nasc":"1999-04-29","cidade":"Verona","estado":"New Jersey","pais":"USA","cm":188,"kg":88,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"NYI",32,4,5,9],[20242025,"NYI",81,4,7,11],[20252026,"NYI",59,2,5,7]],"playoffs":[[20232024,5,1,0,1]]}

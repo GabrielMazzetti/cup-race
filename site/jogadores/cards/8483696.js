@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483696']={"nome":"Cole O'Hara","num":19,"pos":"R","nasc":"2002-06-20","cidade":"Richmond Hill","estado":"Ontario","pais":"CAN","cm":183,"kg":86,"lado":"R","foto":true,"draft":[2022,"NSH",4,114],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NSH",1,0,1,1]],"playoffs":[]}

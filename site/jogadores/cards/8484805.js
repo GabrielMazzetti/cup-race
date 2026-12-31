@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484805']={"nome":"Ben Danford","num":38,"pos":"D","nasc":"2006-02-06","cidade":"Belleville","estado":"Ontario","pais":"CAN","cm":188,"kg":91,"lado":"R","foto":true,"draft":[2024,"TOR",1,31],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

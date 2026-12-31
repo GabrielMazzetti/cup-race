@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482747']={"nome":"Brennan Othmann","num":78,"pos":"L","nasc":"2003-01-05","cidade":"Pickering","estado":"Ontario","pais":"CAN","cm":183,"kg":87,"lado":"L","foto":true,"draft":[2021,"NYR",1,16],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"NYR",3,0,0,0],[20242025,"NYR",22,0,2,2],[20252026,"NYR,CGY",19,2,1,3]],"playoffs":[]}

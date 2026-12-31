@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482171']={"nome":"William Wallinder","num":54,"pos":"D","nasc":"2002-07-28","cidade":"Solleftea","estado":null,"pais":"SWE","cm":196,"kg":95,"lado":"L","foto":true,"draft":[2020,"DET",2,32],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483760']={"nome":"Hunter McDonald","num":19,"pos":"D","nasc":"2002-05-11","cidade":"Fairport","estado":"New York","pais":"USA","cm":193,"kg":108,"lado":"L","foto":true,"draft":[2022,"PHI",6,165],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PHI",1,0,1,1]],"playoffs":[]}

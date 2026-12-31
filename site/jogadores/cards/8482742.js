@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482742']={"nome":"Zachary L'Heureux","num":68,"pos":"L","nasc":"2003-05-15","cidade":"Montréal","estado":"Quebec","pais":"CAN","cm":180,"kg":89,"lado":"L","foto":true,"draft":[2021,"NSH",1,27],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NSH",62,5,10,15],[20252026,"NSH",25,4,1,5]],"playoffs":[]}

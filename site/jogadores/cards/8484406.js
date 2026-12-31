@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484406']={"nome":"Ty Mueller","num":39,"pos":"C","nasc":"2003-02-26","cidade":"Edmonton","estado":"Alberta","pais":"CAN","cm":180,"kg":84,"lado":"L","foto":true,"draft":[2023,"VAN",4,105],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"VAN",2,0,0,0],[20252026,"VAN",6,1,0,1]],"playoffs":[]}

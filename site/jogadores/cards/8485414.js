@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485414']={"nome":"Ben Kindel","num":81,"pos":"C","nasc":"2007-04-19","cidade":"Coquitlam","estado":"British Columbia","pais":"CAN","cm":180,"kg":83,"lado":"R","foto":true,"draft":[2025,"PIT",1,11],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PIT",77,17,18,35]],"playoffs":[[20252026,6,0,0,0]]}

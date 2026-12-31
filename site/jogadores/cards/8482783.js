@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482783']={"nome":"Aleksei Kolosov","num":35,"pos":"G","nasc":"2002-01-04","cidade":"Minsk","estado":null,"pais":"BLR","cm":185,"kg":84,"lado":"L","foto":true,"draft":[2021,"PHI",3,78],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"PHI",17,5,406,54,0,54115],[20252026,"PHI",4,0,47,8,0,7201]],"playoffs":[]}

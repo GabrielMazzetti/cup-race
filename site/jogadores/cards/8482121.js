@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482121']={"nome":"Dylan Peterson","num":32,"pos":"C","nasc":"2002-01-08","cidade":"Roseville","estado":"California","pais":"USA","cm":193,"kg":95,"lado":"R","foto":true,"draft":[2020,"STL",3,86],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

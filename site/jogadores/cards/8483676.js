@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483676']={"nome":"Stephen Halliday","num":34,"pos":"C","nasc":"2002-07-02","cidade":"Ajax","estado":"Ontario","pais":"CAN","cm":193,"kg":97,"lado":"L","foto":true,"draft":[2022,"OTT",4,104],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"OTT",30,4,7,11]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485400']={"nome":"Roger McQueen","num":95,"pos":"C","nasc":"2006-10-02","cidade":"Saskatoon","estado":"Saskatchewan","pais":"CAN","cm":196,"kg":93,"lado":"R","foto":true,"draft":[2025,"ANA",1,10],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

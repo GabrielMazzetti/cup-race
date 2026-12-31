@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482733']={"nome":"Logan Mailloux","num":23,"pos":"D","nasc":"2003-04-15","cidade":"Belle River","estado":"Ontario","pais":"CAN","cm":191,"kg":96,"lado":"R","foto":true,"draft":[2021,"MTL",1,31],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"MTL",1,0,1,1],[20242025,"MTL",7,2,2,4],[20252026,"STL",67,5,8,13]],"playoffs":[]}

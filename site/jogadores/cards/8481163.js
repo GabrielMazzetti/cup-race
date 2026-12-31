@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481163']={"nome":"Chase Wouters","num":21,"pos":"C","nasc":"2000-02-08","cidade":"North Battleford","estado":"Saskatchewan","pais":"CAN","cm":183,"kg":83,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

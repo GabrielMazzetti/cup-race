@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482172']={"nome":"Landon Slaggert","num":84,"pos":"L","nasc":"2002-06-25","cidade":"South Bend","estado":"Indiana","pais":"USA","cm":183,"kg":82,"lado":"L","foto":true,"draft":[2020,"CHI",3,79],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CHI",16,1,3,4],[20242025,"CHI",33,2,4,6],[20252026,"CHI",53,3,4,7]],"playoffs":[]}

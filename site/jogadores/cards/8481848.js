@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481848']={"nome":"Jacob Gaucher","num":78,"pos":"C","nasc":"2001-03-09","cidade":"Longueuil","estado":"Quebec","pais":"CAN","cm":191,"kg":84,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"PHI",4,0,0,0],[20252026,"PHI",4,0,0,0]],"playoffs":[]}

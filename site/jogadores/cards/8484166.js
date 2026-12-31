@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484166']={"nome":"Adam Fantilli","num":19,"pos":"C","nasc":"2004-10-12","cidade":"Nobleton","estado":"Ontario","pais":"CAN","cm":188,"kg":93,"lado":"L","foto":true,"draft":[2023,"CBJ",1,3],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CBJ",49,12,15,27],[20242025,"CBJ",82,31,23,54],[20252026,"CBJ",82,24,35,59]],"playoffs":[]}

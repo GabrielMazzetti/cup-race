@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484230']={"nome":"Otto Stenberg","num":28,"pos":"C","nasc":"2005-05-29","cidade":"Stenungsund","estado":null,"pais":"SWE","cm":180,"kg":85,"lado":"L","foto":true,"draft":[2023,"STL",1,25],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"STL",32,3,7,10]],"playoffs":[]}

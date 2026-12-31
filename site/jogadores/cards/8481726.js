@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481726']={"nome":"Adam Edstrom","num":84,"pos":"C","nasc":"2000-10-12","cidade":"Karlstad","estado":null,"pais":"SWE","cm":201,"kg":105,"lado":"L","foto":true,"draft":[2019,"NYR",6,161],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"NYR",11,2,0,2],[20242025,"NYR",51,5,4,9],[20252026,"NYR",35,3,2,5]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484168']={"nome":"Oscar Fisker Molgaard","num":78,"pos":"C","nasc":"2005-02-18","cidade":"Hjørring","estado":null,"pais":"DNK","cm":183,"kg":83,"lado":"L","foto":true,"draft":[2023,"SEA",2,52],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"SEA",13,0,2,2]],"playoffs":[]}

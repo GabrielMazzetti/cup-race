@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482193']={"nome":"Dylan Garand","num":33,"pos":"G","nasc":"2002-06-07","cidade":"Victoria","estado":"British Columbia","pais":"CAN","cm":185,"kg":83,"lado":"L","foto":true,"draft":[2020,"NYR",4,103],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NYR",3,2,96,5,0,11100]],"playoffs":[]}

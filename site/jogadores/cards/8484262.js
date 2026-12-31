@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484262']={"nome":"Travis Mitchell","num":34,"pos":"D","nasc":"1999-11-25","cidade":"South Lyon","estado":"Michigan","pais":"USA","cm":191,"kg":92,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NYI",9,1,0,1]],"playoffs":[]}

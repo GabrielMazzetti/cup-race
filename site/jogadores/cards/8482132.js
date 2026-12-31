@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482132']={"nome":"Brett Berard","num":37,"pos":"L","nasc":"2002-09-09","cidade":"Providence","estado":"Rhode Island","pais":"USA","cm":175,"kg":79,"lado":"L","foto":true,"draft":[2020,"NYR",5,134],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NYR",35,6,4,10],[20252026,"NYR",13,0,0,0]],"playoffs":[]}

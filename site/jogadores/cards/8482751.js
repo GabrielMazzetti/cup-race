@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482751']={"nome":"Ryan Winterton","num":26,"pos":"C","nasc":"2003-09-04","cidade":"Markham","estado":"Ontario","pais":"CAN","cm":188,"kg":84,"lado":"R","foto":true,"draft":[2021,"SEA",3,67],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"SEA",9,0,0,0],[20242025,"SEA",12,0,1,1],[20252026,"SEA",68,4,14,18]],"playoffs":[]}

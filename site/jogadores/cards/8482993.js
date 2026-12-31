@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482993']={"nome":"Avery Hayes","num":85,"pos":"R","nasc":"2002-10-10","cidade":"Westland","estado":"Michigan","pais":"USA","cm":178,"kg":86,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PIT",16,5,0,5]],"playoffs":[]}

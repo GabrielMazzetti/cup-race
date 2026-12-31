@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484829']={"nome":"Justin Hryckowian","num":49,"pos":"C","nasc":"2001-02-23","cidade":"L'Ile-Bizard","estado":"Quebec","pais":"CAN","cm":180,"kg":90,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"DAL",5,0,1,1],[20252026,"DAL",81,14,16,30]],"playoffs":[[20252026,6,0,1,1]]}

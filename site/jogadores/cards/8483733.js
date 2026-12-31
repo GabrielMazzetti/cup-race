@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483733']={"nome":"Nikita Grebenkin","num":17,"pos":"R","nasc":"2003-05-02","cidade":"Serov","estado":null,"pais":"RUS","cm":188,"kg":95,"lado":"L","foto":true,"draft":[2022,"TOR",5,135],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"TOR",7,0,0,0],[20252026,"PHI",55,4,10,14]],"playoffs":[]}

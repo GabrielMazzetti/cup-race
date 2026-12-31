@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484497']={"nome":"Maros Jedlicka","num":55,"pos":"C","nasc":"2002-10-23","cidade":"Trnava","estado":null,"pais":"SVK","cm":188,"kg":88,"lado":"L","foto":true,"draft":[2023,"COL",7,219],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

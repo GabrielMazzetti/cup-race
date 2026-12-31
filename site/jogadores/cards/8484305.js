@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484305']={"nome":"Zach Metsa","num":73,"pos":"D","nasc":"1998-10-19","cidade":"Delafield","estado":"Wisconsin","pais":"USA","cm":175,"kg":91,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"BUF",43,2,4,6]],"playoffs":[[20252026,2,1,0,1]]}

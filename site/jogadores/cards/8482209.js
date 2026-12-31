@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482209']={"nome":"Rory Kerins","num":6,"pos":"C","nasc":"2002-04-12","cidade":"Caledon","estado":"Ontario","pais":"CAN","cm":178,"kg":79,"lado":"L","foto":true,"draft":[2020,"CGY",6,174],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CGY",5,0,4,4],[20252026,"CGY",4,0,0,0]],"playoffs":[]}

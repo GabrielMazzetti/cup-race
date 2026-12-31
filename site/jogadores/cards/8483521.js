@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483521']={"nome":"Noah Warren","num":47,"pos":"D","nasc":"2004-07-15","cidade":"Montréal","estado":"Quebec","pais":"CAN","cm":196,"kg":106,"lado":"R","foto":true,"draft":[2022,"ANA",2,42],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

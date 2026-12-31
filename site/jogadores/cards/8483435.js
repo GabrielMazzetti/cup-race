@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483435']={"nome":"Jorian Donovan","num":56,"pos":"D","nasc":"2004-04-05","cidade":"Calgary","estado":"Alberta","pais":"CAN","cm":185,"kg":91,"lado":"L","foto":true,"draft":[2022,"OTT",5,136],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"OTT",2,0,0,0]],"playoffs":[]}

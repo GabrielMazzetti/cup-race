@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482518']={"nome":"Lucas Mercuri","num":11,"pos":"C","nasc":"2002-03-07","cidade":"Montréal","estado":"Quebec","pais":"CAN","cm":191,"kg":103,"lado":"R","foto":true,"draft":[2020,"CAR",6,159],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

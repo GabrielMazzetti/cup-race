@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485468']={"nome":"Trey Taylor","num":27,"pos":"D","nasc":"2002-02-04","cidade":"Richmond","estado":"British Columbia","pais":"CAN","cm":188,"kg":89,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

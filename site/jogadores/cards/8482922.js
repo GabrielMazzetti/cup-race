@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482922']={"nome":"Kirill Kirsanov","num":78,"pos":"D","nasc":"2002-09-19","cidade":"Tver","estado":null,"pais":"RUS","cm":185,"kg":90,"lado":"L","foto":true,"draft":[2021,"LAK",3,84],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

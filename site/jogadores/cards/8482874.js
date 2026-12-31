@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482874']={"nome":"Jacob Melanson","num":63,"pos":"R","nasc":"2003-04-22","cidade":"Halifax","estado":"Nova Scotia","pais":"CAN","cm":183,"kg":94,"lado":"R","foto":true,"draft":[2021,"SEA",5,131],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SEA",1,0,0,0],[20252026,"SEA",36,2,3,5]],"playoffs":[]}

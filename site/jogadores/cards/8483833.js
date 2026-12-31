@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483833']={"nome":"Atley Calvert","num":84,"pos":"C","nasc":"2003-09-17","cidade":"Moose Jaw","estado":"Saskatchewan","pais":"CAN","cm":185,"kg":92,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

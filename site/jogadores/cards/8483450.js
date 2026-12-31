@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483450']={"nome":"Ryan Greene","num":20,"pos":"C","nasc":"2003-10-21","cidade":"St. John's","estado":"Newfoundland and Labrador","pais":"CAN","cm":185,"kg":88,"lado":"R","foto":true,"draft":[2022,"CHI",2,57],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CHI",2,0,0,0],[20252026,"CHI",81,12,17,29]],"playoffs":[]}

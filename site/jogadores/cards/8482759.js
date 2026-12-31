@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482759']={"nome":"Viljami Marjala","num":57,"pos":"L","nasc":"2003-01-29","cidade":"Oulu","estado":null,"pais":"FIN","cm":185,"kg":84,"lado":"L","foto":true,"draft":[2021,"BUF",5,159],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

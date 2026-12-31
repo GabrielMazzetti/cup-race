@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480842']={"nome":"Filip Hallander","num":19,"pos":"C","nasc":"2000-06-29","cidade":"Sundsvall","estado":null,"pais":"SWE","cm":188,"kg":94,"lado":"L","foto":true,"draft":[2018,"PIT",2,58],"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"PIT",1,0,0,0],[20222023,"PIT",2,0,0,0],[20252026,"PIT",13,1,3,4]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483766']={"nome":"David Spacek","num":82,"pos":"D","nasc":"2003-02-18","cidade":"Columbus","estado":"Ohio","pais":"USA","cm":183,"kg":79,"lado":"R","foto":true,"draft":[2022,"MIN",5,153],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"MIN",2,0,0,0]],"playoffs":[]}

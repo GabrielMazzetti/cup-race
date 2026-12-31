@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484901']={"nome":"Jacob Quillan","num":62,"pos":"C","nasc":"2002-02-02","cidade":"Dartmouth","estado":"Nova Scotia","pais":"CAN","cm":185,"kg":93,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"TOR",1,0,0,0],[20252026,"TOR",23,1,2,3]],"playoffs":[]}

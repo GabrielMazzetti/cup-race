@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483710']={"nome":"Dennis Hildeby","num":35,"pos":"G","nasc":"2001-08-19","cidade":"Jarfalla","estado":null,"pais":"SWE","cm":198,"kg":103,"lado":"L","foto":true,"draft":[2022,"TOR",4,122],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"TOR",6,3,156,20,0,21649],[20252026,"TOR",20,5,548,48,1,60524]],"playoffs":[]}

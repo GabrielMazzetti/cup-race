@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485957']={"nome":"Alberts Smits","num":12,"pos":"D","nasc":"2007-12-02","cidade":"Valmiera","estado":null,"pais":"LVA","cm":191,"kg":94,"lado":"L","foto":true,"draft":[2026,"NYR",1,5],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

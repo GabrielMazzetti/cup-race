@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485351']={"nome":"Bill Zonnon","num":23,"pos":"R","nasc":"2006-10-03","cidade":"Montréal","estado":"Quebec","pais":"CAN","cm":188,"kg":88,"lado":"L","foto":true,"draft":[2025,"PIT",1,22],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

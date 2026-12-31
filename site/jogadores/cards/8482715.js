@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482715']={"nome":"Ryan Ufko","num":12,"pos":"D","nasc":"2003-05-07","cidade":"Smithtown","estado":"New York","pais":"USA","cm":183,"kg":79,"lado":"R","foto":true,"draft":[2021,"NSH",4,115],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NSH",1,0,0,0],[20252026,"NSH",18,2,9,11]],"playoffs":[]}

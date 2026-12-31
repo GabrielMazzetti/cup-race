@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483525']={"nome":"Danila Yurov","num":22,"pos":"R","nasc":"2003-12-22","cidade":"Chelyabinsk","estado":null,"pais":"RUS","cm":185,"kg":81,"lado":"L","foto":true,"draft":[2022,"MIN",1,24],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"MIN",73,12,15,27]],"playoffs":[[20252026,9,1,2,3]]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482673']={"nome":"Xavier Bourgault","num":53,"pos":"R","nasc":"2002-10-22","cidade":"L'Islet","estado":"Quebec","pais":"CAN","cm":180,"kg":81,"lado":"R","foto":true,"draft":[2021,"EDM",1,22],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"OTT",2,0,0,0]],"playoffs":[]}

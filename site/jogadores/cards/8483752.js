@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483752']={"nome":"Dominic James","num":17,"pos":"C","nasc":"2002-07-03","cidade":"Plymouth","estado":"Michigan","pais":"USA","cm":183,"kg":86,"lado":"L","foto":true,"draft":[2022,"CHI",6,173],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"TBL",43,7,8,15]],"playoffs":[[20252026,7,2,1,3]]}

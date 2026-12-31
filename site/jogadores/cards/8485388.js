@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485388']={"nome":"Victor Eklund","num":38,"pos":"R","nasc":"2006-10-03","cidade":"Stockholm","estado":null,"pais":"SWE","cm":180,"kg":79,"lado":"R","foto":true,"draft":[2025,"NYI",1,16],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NYI",1,0,1,1]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483506']={"nome":"Sam Rinzel","num":6,"pos":"D","nasc":"2004-06-25","cidade":"Chanhassen","estado":"Minnesota","pais":"USA","cm":193,"kg":91,"lado":"R","foto":true,"draft":[2022,"CHI",1,25],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CHI",9,0,5,5],[20252026,"CHI",54,4,10,14]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483493']={"nome":"Frank Nazar","num":91,"pos":"C","nasc":"2004-01-14","cidade":"Detroit","estado":"Michigan","pais":"USA","cm":178,"kg":86,"lado":"R","foto":true,"draft":[2022,"CHI",1,13],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CHI",3,1,0,1],[20242025,"CHI",53,12,14,26],[20252026,"CHI",66,15,26,41]],"playoffs":[]}

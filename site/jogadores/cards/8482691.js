@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482691']={"nome":"Aatu Räty","num":26,"pos":"C","nasc":"2002-11-14","cidade":"Oulu","estado":null,"pais":"FIN","cm":188,"kg":93,"lado":"L","foto":true,"draft":[2021,"NYI",2,52],"hof":false,"top100":false,"premios":[],"temporadas":[[20222023,"NYI,VAN",15,2,1,3],[20242025,"VAN",33,7,4,11],[20252026,"VAN",66,4,10,14]],"playoffs":[]}

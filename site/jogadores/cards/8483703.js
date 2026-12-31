@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483703']={"nome":"Sergei Murashov","num":1,"pos":"G","nasc":"2004-04-01","cidade":"Yaroslavl","estado":null,"pais":"RUS","cm":188,"kg":84,"lado":"R","foto":true,"draft":[2022,"PIT",4,118],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PIT",5,1,116,12,1,16877]],"playoffs":[]}

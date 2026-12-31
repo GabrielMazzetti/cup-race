@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483505']={"nome":"Matthew Poitras","num":51,"pos":"C","nasc":"2004-03-10","cidade":"Whitby","estado":"Ontario","pais":"CAN","cm":183,"kg":86,"lado":"R","foto":true,"draft":[2022,"BOS",2,54],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"BOS",33,5,10,15],[20242025,"BOS",33,1,10,11],[20252026,"BOS",3,1,0,1]],"playoffs":[]}

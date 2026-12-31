@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484149']={"nome":"Gavin Brindley","num":54,"pos":"C","nasc":"2004-10-05","cidade":"Fort Myers","estado":"Florida","pais":"USA","cm":173,"kg":78,"lado":"R","foto":true,"draft":[2023,"CBJ",2,34],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CBJ",1,0,0,0],[20252026,"COL",56,6,7,13]],"playoffs":[]}

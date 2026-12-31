@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485010']={"nome":"Gregor Biber","num":94,"pos":"D","nasc":"2006-08-09","cidade":"Krems","estado":null,"pais":"AUT","cm":191,"kg":85,"lado":"L","foto":true,"draft":[2024,"UTA",4,98],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

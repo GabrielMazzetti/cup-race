@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486067']={"nome":"Gavin McKenna","num":92,"pos":"L","nasc":"2007-12-20","cidade":"Whitehorse","estado":"Yukon Territory","pais":"CAN","cm":180,"kg":74,"lado":"L","foto":true,"draft":[2026,"TOR",1,1],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484999']={"nome":"Ilya Protas","num":62,"pos":"L","nasc":"2006-07-18","cidade":"Vitebsk","estado":null,"pais":"BLR","cm":198,"kg":104,"lado":"L","foto":true,"draft":[2024,"WSH",3,75],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"WSH",4,1,3,4]],"playoffs":[]}

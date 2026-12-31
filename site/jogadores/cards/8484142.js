@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484142']={"nome":"Denver Barkey","num":86,"pos":"C","nasc":"2005-04-27","cidade":"Newmarket","estado":"Ontario","pais":"CAN","cm":178,"kg":78,"lado":"L","foto":true,"draft":[2023,"PHI",3,95],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PHI",43,5,12,17]],"playoffs":[[20252026,10,1,1,2]]}

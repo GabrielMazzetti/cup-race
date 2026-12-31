@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481607']={"nome":"Albert Johansson","num":20,"pos":"D","nasc":"2001-01-04","cidade":"Karlstad","estado":null,"pais":"SWE","cm":183,"kg":91,"lado":"L","foto":true,"draft":[2019,"DET",2,60],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"DET",61,3,6,9],[20252026,"DET",82,3,8,11]],"playoffs":[]}

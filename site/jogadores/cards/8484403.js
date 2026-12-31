@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484403']={"nome":"Florian Xhekaj","num":63,"pos":"L","nasc":"2004-06-27","cidade":"Hamilton","estado":"Ontario","pais":"CAN","cm":191,"kg":88,"lado":"L","foto":true,"draft":[2023,"MTL",4,101],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"MTL",5,0,1,1]],"playoffs":[]}

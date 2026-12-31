@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482802']={"nome":"Carter Mazur","num":34,"pos":"L","nasc":"2002-03-28","cidade":"Jackson","estado":"Michigan","pais":"USA","cm":185,"kg":91,"lado":"R","foto":true,"draft":[2021,"DET",3,70],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"DET",1,0,0,0],[20252026,"DET",8,0,0,0]],"playoffs":[]}

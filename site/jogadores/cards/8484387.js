@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484387']={"nome":"Matvei Michkov","num":39,"pos":"R","nasc":"2004-12-09","cidade":"Perm","estado":null,"pais":"RUS","cm":178,"kg":78,"lado":"L","foto":true,"draft":[2023,"PHI",1,7],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"PHI",80,26,37,63],[20252026,"PHI",81,20,31,51]],"playoffs":[[20252026,8,0,1,1]]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484220']={"nome":"David Reinbacher","num":64,"pos":"D","nasc":"2004-10-25","cidade":"Hohenems","estado":null,"pais":"AUT","cm":191,"kg":94,"lado":"R","foto":true,"draft":[2023,"MTL",1,5],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"MTL",2,0,1,1]],"playoffs":[]}

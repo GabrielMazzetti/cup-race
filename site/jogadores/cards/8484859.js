@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484859']={"nome":"Stian Solberg","num":50,"pos":"D","nasc":"2005-12-29","cidade":"Oslo","estado":null,"pais":"NOR","cm":188,"kg":93,"lado":"L","foto":true,"draft":[2024,"ANA",1,23],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

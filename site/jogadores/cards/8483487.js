@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483487']={"nome":"Rutger McGroarty","num":2,"pos":"R","nasc":"2004-03-30","cidade":"Lincoln","estado":"Nebraska","pais":"USA","cm":188,"kg":96,"lado":"L","foto":true,"draft":[2022,"WPG",1,14],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"PIT",8,1,2,3],[20252026,"PIT",24,3,3,6]],"playoffs":[]}

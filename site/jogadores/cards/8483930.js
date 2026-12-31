@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483930']={"nome":"Ivan Ivan","num":49,"pos":"C","nasc":"2002-08-20","cidade":"Ostrava","estado":null,"pais":"CZE","cm":183,"kg":93,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"COL",40,5,3,8],[20252026,"COL",9,0,1,1]],"playoffs":[]}

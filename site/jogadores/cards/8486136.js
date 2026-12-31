@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486136']={"nome":"Joshua Kotai","num":60,"pos":"G","nasc":"2003-03-13","cidade":"Abbotsford","estado":"British Columbia","pais":"CAN","cm":188,"kg":93,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

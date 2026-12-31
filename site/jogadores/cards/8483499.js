@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483499']={"nome":"Liam Ohgren","num":92,"pos":"L","nasc":"2004-01-28","cidade":"Stockholm","estado":null,"pais":"SWE","cm":183,"kg":85,"lado":"L","foto":true,"draft":[2022,"MIN",1,19],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"MIN",4,1,1,2],[20242025,"MIN",24,2,3,5],[20252026,"MIN,VAN",69,8,10,18]],"playoffs":[]}

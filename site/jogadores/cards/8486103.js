@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486103']={"nome":"Ivar Stenberg","num":41,"pos":"L","nasc":"2007-09-30","cidade":"Gothenburg","estado":null,"pais":"SWE","cm":180,"kg":84,"lado":"L","foto":true,"draft":[2026,"SJS",1,2],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

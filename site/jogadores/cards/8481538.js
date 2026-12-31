@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481538']={"nome":"Judd Caulfield","num":28,"pos":"R","nasc":"2001-03-19","cidade":"Grand Forks","estado":"North Dakota","pais":"USA","cm":191,"kg":100,"lado":"R","foto":true,"draft":[2019,"PIT",5,145],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484164']={"nome":"Dalibor Dvorsky","num":15,"pos":"R","nasc":"2005-06-15","cidade":"Zvolen","estado":null,"pais":"SVK","cm":185,"kg":94,"lado":"L","foto":true,"draft":[2023,"STL",1,10],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"STL",2,0,0,0],[20252026,"STL",71,12,9,21]],"playoffs":[]}

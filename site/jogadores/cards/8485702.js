@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485702']={"nome":"Maxim Shabanov","num":49,"pos":"R","nasc":"2000-10-07","cidade":"Chelyabinsk","estado":null,"pais":"RUS","cm":175,"kg":76,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NYI",44,5,13,18]],"playoffs":[]}

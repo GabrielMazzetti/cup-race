@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483711']={"nome":"Domenic DiVincentiis","num":50,"pos":"G","nasc":"2004-03-04","cidade":"Toronto","estado":"Ontario","pais":"CAN","cm":188,"kg":87,"lado":"L","foto":true,"draft":[2022,"WPG",7,207],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484834']={"nome":"Ben Steeves","num":68,"pos":"L","nasc":"2002-05-10","cidade":"Bedford","estado":"New Hampshire","pais":"USA","cm":173,"kg":75,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

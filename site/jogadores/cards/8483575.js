@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483575']={"nome":"Matt Murray","num":32,"pos":"G","nasc":"1998-02-02","cidade":"St. Albert","estado":"Alberta","pais":"CAN","cm":185,"kg":89,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20222023,"DAL",3,1,64,10,0,10622],[20232024,"DAL",1,1,23,0,1,3600]],"playoffs":[]}

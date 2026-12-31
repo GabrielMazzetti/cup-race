@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483482']={"nome":"Tristan Luneau","num":67,"pos":"D","nasc":"2004-01-12","cidade":"Victoriaville","estado":"Quebec","pais":"CAN","cm":185,"kg":96,"lado":"R","foto":true,"draft":[2022,"ANA",2,53],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"ANA",7,1,2,3],[20242025,"ANA",6,0,0,0],[20252026,"ANA",1,1,0,1]],"playoffs":[]}

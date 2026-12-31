@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484471']={"nome":"Emmitt Finnie","num":58,"pos":"C","nasc":"2005-06-27","cidade":"Lethbridge","estado":"Alberta","pais":"CAN","cm":188,"kg":89,"lado":"L","foto":true,"draft":[2023,"DET",7,201],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"DET",82,13,17,30]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481534']={"nome":"Raphael Lavoie","num":36,"pos":"C","nasc":"2000-09-25","cidade":"Chambly","estado":"Quebec","pais":"CAN","cm":193,"kg":97,"lado":"R","foto":true,"draft":[2019,"EDM",2,38],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"EDM",7,0,0,0],[20242025,"VGK",9,0,0,0],[20252026,"VGK",1,0,0,0]],"playoffs":[]}

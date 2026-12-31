@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485391']={"nome":"Anton Frondell","num":16,"pos":"C","nasc":"2007-05-07","cidade":"Trangsund","estado":null,"pais":"SWE","cm":185,"kg":90,"lado":"L","foto":true,"draft":[2025,"CHI",1,3],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"CHI",12,3,6,9]],"playoffs":[]}

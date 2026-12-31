@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484310']={"nome":"Tristan Allard","num":13,"pos":"L","nasc":"2002-06-23","cidade":"Ottawa","estado":"Ontario","pais":"CAN","cm":188,"kg":93,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

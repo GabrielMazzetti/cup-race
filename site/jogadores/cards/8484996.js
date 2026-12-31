@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484996']={"nome":"Ilya Nabokov","num":30,"pos":"G","nasc":"2003-03-27","cidade":"Kasli","estado":null,"pais":"RUS","cm":183,"kg":81,"lado":"L","foto":false,"draft":[2024,"COL",2,38],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

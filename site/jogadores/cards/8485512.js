@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485512']={"nome":"Tim Washe","num":42,"pos":"C","nasc":"2001-08-25","cidade":"Detroit","estado":"Michigan","pais":"USA","cm":191,"kg":98,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"ANA",2,0,0,0],[20252026,"ANA",39,2,3,5]],"playoffs":[[20252026,12,0,1,1]]}

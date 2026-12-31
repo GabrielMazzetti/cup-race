@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483573']={"nome":"Ethen Frank","num":53,"pos":"R","nasc":"1998-02-05","cidade":"Aurora","estado":"Colorado","pais":"USA","cm":180,"kg":91,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"WSH",24,4,3,7],[20252026,"WSH",62,12,12,24]],"playoffs":[]}

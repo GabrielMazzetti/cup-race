@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482806']={"nome":"William Trudeau","num":85,"pos":"D","nasc":"2002-10-11","cidade":"Varennes","estado":"Quebec","pais":"CAN","cm":188,"kg":92,"lado":"L","foto":true,"draft":[2021,"MTL",4,113],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484185']={"nome":"Nick Lardis","num":76,"pos":"L","nasc":"2005-07-08","cidade":"Oakville","estado":"Ontario","pais":"CAN","cm":180,"kg":84,"lado":"L","foto":true,"draft":[2023,"CHI",3,67],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"CHI",41,10,5,15]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484409']={"nome":"Hoyt Stanley","num":73,"pos":"D","nasc":"2005-02-04","cidade":"West Vancouver","estado":"British Columbia","pais":"CAN","cm":191,"kg":96,"lado":"R","foto":true,"draft":[2023,"OTT",4,108],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

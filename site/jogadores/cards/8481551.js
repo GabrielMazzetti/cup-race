@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481551']={"nome":"Colten Ellis","num":92,"pos":"G","nasc":"2000-10-05","cidade":"Whycocomagh","estado":"Nova Scotia","pais":"CAN","cm":185,"kg":88,"lado":"L","foto":true,"draft":[2019,"STL",3,93],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"BUF",16,8,455,44,1,54680]],"playoffs":[]}

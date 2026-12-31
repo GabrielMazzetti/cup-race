@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486151']={"nome":"Matthew DiMarsico","num":14,"pos":"C","nasc":"2004-01-07","cidade":"Wexford","estado":"Pennsylvania","pais":"USA","cm":183,"kg":82,"lado":"L","foto":false,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

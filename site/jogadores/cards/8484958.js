@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484958']={"nome":"Maxim Tsyplakov","num":72,"pos":"R","nasc":"1998-09-19","cidade":"Moscow","estado":null,"pais":"RUS","cm":191,"kg":92,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NYI",77,10,25,35],[20252026,"NYI,NJD",49,2,2,4]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8447020']={"nome":"Dick Irvin","num":2,"pos":"C","nasc":"1892-07-19","cidade":"Hamilton","estado":"Ontario","pais":"CAN","cm":175,"kg":73,"lado":"L","foto":true,"draft":null,"hof":true,"top100":false,"premios":[],"temporadas":[[19261927,"CHI",44,18,18,36],[19271928,"CHI",12,5,4,9],[19281929,"CHI",39,6,1,7]],"playoffs":[[19261927,2,2,0,2]]}

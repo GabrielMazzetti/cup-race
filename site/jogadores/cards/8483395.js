@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483395']={"nome":"Arshdeep Bains","num":13,"pos":"L","nasc":"2001-01-09","cidade":"Surrey","estado":"British Columbia","pais":"CAN","cm":183,"kg":83,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"VAN",8,0,0,0],[20242025,"VAN",13,1,0,1],[20252026,"VAN",28,1,4,5]],"playoffs":[]}

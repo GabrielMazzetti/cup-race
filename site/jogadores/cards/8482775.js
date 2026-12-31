@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482775']={"nome":"Oliver Kapanen","num":91,"pos":"C","nasc":"2003-07-29","cidade":"Timra","estado":null,"pais":"SWE","cm":188,"kg":88,"lado":"R","foto":true,"draft":[2021,"MTL",2,64],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"MTL",18,0,2,2],[20252026,"MTL",82,22,15,37]],"playoffs":[[20242025,3,0,1,1],[20252026,7,0,0,0]]}

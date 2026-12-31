@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484786']={"nome":"Cole Beaudoin","num":53,"pos":"C","nasc":"2006-04-24","cidade":"Ottawa","estado":"Ontario","pais":"CAN","cm":188,"kg":96,"lado":"L","foto":true,"draft":[2024,"UTA",1,24],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

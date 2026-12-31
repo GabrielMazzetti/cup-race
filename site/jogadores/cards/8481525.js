@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481525']={"nome":"Matthew Robertson","num":29,"pos":"D","nasc":"2001-03-09","cidade":"Edmonton","estado":"Alberta","pais":"CAN","cm":193,"kg":99,"lado":"L","foto":true,"draft":[2019,"NYR",2,49],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NYR",2,0,0,0],[20252026,"NYR",72,6,12,18]],"playoffs":[]}

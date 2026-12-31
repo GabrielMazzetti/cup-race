@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8486025']={"nome":"Viggo Björck","num":61,"pos":"C","nasc":"2008-03-12","cidade":"Stockholm","estado":null,"pais":"SWE","cm":175,"kg":80,"lado":"R","foto":true,"draft":[2026,"WPG",1,8],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

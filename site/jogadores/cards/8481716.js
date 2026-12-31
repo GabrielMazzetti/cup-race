@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481716']={"nome":"Dmitri Voronkov","num":10,"pos":"L","nasc":"2000-09-10","cidade":"Angarsk","estado":null,"pais":"RUS","cm":196,"kg":104,"lado":"L","foto":true,"draft":[2019,"CBJ",4,114],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CBJ",75,18,16,34],[20242025,"CBJ",73,23,24,47],[20252026,"CBJ",63,17,15,32]],"playoffs":[]}

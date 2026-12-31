@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482768']={"nome":"Fedor Svechkov","num":9,"pos":"C","nasc":"2003-04-05","cidade":"Togliatti","estado":null,"pais":"RUS","cm":183,"kg":85,"lado":"L","foto":true,"draft":[2021,"NSH",1,19],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NSH",52,8,9,17],[20252026,"NSH",70,4,13,17]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484880']={"nome":"Tomas Lavoie","num":75,"pos":"D","nasc":"2006-03-31","cidade":"Repentigny","estado":"Quebec","pais":"CAN","cm":193,"kg":98,"lado":"R","foto":true,"draft":[2024,"UTA",3,89],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

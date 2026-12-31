@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485469']={"nome":"Jack Williams","num":92,"pos":"C","nasc":"2002-03-02","cidade":"Biddeford","estado":"Maine","pais":"USA","cm":183,"kg":86,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CBJ",1,0,0,0]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482700']={"nome":"Nolan Allan","num":5,"pos":"D","nasc":"2003-04-28","cidade":"Saskatoon","estado":"Saskatchewan","pais":"CAN","cm":188,"kg":88,"lado":"L","foto":true,"draft":[2021,"CHI",1,32],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CHI",43,1,7,8]],"playoffs":[]}

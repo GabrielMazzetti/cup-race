@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484803']={"nome":"Trevor Connelly","num":24,"pos":"L","nasc":"2006-02-28","cidade":"Tustin","estado":"California","pais":"USA","cm":185,"kg":80,"lado":"L","foto":true,"draft":[2024,"VGK",1,19],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

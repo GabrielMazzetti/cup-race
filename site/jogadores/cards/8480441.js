@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480441']={"nome":"Trey Fix-Wolansky","num":64,"pos":"R","nasc":"1999-05-26","cidade":"Edmonton","estado":"Alberta","pais":"CAN","cm":168,"kg":88,"lado":"R","foto":true,"draft":[2018,"CBJ",7,204],"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"CBJ",6,1,1,2],[20222023,"CBJ",9,1,0,1],[20232024,"CBJ",11,2,1,3]],"playoffs":[]}

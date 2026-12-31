@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482703']={"nome":"Colton Dach","num":34,"pos":"C","nasc":"2003-01-04","cidade":"Fort Saskatchewan","estado":"Alberta","pais":"CAN","cm":191,"kg":98,"lado":"L","foto":true,"draft":[2021,"CHI",2,62],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CHI",25,2,5,7],[20252026,"CHI,EDM",61,5,8,13]],"playoffs":[[20252026,5,0,1,1]]}

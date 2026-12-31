@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484994']={"nome":"Igor Chernyshov","num":92,"pos":"L","nasc":"2005-11-30","cidade":"Penza","estado":null,"pais":"RUS","cm":191,"kg":88,"lado":"R","foto":true,"draft":[2024,"SJS",2,33],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"SJS",28,9,10,19]],"playoffs":[]}

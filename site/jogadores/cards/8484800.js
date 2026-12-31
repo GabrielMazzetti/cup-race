@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484800']={"nome":"Berkly Catton","num":27,"pos":"C","nasc":"2006-01-14","cidade":"Saskatoon","estado":"Saskatchewan","pais":"CAN","cm":180,"kg":81,"lado":"L","foto":true,"draft":[2024,"SEA",1,8],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"SEA",66,7,10,17]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483459']={"nome":"Dylan James","num":70,"pos":"L","nasc":"2003-10-12","cidade":"Calgary","estado":"Alberta","pais":"CAN","cm":183,"kg":87,"lado":"L","foto":true,"draft":[2022,"DET",2,40],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

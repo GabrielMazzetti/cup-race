@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481028']={"nome":"Martin Pospisil","num":76,"pos":"C","nasc":"1999-11-19","cidade":"Zvolen","estado":null,"pais":"SVK","cm":188,"kg":78,"lado":"L","foto":true,"draft":[2018,"CGY",4,105],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CGY",63,8,16,24],[20242025,"CGY",81,4,21,25],[20252026,"CGY",22,1,2,3]],"playoffs":[]}

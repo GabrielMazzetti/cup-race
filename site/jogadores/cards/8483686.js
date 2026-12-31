@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483686']={"nome":"Adam Engstrom","num":42,"pos":"D","nasc":"2003-11-17","cidade":"Jarna","estado":null,"pais":"SWE","cm":188,"kg":88,"lado":"L","foto":true,"draft":[2022,"MTL",3,92],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"MTL",15,0,1,1]],"playoffs":[]}

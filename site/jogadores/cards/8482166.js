@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482166']={"nome":"Shakir Mukhamadullin","num":85,"pos":"D","nasc":"2002-01-10","cidade":"Ufa","estado":null,"pais":"RUS","cm":196,"kg":93,"lado":"L","foto":true,"draft":[2020,"NJD",1,20],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"SJS",3,0,1,1],[20242025,"SJS",30,2,7,9],[20252026,"SJS",50,5,7,12]],"playoffs":[]}

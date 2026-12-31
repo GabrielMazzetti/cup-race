@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483695']={"nome":"Amadeus Lombardi","num":93,"pos":"C","nasc":"2003-06-05","cidade":"Newmarket","estado":"Ontario","pais":"CAN","cm":180,"kg":82,"lado":"L","foto":true,"draft":[2022,"DET",4,113],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

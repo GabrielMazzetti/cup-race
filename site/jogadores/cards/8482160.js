@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482160']={"nome":"Martin Chromiak","num":42,"pos":"R","nasc":"2002-08-20","cidade":"Ilava","estado":null,"pais":"SVK","cm":183,"kg":85,"lado":"R","foto":true,"draft":[2020,"LAK",5,128],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

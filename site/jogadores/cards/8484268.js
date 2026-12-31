@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484268']={"nome":"Nikita Tolopilo","num":60,"pos":"G","nasc":"2000-04-06","cidade":"Minsk","estado":null,"pais":"BLR","cm":198,"kg":104,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"VAN",2,1,26,3,0,5019],[20252026,"VAN",21,6,582,69,0,68741]],"playoffs":[]}

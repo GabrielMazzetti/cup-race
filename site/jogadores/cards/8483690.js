@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483690']={"nome":"Noah Laba","num":42,"pos":"C","nasc":"2003-08-04","cidade":"Northville","estado":"Michigan","pais":"USA","cm":191,"kg":99,"lado":"R","foto":true,"draft":[2022,"NYR",4,111],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NYR",74,9,15,24]],"playoffs":[]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480426']={"nome":"Charle-Edouard D'Astous","num":51,"pos":"D","nasc":"1998-04-21","cidade":"Rimouski","estado":"Quebec","pais":"CAN","cm":188,"kg":97,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"TBL",70,6,23,29]],"playoffs":[[20252026,3,0,1,1]]}

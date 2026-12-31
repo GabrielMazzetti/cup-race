@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482949']={"nome":"Arsenii Sergeev","num":35,"pos":"G","nasc":"2002-12-16","cidade":"Yaroslavl","estado":null,"pais":"RUS","cm":191,"kg":87,"lado":"L","foto":true,"draft":[2021,"CGY",7,205],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"CGY",1,1,28,1,0,3600]],"playoffs":[]}

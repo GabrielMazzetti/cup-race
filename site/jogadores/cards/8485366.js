@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485366']={"nome":"Matthew Schaefer","num":48,"pos":"D","nasc":"2007-09-05","cidade":"Stoney Creek","estado":"Ontario","pais":"CAN","cm":191,"kg":88,"lado":"L","foto":true,"draft":[2025,"NYI",1,1],"hof":false,"top100":false,"premios":[["Calder Memorial Trophy","Trophée Calder",[20252026]]],"temporadas":[[20252026,"NYI",82,23,36,59]],"playoffs":[]}

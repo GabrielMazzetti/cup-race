@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483432']={"nome":"Luca Del Bel Belluz","num":93,"pos":"C","nasc":"2003-11-10","cidade":"Woodbridge","estado":"Ontario","pais":"CAN","cm":185,"kg":85,"lado":"L","foto":true,"draft":[2022,"CBJ",2,44],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CBJ",1,1,0,1],[20242025,"CBJ",15,2,6,8],[20252026,"CBJ",14,0,1,1]],"playoffs":[]}

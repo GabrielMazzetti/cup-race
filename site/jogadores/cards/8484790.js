@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484790']={"nome":"Adam Jiricek","num":36,"pos":"D","nasc":"2006-06-28","cidade":"Klatovy","estado":null,"pais":"CZE","cm":191,"kg":84,"lado":"R","foto":true,"draft":[2024,"STL",1,16],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

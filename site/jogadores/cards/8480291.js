@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480291']={"nome":"Skyler Brind'Amour","num":76,"pos":"C","nasc":"1999-07-27","cidade":"Raleigh","estado":"North Carolina","pais":"USA","cm":188,"kg":88,"lado":"L","foto":true,"draft":[2017,"EDM",6,177],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CAR",2,1,0,1],[20252026,"CAR",4,0,0,0]],"playoffs":[]}

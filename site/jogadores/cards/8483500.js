@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483500']={"nome":"Noah Ostlund","num":86,"pos":"C","nasc":"2004-03-11","cidade":"Stockholm","estado":null,"pais":"SWE","cm":180,"kg":83,"lado":"L","foto":true,"draft":[2022,"BUF",1,16],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"BUF",8,0,0,0],[20252026,"BUF",60,11,16,27]],"playoffs":[[20252026,3,1,1,2]]}

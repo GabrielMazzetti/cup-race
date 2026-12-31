@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482942']={"nome":"Alex Gagne","num":28,"pos":"D","nasc":"2002-08-12","cidade":"Bedford","estado":"New Hampshire","pais":"USA","cm":193,"kg":93,"lado":"L","foto":false,"draft":[2021,"TBL",6,192],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

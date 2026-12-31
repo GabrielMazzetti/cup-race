@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485406']={"nome":"Porter Martone","num":94,"pos":"R","nasc":"2006-10-26","cidade":"Peterborough","estado":"Ontario","pais":"CAN","cm":191,"kg":97,"lado":"R","foto":true,"draft":[2025,"PHI",1,6],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PHI",9,4,6,10]],"playoffs":[[20252026,10,2,3,5]]}

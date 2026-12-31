@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483771']={"nome":"Sandis Vilmanis","num":95,"pos":"L","nasc":"2004-01-23","cidade":"Riga","estado":null,"pais":"LVA","cm":185,"kg":87,"lado":"L","foto":true,"draft":[2022,"FLA",5,157],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"FLA",19,3,2,5]],"playoffs":[]}

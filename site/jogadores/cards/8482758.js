@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482758']={"nome":"Ville Koivunen","num":41,"pos":"R","nasc":"2003-06-13","cidade":"Oulu","estado":null,"pais":"FIN","cm":183,"kg":84,"lado":"L","foto":true,"draft":[2021,"CAR",2,51],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"PIT",8,0,7,7],[20252026,"PIT",39,2,5,7]],"playoffs":[]}

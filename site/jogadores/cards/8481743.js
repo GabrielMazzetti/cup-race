@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481743']={"nome":"Marc Del Gaizo","num":27,"pos":"D","nasc":"1999-10-11","cidade":"Basking Ridge","estado":"New Jersey","pais":"USA","cm":178,"kg":85,"lado":"L","foto":true,"draft":[2019,"NSH",4,109],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"NSH",9,0,3,3],[20242025,"NSH",46,2,7,9]],"playoffs":[]}

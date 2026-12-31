@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482674']={"nome":"Tyler Boucher","num":54,"pos":"R","nasc":"2003-01-16","cidade":"Scottsdale","estado":"Arizona","pais":"USA","cm":188,"kg":98,"lado":"R","foto":true,"draft":[2021,"OTT",1,10],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

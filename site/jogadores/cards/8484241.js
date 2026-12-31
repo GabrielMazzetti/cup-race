@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484241']={"nome":"Matthew Wood","num":71,"pos":"R","nasc":"2005-02-06","cidade":"Nanaimo","estado":"British Columbia","pais":"CAN","cm":193,"kg":92,"lado":"R","foto":true,"draft":[2023,"NSH",1,15],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NSH",6,0,1,1],[20252026,"NSH",71,17,13,30]],"playoffs":[]}

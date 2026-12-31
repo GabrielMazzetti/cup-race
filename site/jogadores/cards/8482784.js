@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482784']={"nome":"Zach Dean","num":52,"pos":"C","nasc":"2003-01-04","cidade":"Grande Prairie","estado":"Alberta","pais":"CAN","cm":183,"kg":85,"lado":"L","foto":true,"draft":[2021,"VGK",1,30],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"STL",9,0,0,0]],"playoffs":[]}

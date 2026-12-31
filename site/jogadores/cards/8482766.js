@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482766']={"nome":"William Stromgren","num":65,"pos":"L","nasc":"2003-06-07","cidade":"Ornskoldsvik","estado":null,"pais":"SWE","cm":191,"kg":79,"lado":"L","foto":true,"draft":[2021,"CGY",2,45],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"CGY",3,0,0,0]],"playoffs":[]}

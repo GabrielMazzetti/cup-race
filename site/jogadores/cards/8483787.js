@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483787']={"nome":"Cole Knuble","num":54,"pos":"R","nasc":"2004-07-01","cidade":"Grand Rapids","estado":"Michigan","pais":"USA","cm":178,"kg":83,"lado":"R","foto":true,"draft":[2023,"PHI",4,103],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

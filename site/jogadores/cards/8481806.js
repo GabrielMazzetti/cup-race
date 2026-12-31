@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481806']={"nome":"Louis Crevier","num":46,"pos":"D","nasc":"2001-05-04","cidade":"Quebec City","estado":"Quebec","pais":"CAN","cm":203,"kg":107,"lado":"R","foto":true,"draft":[2020,"CHI",7,188],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CHI",24,0,3,3],[20242025,"CHI",32,3,1,4],[20252026,"CHI",78,7,18,25]],"playoffs":[]}

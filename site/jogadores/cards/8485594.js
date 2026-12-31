@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485594']={"nome":"Yegor Borikov","num":65,"pos":"R","nasc":"2005-08-28","cidade":"Zhlobin","estado":null,"pais":"BLR","cm":185,"kg":85,"lado":"L","foto":false,"draft":[2025,"UTA",4,110],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

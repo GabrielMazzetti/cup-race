@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484768']={"nome":"Zayne Parekh","num":19,"pos":"D","nasc":"2006-02-15","cidade":"Markham","estado":"Ontario","pais":"CAN","cm":183,"kg":81,"lado":"R","foto":true,"draft":[2024,"CGY",1,9],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CGY",1,1,0,1],[20252026,"CGY",37,4,5,9]],"playoffs":[]}

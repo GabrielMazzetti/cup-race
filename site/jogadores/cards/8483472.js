@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483472']={"nome":"Maveric Lamoureux","num":10,"pos":"D","nasc":"2004-01-13","cidade":"Laval","estado":"Quebec","pais":"CAN","cm":198,"kg":102,"lado":"R","foto":true,"draft":[2022,"ARI",1,29],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"UTA",15,1,2,3],[20252026,"UTA",5,0,1,1]],"playoffs":[]}

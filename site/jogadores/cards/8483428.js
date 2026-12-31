@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483428']={"nome":"Filip Bystedt","num":18,"pos":"C","nasc":"2004-02-04","cidade":"Norrkoping","estado":null,"pais":"SWE","cm":191,"kg":95,"lado":"L","foto":true,"draft":[2022,"SJS",1,27],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

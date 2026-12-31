@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482165']={"nome":"Yan Kuznetsov","num":37,"pos":"D","nasc":"2002-03-09","cidade":"Murmansk","estado":null,"pais":"RUS","cm":193,"kg":95,"lado":"L","foto":true,"draft":[2020,"CGY",2,50],"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"CGY",1,0,0,0],[20252026,"CGY",57,4,8,12]],"playoffs":[]}

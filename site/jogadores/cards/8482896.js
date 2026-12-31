@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482896']={"nome":"Tyson Kozak","num":48,"pos":"C","nasc":"2002-12-29","cidade":"Souris","estado":"Manitoba","pais":"CAN","cm":180,"kg":85,"lado":"L","foto":true,"draft":[2021,"BUF",7,193],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"BUF",21,3,2,5],[20252026,"BUF",46,2,4,6]],"playoffs":[[20252026,6,0,1,1]]}

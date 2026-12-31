@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484154']={"nome":"Jonathan Castagna","num":38,"pos":"C","nasc":"2005-04-20","cidade":"Toronto","estado":"Ontario","pais":"CAN","cm":185,"kg":83,"lado":"L","foto":true,"draft":[2023,"ARI",3,70],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

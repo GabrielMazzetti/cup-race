@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484759']={"nome":"Carter Yakemchuk","num":26,"pos":"D","nasc":"2005-09-29","cidade":"Fort McMurray","estado":"Alberta","pais":"CAN","cm":191,"kg":99,"lado":"R","foto":true,"draft":[2024,"OTT",1,7],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"OTT",4,1,1,2]],"playoffs":[[20252026,1,0,2,2]]}

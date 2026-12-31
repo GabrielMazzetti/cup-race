@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483678']={"nome":"Elias Pettersson","num":25,"pos":"D","nasc":"2004-02-16","cidade":"Vasteras","estado":null,"pais":"SWE","cm":188,"kg":84,"lado":"L","foto":true,"draft":[2022,"VAN",3,80],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"VAN",28,1,2,3],[20252026,"VAN",70,3,7,10]],"playoffs":[]}

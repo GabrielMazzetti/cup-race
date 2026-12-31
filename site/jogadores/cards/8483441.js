@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483441']={"nome":"Quinn Finley","num":12,"pos":"L","nasc":"2004-08-08","cidade":"Valparaiso","estado":"Indiana","pais":"USA","cm":185,"kg":86,"lado":"L","foto":true,"draft":[2022,"NYI",3,78],"hof":false,"top100":false,"premios":[],"temporadas":[],"playoffs":[]}

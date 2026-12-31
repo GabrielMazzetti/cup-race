@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484794']={"nome":"Michael Brandsegg-Nygård","num":28,"pos":"R","nasc":"2005-10-05","cidade":"Oslo","estado":null,"pais":"NOR","cm":185,"kg":93,"lado":"R","foto":true,"draft":[2024,"DET",1,15],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"DET",14,0,1,1]],"playoffs":[]}

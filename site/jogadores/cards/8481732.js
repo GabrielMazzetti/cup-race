@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481732']={"nome":"Andre Lee","num":47,"pos":"L","nasc":"2000-07-26","cidade":"Karlstad","estado":null,"pais":"SWE","cm":193,"kg":95,"lado":"L","foto":true,"draft":[2019,"LAK",7,188],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"LAK",19,1,2,3],[20252026,"LAK",7,1,1,2]],"playoffs":[]}

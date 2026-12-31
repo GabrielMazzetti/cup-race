@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485395']={"nome":"James Hagens","num":44,"pos":"C","nasc":"2006-11-03","cidade":"Hauppauge","estado":"New York","pais":"USA","cm":180,"kg":84,"lado":"L","foto":true,"draft":[2025,"BOS",1,7],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"BOS",2,0,1,1]],"playoffs":[[20252026,3,0,0,0]]}

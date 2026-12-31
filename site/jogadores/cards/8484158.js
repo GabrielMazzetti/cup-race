@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484158']={"nome":"Easton Cowan","num":53,"pos":"R","nasc":"2005-05-20","cidade":"Mount Brydges","estado":"Ontario","pais":"CAN","cm":183,"kg":86,"lado":"L","foto":true,"draft":[2023,"TOR",1,28],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"TOR",66,11,18,29]],"playoffs":[]}

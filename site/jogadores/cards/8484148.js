@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484148']={"nome":"Oliver Bonk","num":59,"pos":"D","nasc":"2005-01-09","cidade":"Ottawa","estado":"Ontario","pais":"CAN","cm":188,"kg":82,"lado":"R","foto":true,"draft":[2023,"PHI",1,22],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"PHI",1,1,1,2]],"playoffs":[[20252026,1,0,0,0]]}

@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482482']={"nome":"Adam Wilsby","num":2,"pos":"D","nasc":"2000-08-07","cidade":"Stockholm","estado":null,"pais":"SWE","cm":185,"kg":85,"lado":"L","foto":true,"draft":[2020,"NSH",4,101],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NSH",23,1,4,5],[20252026,"NSH",58,1,15,16]],"playoffs":[]}

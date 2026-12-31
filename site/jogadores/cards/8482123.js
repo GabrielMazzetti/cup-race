@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482123']={"nome":"Drew Commesso","num":33,"pos":"G","nasc":"2002-07-19","cidade":"Norwell","estado":"Massachusetts","pais":"USA","cm":188,"kg":86,"lado":"L","foto":true,"draft":[2020,"CHI",2,46],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"CHI",2,0,26,4,0,4281],[20252026,"CHI",3,2,85,7,1,10903]],"playoffs":[]}

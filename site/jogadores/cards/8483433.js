@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483433']={"nome":"Jack Devine","num":38,"pos":"R","nasc":"2003-10-01","cidade":"Glencoe","estado":"Illinois","pais":"USA","cm":180,"kg":84,"lado":"R","foto":true,"draft":[2022,"FLA",7,221],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"FLA",6,0,0,0]],"playoffs":[]}

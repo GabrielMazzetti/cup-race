@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483513']={"nome":"Reid Schaefer","num":49,"pos":"L","nasc":"2003-09-21","cidade":"Edmonton","estado":"Alberta","pais":"CAN","cm":196,"kg":103,"lado":"L","foto":true,"draft":[2022,"EDM",1,32],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"NSH",47,6,2,8]],"playoffs":[]}

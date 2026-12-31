@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8481827']={"nome":"Ben McCartney","num":62,"pos":"L","nasc":"2001-07-13","cidade":"Portage la Prairie","estado":"Manitoba","pais":"CAN","cm":183,"kg":83,"lado":"L","foto":true,"draft":[2020,"ARI",7,204],"hof":false,"top100":false,"premios":[],"temporadas":[[20212022,"ARI",2,0,0,0]],"playoffs":[]}

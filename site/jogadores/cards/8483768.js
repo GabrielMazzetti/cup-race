@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8483768']={"nome":"Victor Mancini","num":90,"pos":"D","nasc":"2002-05-26","cidade":"Hancock","estado":"Michigan","pais":"USA","cm":191,"kg":104,"lado":"R","foto":true,"draft":[2022,"NYR",5,159],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"NYR,VAN",31,2,6,8],[20252026,"VAN",24,0,3,3]],"playoffs":[]}

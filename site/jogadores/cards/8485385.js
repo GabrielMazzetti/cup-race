@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8485385']={"nome":"Braeden Cootes","num":86,"pos":"C","nasc":"2007-02-09","cidade":"Sherwood Park","estado":"Alberta","pais":"CAN","cm":180,"kg":83,"lado":"R","foto":true,"draft":[2025,"VAN",1,15],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"VAN",3,0,0,0]],"playoffs":[]}

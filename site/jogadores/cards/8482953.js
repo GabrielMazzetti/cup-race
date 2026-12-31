@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482953']={"nome":"Taylor Makar","num":16,"pos":"L","nasc":"2001-03-13","cidade":"Calgary","estado":"Alberta","pais":"CAN","cm":191,"kg":86,"lado":"L","foto":true,"draft":[2021,"COL",7,220],"hof":false,"top100":false,"premios":[],"temporadas":[[20252026,"COL",12,0,0,0]],"playoffs":[]}

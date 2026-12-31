@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484801']={"nome":"Macklin Celebrini","num":71,"pos":"C","nasc":"2006-06-13","cidade":"North Vancouver","estado":"British Columbia","pais":"CAN","cm":183,"kg":86,"lado":"L","foto":true,"draft":[2024,"SJS",1,1],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"SJS",70,25,38,63],[20252026,"SJS",82,45,70,115]],"playoffs":[]}

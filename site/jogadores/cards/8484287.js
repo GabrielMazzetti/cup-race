@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8484287']={"nome":"Cole McWard","num":82,"pos":"D","nasc":"2001-06-09","cidade":"Fenton","estado":"Missouri","pais":"USA","cm":188,"kg":89,"lado":"R","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20222023,"VAN",5,1,0,1],[20232024,"VAN",1,0,0,0],[20252026,"NYI",3,0,0,0]],"playoffs":[]}

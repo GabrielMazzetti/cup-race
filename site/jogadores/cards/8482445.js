@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8482445']={"nome":"Devin Cooley","num":1,"pos":"G","nasc":"1997-05-25","cidade":"Los Gatos","estado":"California","pais":"USA","cm":196,"kg":87,"lado":"L","foto":true,"draft":null,"hof":false,"top100":false,"premios":[],"temporadas":[[20232024,"SJS",6,2,192,25,0,18089],[20252026,"CGY",31,10,847,77,0,103080]],"playoffs":[]}

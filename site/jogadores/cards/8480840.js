@@ -1,0 +1,1 @@
+(window.CARDS=window.CARDS||{})['8480840']={"nome":"Oskar Bäck","num":10,"pos":"C","nasc":"2000-03-12","cidade":"Karlstad","estado":null,"pais":"SWE","cm":193,"kg":94,"lado":"L","foto":true,"draft":[2018,"DAL",3,75],"hof":false,"top100":false,"premios":[],"temporadas":[[20242025,"DAL",73,4,12,16],[20252026,"DAL",72,5,7,12]],"playoffs":[[20242025,11,0,2,2],[20252026,6,0,1,1]]}
