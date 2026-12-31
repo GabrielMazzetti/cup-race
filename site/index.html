@@ -106,6 +106,7 @@ td .jog,.jog{border:0;background:none;padding:0;min-height:0;width:auto;display:
 #fFecha{position:absolute;right:14px;top:14px;z-index:5;width:44px;height:44px;border-radius:50%;border:1px solid var(--fio);background:#fff;color:var(--tinta);font-size:20px}
 .mesa{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;padding:24px;background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--c) 45%,#0d1822),#0d1822 72%)}.suporte{perspective:1200px;cursor:pointer;transition:scale .25s ease-out}@media(hover:hover){.suporte:hover{scale:1.07}}
 .mesa .vira{border:1px solid #ffffff59;background:#0d1822b3;color:#fff;border-radius:8px;height:42px;padding:0 20px;font-weight:600;font-size:14px}.mesa .vira:hover{background:var(--ouro);border-color:var(--ouro);color:var(--preto)}
+.credito{margin:-14px 0 0;color:#c6d1dd;font-size:12px;text-align:center}.credito a{color:inherit}
 .carta{position:relative;width:332px;aspect-ratio:5/7;flex:none;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(calc(var(--ry,0deg) + var(--lado,0deg)));transition:transform .6s cubic-bezier(.3,.8,.3,1)}.carta.solta{transition:transform .08s linear}.carta.verso{--lado:180deg}
 .face{position:absolute;inset:0;border-radius:18px;padding:10px;backface-visibility:hidden;color:#fff;background:linear-gradient(145deg,color-mix(in srgb,var(--c) 70%,#fff),var(--c) 35%,color-mix(in srgb,var(--c) 55%,#0d1822) 70%,color-mix(in srgb,var(--c) 75%,#fff));box-shadow:0 22px 44px #0009}.face.costas{transform:rotateY(180deg)}
 .lenda .face{background:linear-gradient(135deg,#8f6410,#ffe9a8 18%,#d29a1e 34%,#fff3c9 50%,#c0850f 66%,#ffe08a 82%,#8f6410)}
@@ -439,6 +440,8 @@ const jogador=(id,n)=>temCard?.has(id)?cria('button',{className:'jog',onclick:()
 // Times que são a mesma franquia em outra cidade ou com outro nome
 const FRANQUIA={QUE:'COL',HFD:'CAR',AFM:'CGY',MNS:'DAL',WIN:'ARI',PHX:'ARI',ATL:'WPG',KCS:'NJD',CLR:'NJD',TAN:'TOR',TSP:'TOR',DCG:'DET',DFL:'DET',OAK:'CGS',CLE:'CGS',PIR:'QUA',SLE:'SEN',BRK:'NYA',QBD:'HAM'}
 const COR_ANTIGA={QUE:'#0072ce',HFD:'#00843d',MNS:'#00843d',WIN:'#0b4f9e',PHX:'#8c2633',ARI:'#8c2633',ATL:'#5c88da',KCS:'#c8102e',CLR:'#0b4f9e',CGS:'#00797a',OAK:'#00797a',CLE:'#c8102e',SEN:'#c8102e',SLE:'#c8102e',MMR:'#6d1f2e',NYA:'#c8102e',BRK:'#c8102e',HAM:'#fcb514',PIR:'#fcb514',QUA:'#f47a38'}
+// Fotos de licença livre, em jogadores/fotos/, para quem está sem foto em jogo na NHL: [autoria, página de origem, licença, endereço da licença]
+const FOTO_LIVRE={8474141:['Lisa Gansky','https://commons.wikimedia.org/wiki/File:Patrick_Kane_-_Chicago_Blackhawks.jpg','CC BY-SA 2.0','https://creativecommons.org/licenses/by-sa/2.0/']}
 let qualCard=0
 function abreCard(id){
   const f=$('ficha');qualCard=id;f.style.setProperty('--c','#16335c');$('fMesa').replaceChildren();$('fSobre').replaceChildren(cria('p',{},X.carregando));$('fFecha').setAttribute('aria-label',X.clubes.fecha);if(!f.open)f.showModal()
@@ -470,12 +473,13 @@ function mostraCard(id){
   let virou=0
   const e=cria('div',{className:'carta'+(lenda?' lenda':'')},frente,costas),base=cria('div',{className:'suporte'},e),poe=(k,v)=>e.style.setProperty(k,v)
   const solta=()=>{e.classList.remove('solta');poe('--rx','0deg');poe('--ry','0deg')},
-    // Só mostra a foto em jogo conferida (ver confere_fotos em cards.py); sem ela, o retrato com o escudo
+    // Só mostra a foto em jogo conferida (ver confere_fotos em cards.py); sem ela, uma de licença livre ou o retrato com o escudo
+    livre=!CARDS.fotos?.ok[id]&&FOTO_LIVRE[id],
     rosto=()=>{acao.classList.add('rosto');acao.replaceChildren(time?esc(time,quando,'fundo'):'',c.foto?img(`https://assets.nhle.com/mugs/nhl/latest/${id}.png`,'foto',semFoto):semFoto())},
-    vira=()=>{if(!acao.firstChild){if(CARDS.fotos?.ok[id]){const f=img(`https://assets.nhle.com/mugs/actionshots/1296x729/${id}.jpg`,'');f.onerror=rosto;acao.append(f)}else rosto()}virou=Date.now();solta();e.classList.toggle('verso')}
+    vira=()=>{if(!acao.firstChild){if(livre||CARDS.fotos?.ok[id]){const f=img(livre?`jogadores/fotos/${id}.jpg`:`https://assets.nhle.com/mugs/actionshots/1296x729/${id}.jpg`,'');f.onerror=rosto;acao.append(f)}else rosto()}virou=Date.now();solta();e.classList.toggle('verso')}
   base.onclick=vira;base.onpointerleave=solta
   base.onpointermove=v=>{if(v.pointerType!='mouse'||Date.now()-virou<650)return;const b=base.getBoundingClientRect(),x=(v.clientX-b.left)/b.width,y=(v.clientY-b.top)/b.height;e.classList.add('solta');poe('--ry',(x-.5)*22+'deg');poe('--rx',(.5-y)*18+'deg');poe('--mx',(e.classList.contains('verso')?1-x:x)*100+'%');poe('--my',y*100+'%')}
-  $('fMesa').replaceChildren(base,cria('button',{className:'vira',onclick:vira},K.vira))
+  $('fMesa').replaceChildren(base,cria('button',{className:'vira',onclick:vira},K.vira),livre?cria('p',{className:'credito'},K.credito,cria('a',{href:livre[1],target:'_blank',rel:'noopener'},livre[0]),' · ',cria('a',{href:livre[3],target:'_blank',rel:'noopener'},livre[2])):'')
   // História curta, montada com os fatos do próprio card
   const longa=s=>dia(s,{day:'numeric',month:'long',year:'numeric'}),fr=[...new Set(passagens.map(p=>FRANQUIA[p[0]]||p[0]))],ordem=[...new Set(passagens.map(p=>p[0]))],k=gol?3:5,melhor=T.length>1?T.reduce((a,x)=>(x[k]||0)>(a[k]||0)?x:a):null,lista=new Intl.ListFormat(X.loc,{type:'conjunction'})
   const lugar=[c.cidade,c.pais=='CAN'||c.pais=='USA'?c.estado:'',pais(c.pais)].filter(Boolean).join(', ')
