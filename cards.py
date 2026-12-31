@@ -9,10 +9,13 @@ jogadores.py e times.py:
 
 Uso: python cards.py   (refaz site/jogadores/cards/ inteiro; leva alguns minutos)
 """
+import html
 import json
 import os
 import shutil
 import sys
+import time
+import unicodedata
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -21,7 +24,7 @@ from jogadores import API, AQUI, baixa
 SITE = os.path.join(AQUI, "site")
 PASTA = os.path.join(SITE, "jogadores", "cards")
 FORA_DO_GELO = {"Lester Patrick Trophy", "Jim Gregory General Manager of the Year Award", "E.J. McGuire Award of Excellence", "NHL Lifetime Achievement Award"}
-SEM_FOTO = 11875  # tamanho, em bytes, da silhueta que a NHL usa quando não há foto
+SEM_FOTO = 20000  # abaixo deste tamanho, em bytes, é a silhueta que a NHL usa quando não há foto (duas versões: 11.875 e 16.126)
 
 
 def le(caminho):
@@ -41,7 +44,7 @@ def tem_foto(i):
     pedido = urllib.request.Request(f"https://assets.nhle.com/mugs/nhl/latest/{i}.png", method="HEAD", headers={"User-Agent": "cup-race/1.0"})
     try:
         with urllib.request.urlopen(pedido, timeout=30) as r:
-            return int(r.headers["content-length"] or 0) != SEM_FOTO
+            return int(r.headers["content-length"] or 0) > SEM_FOTO
     except OSError:
         return False
 
@@ -106,6 +109,62 @@ def grava_novos(atual, publicado):
     print("cards novos:", len(feitos), "de", len(novos))
 
 
+def simples(t):
+    return unicodedata.normalize("NFKD", html.unescape(t)).encode("ascii", "ignore").decode().lower()
+
+
+def confere_fotos(publicado):
+    """Fotos em jogo do verso do card. A NHL usa uma vista da arena, igual para vários jogadores, quando não tem foto de alguém
+    (é comum depois de uma troca de time), então a página só mostra as fotos aprovadas aqui; nos outros cards, repete o retrato.
+
+    fotos.js: {"dia", "ok": {id: versão da foto}, "nao": {id: versão}}. A lista inicial foi conferida olhando foto por foto. Quando
+    a NHL troca uma foto, a nova só é aprovada se a legenda gravada no arquivo tiver o nome do jogador e ninguém mais usar a mesma.
+    Consulta a NHL uma vez por dia; nas outras rodadas, reaproveita a lista que já está no ar."""
+    F, hoje = le("jogadores/cards/fotos.js"), time.strftime("%Y-%m-%d", time.gmtime())
+    try:
+        with urllib.request.urlopen(f"{publicado}jogadores/cards/fotos.js?t={int(time.time())}", timeout=20) as r:
+            t = r.read().decode("utf-8")
+        no_ar = json.loads(t[t.index("]=") + 2:])
+        if no_ar["dia"] > F["dia"]:
+            F = no_ar
+    except (OSError, ValueError, KeyError) as e:
+        print("lista de fotos publicada não lida:", repr(e))
+    if F["dia"] >= hoje:
+        return grava("fotos", F)
+
+    def pede(i, **extra):
+        p = urllib.request.Request(f"https://assets.nhle.com/mugs/actionshots/1296x729/{i}.jpg", **extra)
+        p.add_header("User-Agent", "cup-race/1.0")
+        return urllib.request.urlopen(p, timeout=30)
+
+    def versao(i):
+        for espera in (1, 3, 0):
+            try:
+                with pede(i, method="HEAD") as r:
+                    return r.headers["etag"].strip('"')[:10]
+            except (OSError, AttributeError):
+                time.sleep(espera)
+
+    def tem_nome(i):
+        try:
+            with pede(i, headers={"Range": "bytes=0-65535"}) as r:  # a legenda fica no começo do arquivo
+                return simples(le(f"jogadores/cards/{i}.js")["nome"]) in simples(r.read(65536).decode("utf-8", "ignore"))
+        except OSError:
+            return False
+
+    ids = [str(i) for i in le("jogadores/cards/indice.js")["tem"]]
+    with ThreadPoolExecutor(8) as ex:  # sem resposta da NHL, vale a última versão conhecida
+        V = {i: v or F["ok"].get(i) or F["nao"].get(i) for i, v in zip(ids, ex.map(versao, ids))}
+        vezes = {}
+        for v in V.values():
+            vezes[v] = vezes.get(v, 0) + 1
+        mudou = [i for i in ids if V[i] and V[i] not in (F["ok"].get(i), F["nao"].get(i))]
+        nome = dict(zip(mudou, ex.map(lambda i: vezes[V[i]] == 1 and tem_nome(i), mudou)))
+    ok = {i: V[i] for i in ids if V[i] and (nome[i] if i in nome else i in F["ok"])}
+    grava("fotos", {"dia": hoje, "ok": ok, "nao": {i: V[i] for i in ids if V[i] and i not in ok}})
+    print("fotos em jogo:", len(ok), "aprovadas de", len(ids), "|", len(mudou), "mudaram,", sum(nome.values()), "aprovadas pela legenda")
+
+
 def main():
     indice = le("jogadores/indice.js")
     atual, temporadas = indice["atual"], sorted(s for s, _ in indice["temporadas"] if s < indice["atual"])
@@ -132,7 +191,9 @@ def main():
             or any(a["trophy"]["default"] not in FORA_DO_GELO | {"Stanley Cup"} for a in d.get("awards", []))]
     with ThreadPoolExecutor(8) as ex:
         C = dict(zip(fica, ex.map(lambda i: card(F[i], linhas.get(i, {})), fica)))
+    fotos = le("jogadores/cards/fotos.js")
     shutil.rmtree(PASTA, ignore_errors=True)
+    grava("fotos", fotos)
     for i, c in C.items():
         grava(i, c)
     nomes = {x["triCode"]: x["fullName"].split(" (")[0] for x in baixa(API + "team")["data"]}

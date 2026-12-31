@@ -142,6 +142,10 @@ def main():
         cards.grava_novos(temporada, PUBLICADO)
     except Exception as e:
         print("cards novos não gerados:", repr(e))
+    try:
+        cards.confere_fotos(PUBLICADO)
+    except Exception as e:
+        print("fotos em jogo não conferidas:", repr(e))
     print(saida["ultimo_dia"], saida["jogos_feitos"], "de", saida["jogos_total"], "jogos")
     for n, v in sorted(saida["times"].items(), key=lambda x: -x[1]["titulo"]):
         print(f"{n} título {v['titulo']:6.1%} (7 dias {v['variacao']:+.1%}) playoffs {v['playoffs']:6.1%} "
